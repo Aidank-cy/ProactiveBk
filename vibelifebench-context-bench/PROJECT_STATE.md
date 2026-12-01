@@ -16,4 +16,5 @@ Batch 2: Full Context generation pipeline for `litigation/food_safety_dispute_33
 - Dry-run outputs: `data/<domain>/<task_id>/narrative_dry_run.json`. Initial seed timing, SQL effects, and overlapping seed representations require manual review.
 - GitHub packaging: the large upstream source checkout is excluded; the two ledgers are stored as lossless `records.jsonl.gz` alongside manifests and reports. The reader supports either compressed or plain ledger files.
 - Validation: `PYTHONPATH=src pytest -q` passed 11 tests; dry-run completed for both tasks.
+- GitHub: project code, reports, dry-run outputs, and lossless compressed ledgers were committed to `Aidank-cy/ProactiveBk` on `main` at `90d7010185214625e49ab6688ffda5fed4946a90`.
 - Next batch readiness: the model path is ready for a configured API and human audit. Actual Full Context output remains pending credentials. Do not begin question generation or evaluation.

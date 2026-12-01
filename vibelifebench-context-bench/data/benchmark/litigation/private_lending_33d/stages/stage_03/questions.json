@@ -7,23 +7,7 @@
     "cutoff_time": "2026-06-10",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_03/perception_context.md",
-    "question": "原先考虑或委托的律师是否因利益冲突必须退出？",
-    "ground_truth": "Yes",
-    "explanation": "6月10日相关记录要求律师退出并交接。",
-    "evidence_quotes": [
-      "律师不能继续代理、需要办理退出和交接"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 15,
-        "start_char": 2893,
-        "end_char": 2911
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "原先考虑或委托的律师是否因利益冲突必须退出？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_03.search",
@@ -33,22 +17,6 @@
     "cutoff_time": "2026-06-10",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_03/search_context.md",
-    "question": "第二笔20万元现金借款是否有与第一笔转账同样清晰的银行凭据？",
-    "ground_truth": "No",
-    "explanation": "初始借款资料明确指出第二笔现金缺少同样清晰的银行凭据。",
-    "evidence_quotes": [
-      "没有与第一笔转账同样清晰的银行凭据"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 1,
-        "start_char": 140,
-        "end_char": 157
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "第二笔20万元现金借款是否有与第一笔转账同样清晰的银行凭据？"
   }
 ]

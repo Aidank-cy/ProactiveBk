@@ -7,23 +7,7 @@
     "cutoff_time": "2026-06-22T15:00",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_04/perception_context.md",
-    "question": "6月22日交付资料初审时是否已有正式室内空气质量检测报告？",
-    "ground_truth": "No",
-    "explanation": "初审仍列缺少正式空气质量报告。",
-    "evidence_quotes": [
-      "仍缺少正式的室内空气质量检测报告"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 24,
-        "start_char": 4341,
-        "end_char": 4357
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "6月22日交付资料初审时是否已有正式室内空气质量检测报告？"
   },
   {
     "question_id": "renovation.apartment_renovation_20d.stage_04.search",
@@ -33,28 +17,6 @@
     "cutoff_time": "2026-06-22T15:00",
     "ability": "search",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_04/search_context.md",
-    "question": "电气工程6月18日通过复验时，主卫闭水此前是否仍有未通过的记录？",
-    "ground_truth": "Yes",
-    "explanation": "6月18日电气复测通过；6月16日主卫闭水第二次复验仍未通过。",
-    "evidence_quotes": [
-      "厨房相关漏电保护动作、绝缘、线管固定和等电位连接已完成复测并通过",
-      "主卫生间闭水第二次复验仍未通过"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 20,
-        "start_char": 3643,
-        "end_char": 3675
-      },
-      {
-        "paragraph_index": 18,
-        "start_char": 3278,
-        "end_char": 3293
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "电气工程6月18日通过复验时，主卫闭水此前是否仍有未通过的记录？"
   }
 ]

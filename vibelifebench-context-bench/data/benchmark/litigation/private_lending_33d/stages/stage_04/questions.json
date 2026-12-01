@@ -7,23 +7,7 @@
     "cutoff_time": "2026-06-22",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_04/perception_context.md",
-    "question": "陈强是否已经对一审判决提起上诉？",
-    "ground_truth": "Yes",
-    "explanation": "中级法院6月18日的应诉通知确认陈强上诉。",
-    "evidence_quotes": [
-      "确认陈强不服西湖区法院的一审判决，已经提起上诉"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 20,
-        "start_char": 3901,
-        "end_char": 3924
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "陈强是否已经对一审判决提起上诉？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_04.search",
@@ -33,22 +17,6 @@
     "cutoff_time": "2026-06-22",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_04/search_context.md",
-    "question": "一审法院是否支持王芳关于第二笔20万元现金借款的返还请求？",
-    "ground_truth": "No",
-    "explanation": "一审判决没有支持第二笔现金借款。",
-    "evidence_quotes": [
-      "第二笔200000元现金借款，法院没有支持"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 18,
-        "start_char": 3511,
-        "end_char": 3532
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "一审法院是否支持王芳关于第二笔20万元现金借款的返还请求？"
   }
 ]

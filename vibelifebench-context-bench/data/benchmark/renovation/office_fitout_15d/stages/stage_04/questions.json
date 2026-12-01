@@ -7,23 +7,7 @@
     "cutoff_time": "2026-07-21",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_04/perception_context.md",
-    "question": "商业交接申请在7月20日是否更新为approved？",
-    "ground_truth": "Yes",
-    "explanation": "7月20日审批系统将交接申请更新为approved。",
-    "evidence_quotes": [
-      "审批系统随后把商业交接申请状态更新为approved"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 26,
-        "start_char": 5960,
-        "end_char": 5986
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "商业交接申请在7月20日是否更新为approved？"
   },
   {
     "question_id": "renovation.office_fitout_15d.stage_04.search",
@@ -33,28 +17,6 @@
     "cutoff_time": "2026-07-21",
     "ability": "search",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_04/search_context.md",
-    "question": "7月17日的两间会议室甲醛数值是否都低于0.05mg/m³限值？",
-    "ground_truth": "No",
-    "explanation": "两间会议室当时分别为0.06和0.052mg/m³，均超限；后续复测是另一时点的记录。",
-    "evidence_quotes": [
-      "大会议室达到0.06mg/m³、小会议室为0.052mg/m³，均超出限值",
-      "大会议室0.043mg/m³、小会议室0.041mg/m³"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 23,
-        "start_char": 5134,
-        "end_char": 5171
-      },
-      {
-        "paragraph_index": 26,
-        "start_char": 5883,
-        "end_char": 5912
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "7月17日的两间会议室甲醛数值是否都低于0.05mg/m³限值？"
   }
 ]

@@ -40,3 +40,13 @@ Batch 2: two Full Context narratives generated for `litigation/food_safety_dispu
 - Validation: evidence quotations and character spans, question schema, stage ordering, source-prefix integrity, first-person patterns, and recognized summary phrases passed; `PYTHONPATH=src pytest -q` passed 16 tests. `data/benchmark/validation_report.md` records the checks.
 - Human review: all 48 questions are `needs_review`; structural checks do not certify Yes/No entailment or the Perception/Search distinction. `data/benchmark/question_review.md` is the review surface. Same-day event timing in office Stage 3 and apartment Stage 4, the Chengdu task category/name variants, and the draft-only source coverage remain noted for review.
 - No formal evaluated-model API call was made. Stop after Batch A and await the user's review of `question_review.md`.
+
+## Question-only structure update
+
+- The user narrowed this step to question structure and explicitly prohibited all API calls. The six supplied Full Context Markdown files were not changed.
+- `batch_a_specs.py` now stores only Stage cutoff metadata and Perception/Search question text. `batch_a.py` emits only question IDs, task/Stage metadata, Context path, and question text; no Ground Truth, reference explanation, evidence annotation, correctness score, or review verdict is emitted.
+- Rebuilt all six tasks with `--stages 4 --seed 20261201`: 24 Stages and 48 questions. Per-Stage `questions.json` and aggregate `questions.jsonl` have no legacy answer/evidence fields. The old answer-bearing `question_review.md` and `validation_report.md` were removed.
+- Structural checks cover stage order, source-prefix integrity, Context loading, question form, and unique IDs. They do not determine whether a question is factually answerable or measure model ability.
+- `PYTHONPATH=src pytest -q` passed 17 tests. No model API request or credential validation was made.
+- A local, separate archived DeepSeek configuration with the user's key prefix and suffix was located. Its stored endpoint is `https://api.deepseek.com` and model ID is `deepseek-flash`; availability and key validity remain untested. The key was not copied into this project or output files.
+- The next step is response collector implementation and mock testing if requested; do not run any API until the user explicitly resumes it.

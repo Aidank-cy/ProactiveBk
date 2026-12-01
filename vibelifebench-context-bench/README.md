@@ -1,6 +1,6 @@
 # VibeLifeBench Context Bench
 
-This project indexes two native VibeLifeBench tasks and prepares source-traceable Chinese Full Context narratives. It does not generate questions or run model evaluations.
+This project indexes VibeLifeBench source material and builds Stage-based Yes/No questions from six supplied Chinese Full Context narratives. Model API calls are paused.
 
 Requirements: Python 3.12+, PyYAML, Pydantic, the official OpenAI Python SDK, and pytest. The pinned upstream snapshot is in `source/VibeLifeBench/`; its commit is `cd21b2cb5d18a81b0fcdb4a948889a2148f48958`.
 
@@ -42,6 +42,6 @@ PYTHONPATH=src pytest -q
 
 The curated question bank supports `--stages 1` through `--stages 4` and defaults to four. The seed is recorded in the manifest and resume marker; this version makes no random draws. Rerunning with the same input, specification, and configuration reuses completed Stage files by default; `--no-resume` rebuilds them.
 
-Outputs are under [data/benchmark](data/benchmark): each Task has a byte-for-byte `full_context.md` copy, a `stage_selection.json`, and four `stages/stage_XX/` directories with both Contexts, `questions.json`, and a resume marker. The aggregate has `questions.jsonl`, `benchmark_manifest.json`, `question_review.md`, and `validation_report.md`. Stage Contexts preserve the supplied historical paragraphs and omit their Markdown title. Two explicit forward references in early Chengdu paragraphs are removed until the relevant later events enter the Stage; each Stage records this change. Perception and Search use separate files with the same historical prefix; their question evidence spans distinguish the abilities.
+Outputs are under [data/benchmark](data/benchmark): each Task has a byte-for-byte `full_context.md` copy, a `stage_selection.json`, and four `stages/stage_XX/` directories with both Contexts, `questions.json`, and a resume marker. The aggregate has `questions.jsonl` and `benchmark_manifest.json`. Stage Contexts preserve the supplied historical paragraphs and omit their Markdown title. Two explicit forward references in early Chengdu paragraphs are removed until the relevant later events enter the Stage; each Stage records this change. Perception and Search use separate files with the same historical prefix.
 
-All 48 questions are marked `needs_review` because exact entailment and ability classification still require independent human adjudication. Program checks verify structure, chronology of selected cutoffs, original source hashes, exact evidence quotations and offsets, full historical prefixes, and the absence of recognized first-person or summary phrasing. No formal evaluated-model API call is made.
+Each question row contains only its ID, task, domain, Stage, cutoff, ability, Context path, and Yes/No question text. No Ground Truth, reference answer, evidence annotation, or score is generated. Program checks verify file structure, cutoff ordering, original source hashes, full historical prefixes, and recognized first-person or summary phrasing. No model API call is made in this step.

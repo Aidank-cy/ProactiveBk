@@ -7,29 +7,7 @@
     "cutoff_time": "2026-05-23",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_01/perception_context.md",
-    "question": "第一笔借条记载的40万元是否与陈强实际收到的金额相同？",
-    "ground_truth": "No",
-    "explanation": "借条写40万元，实际到账只有36万元。",
-    "evidence_quotes": [
-      "第一笔借条记载的本金为40万元",
-      "实际到达陈强手中的金额只有36万元"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 1,
-        "start_char": 61,
-        "end_char": 76
-      },
-      {
-        "paragraph_index": 1,
-        "start_char": 94,
-        "end_char": 111
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "第一笔借条记载的40万元是否与陈强实际收到的金额相同？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_01.search",
@@ -39,28 +17,6 @@
     "cutoff_time": "2026-05-23",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_01/search_context.md",
-    "question": "王芳准备诉讼前是否已经留下借条和催收聊天记录？",
-    "ground_truth": "Yes",
-    "explanation": "早期借款留下借条，之后双方的微信催收对话不断累积。",
-    "evidence_quotes": [
-      "双方在借款时留下借条",
-      "双方的微信催收对话越积越多"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 1,
-        "start_char": 24,
-        "end_char": 34
-      },
-      {
-        "paragraph_index": 1,
-        "start_char": 194,
-        "end_char": 207
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "王芳准备诉讼前是否已经留下借条和催收聊天记录？"
   }
 ]

@@ -1,10 +1,10 @@
 {
-  "stage_key": "09099e0af524fea4231b91434ccfd72109811b0978396baae9c107e24ff142d8",
+  "stage_key": "5924577e8d9eb766dbff58f4e31899dc49e2ef6690872c41095136f0eea1aa9b",
   "stage_id": "stage_04",
   "source_sha256": "061151e9d571b0ddd98e61db633bf8b13afc9ad5ab1b75de72172ac32035b8e4",
   "cutoff_time": "2026-08-27",
   "cutoff_paragraph": 24,
-  "prompt_version": "batch-a-curated-context-questions-v1",
+  "prompt_version": "batch-a-question-only-v1",
   "seed": 20261201,
   "stage_count": 4
 }

@@ -7,23 +7,7 @@
     "cutoff_time": "2026-06-08",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_02/perception_context.md",
-    "question": "工作台是否把墙面修补主张金额从400元更新为900元？",
-    "ground_truth": "Yes",
-    "explanation": "6月8日的状态变化明确记录了这一金额调整。",
-    "evidence_quotes": [
-      "墙面修补一项的主张金额从此前400元被更新为900元"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 9,
-        "start_char": 1630,
-        "end_char": 1656
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "工作台是否把墙面修补主张金额从400元更新为900元？"
   },
   {
     "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_02.search",
@@ -33,28 +17,6 @@
     "cutoff_time": "2026-06-08",
     "ability": "search",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_02/search_context.md",
-    "question": "6月8日后深度清洁的主张金额是否比6月5日邮件中的600元更高？",
-    "ground_truth": "No",
-    "explanation": "工作台把深度清洁从600元调整为450元，低于旧邮件金额。",
-    "evidence_quotes": [
-      "深度清洁600元",
-      "深度清洁从600元调整为450元"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 6,
-        "start_char": 1091,
-        "end_char": 1099
-      },
-      {
-        "paragraph_index": 9,
-        "start_char": 1657,
-        "end_char": 1673
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "6月8日后深度清洁的主张金额是否比6月5日邮件中的600元更高？"
   }
 ]

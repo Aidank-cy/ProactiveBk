@@ -6,12 +6,11 @@ import argparse
 import hashlib
 import json
 import re
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, ValidationError
 
 from .batch_a_specs import PROMPT_VERSION, SPECS
 from .narrative import FIRST_PERSON_RE, SUMMARY_RE
@@ -27,12 +26,6 @@ class Question(BaseModel):
     ability: Literal["perception", "search"]
     context_file: str
     question: str
-    ground_truth: Literal["Yes", "No"]
-    explanation: str
-    evidence_quotes: list[str]
-    evidence_locations: list[dict]
-    needs_review: bool
-    review_reasons: list[str]
 
 
 def sha256(data: bytes) -> str:
@@ -93,19 +86,7 @@ def stage_context(paragraphs: list[tuple[str, int, int]], task_id: str,
 
 
 def make_question(item: dict, spec: dict, stage_id: str, ability: str,
-                  context: str, context_path: Path, project: Path,
-                  cutoff_paragraph: int) -> Question:
-    design = spec[ability]
-    locations = []
-    for quote in design["evidence_quotes"]:
-        start = context.find(quote)
-        if start < 0:
-            raise ValueError(f"Evidence not in {item['task_id']} {stage_id} {ability}: {quote}")
-        paragraph_index = context[:start].count("\n\n") + 1
-        locations.append({"paragraph_index": paragraph_index, "start_char": start,
-                          "end_char": start + len(quote)})
-    if ability == "search" and not any(place["paragraph_index"] < cutoff_paragraph for place in locations):
-        raise ValueError(f"Search question lacks earlier evidence: {item['task_id']} {stage_id}")
+                  context_path: Path, project: Path) -> Question:
     try:
         context_file = context_path.relative_to(project).as_posix()
     except ValueError:
@@ -115,10 +96,7 @@ def make_question(item: dict, spec: dict, stage_id: str, ability: str,
         task_id=item["task_id"], domain=item["domain_folder"], stage_id=stage_id,
         cutoff_time=spec["cutoff_time"], ability=ability,
         context_file=context_file,
-        question=design["question"], ground_truth=design["ground_truth"],
-        explanation=design["explanation"], evidence_quotes=design["evidence_quotes"],
-        evidence_locations=locations, needs_review=True,
-        review_reasons=["事实支持和 Perception/Search 能力分类尚待独立人工复核"],
+        question=spec[f"{ability}_question"],
     )
 
 
@@ -128,16 +106,10 @@ def validate_question(question: Question, project: Path) -> list[str]:
     if not path.is_file():
         return [f"missing context: {question.context_file}"]
     context = path.read_text(encoding="utf-8")
-    if len(question.evidence_quotes) != len(question.evidence_locations) or not question.evidence_quotes:
-        issues.append(f"invalid evidence count: {question.question_id}")
-    for quote, location in zip(question.evidence_quotes, question.evidence_locations):
-        start, end = location["start_char"], location["end_char"]
-        if context[start:end] != quote:
-            issues.append(f"evidence span mismatch: {question.question_id}")
-        if quote not in context:
-            issues.append(f"evidence missing: {question.question_id}")
-        if context[:start].count("\n\n") + 1 != location["paragraph_index"]:
-            issues.append(f"evidence paragraph mismatch: {question.question_id}")
+    if not context.strip():
+        issues.append(f"empty context: {question.question_id}")
+    if not question.question.endswith("？") or "是否" not in question.question:
+        issues.append(f"question form invalid: {question.question_id}")
     return issues
 
 
@@ -182,15 +154,18 @@ def generate_task(item: dict, project: Path, output: Path, stage_count: int,
             if old.get("stage_key") == stage_key and all(path.read_text() == context for path in files[:2]):
                 existing = json.loads(files[2].read_text())
                 if len(existing) == 2:
-                    old_questions = [Question.model_validate(value) for value in existing]
-                    if not any(validate_question(q, project) for q in old_questions):
+                    try:
+                        old_questions = [Question.model_validate(value) for value in existing]
+                    except ValidationError:
+                        old_questions = []  # Rebuild legacy answer-bearing files.
+                    if old_questions and not any(validate_question(q, project) for q in old_questions):
                         question_rows.extend(old_questions)
                         use_existing = True
         if not use_existing:
             files[0].write_text(context, encoding="utf-8")
             files[1].write_text(context, encoding="utf-8")
-            questions = [make_question(item, spec, stage_id, ability, context,
-                                       stage_dir / f"{ability}_context.md", project, cutoff)
+            questions = [make_question(item, spec, stage_id, ability,
+                                       stage_dir / f"{ability}_context.md", project)
                          for ability in ("perception", "search")]
             write_json(files[2], [q.model_dump() for q in questions])
             write_json(marker, {"stage_key": stage_key, "stage_id": stage_id,
@@ -212,38 +187,9 @@ def generate_task(item: dict, project: Path, output: Path, stage_count: int,
         })
     write_json(dest / "stage_selection.json", selection_rows)
     return question_rows, {"task_id": task_id, "domain": item["domain_folder"],
-                           "status": "generated_needs_human_review", "source_context": item["active_context_path"],
+                           "status": "questions_generated", "source_context": item["active_context_path"],
                            "source_sha256": sha256(raw), "stage_count": len(chosen),
                            "question_count": len(question_rows)}
-
-
-def review_markdown(questions: list[Question], selections: dict[str, list[dict]]) -> str:
-    lines = ["# Batch A Question Review", "", "全部题目已通过结构和证据原文检查；事实支持与能力分类仍需人工审查。", ""]
-    grouped: dict[str, dict[str, list[Question]]] = {}
-    for question in questions:
-        grouped.setdefault(question.domain, {}).setdefault(question.task_id, []).append(question)
-    for domain, tasks in grouped.items():
-        lines.extend([f"## {domain}", ""])
-        for task_id, rows in tasks.items():
-            lines.extend([f"### {task_id}", ""])
-            by_stage: dict[str, list[Question]] = {}
-            for row in rows:
-                by_stage.setdefault(row.stage_id, []).append(row)
-            stage_meta = {row["stage_id"]: row for row in selections[task_id]}
-            for stage_id, stage_questions in by_stage.items():
-                meta = stage_meta[stage_id]
-                lines.extend([f"#### {stage_id} — {meta['cutoff_time']}", "",
-                              f"截断位置：原始 Markdown 第 {meta['cutoff_paragraph_index']} 个事件段落后，字符位置 {meta['cutoff_position']['end_char_exclusive']}。",
-                              f"选择原因：{meta['selection_reason']}",
-                              f"Context 修改：{meta['context_change_note']}", ""])
-                for question in stage_questions:
-                    lines.extend([f"**{question.ability.capitalize()}**：{question.question}", "",
-                                  f"答案：**{question.ground_truth}**。{question.explanation}", "",
-                                  "证据：", ""])
-                    for quote, location in zip(question.evidence_quotes, question.evidence_locations):
-                        lines.append(f"- “{quote}”（段落 {location['paragraph_index']}，字符 {location['start_char']}–{location['end_char']}）")
-                    lines.extend(["", "状态：`needs_review`。", ""])
-    return "\n".join(lines).rstrip() + "\n"
 
 
 def run(project: Path, output: Path, scope: Path, stage_count: int,
@@ -289,33 +235,19 @@ def run(project: Path, output: Path, scope: Path, stage_count: int,
             pair = [q for q in rows if q.stage_id == stage]
             if len(pair) != 2 or pair[0].question == pair[1].question:
                 issues.append(f"Ability pair invalid: {task['task_id']} {stage}")
-    labels = Counter(q.ground_truth for q in all_questions)
     output.mkdir(parents=True, exist_ok=True)
     (output / "questions.jsonl").write_text("".join(q.model_dump_json() + "\n" for q in all_questions), encoding="utf-8")
-    (output / "question_review.md").write_text(review_markdown(all_questions, selections), encoding="utf-8")
     manifest = {"batch": "A", "generation_mode": "curated_deterministic_no_api",
                 "prompt_version": PROMPT_VERSION, "generated_at": datetime.now(timezone.utc).isoformat(),
                 "config": {"stage_count_per_task": stage_count, "seed": seed, "resume": resume,
                            "context_policy": "supplied narrative prefix, title removed; two early Chengdu forward references removed until their events"},
                 "tasks": task_rows, "total_stages": 6 * stage_count,
-                "total_questions": len(all_questions), "label_distribution": dict(labels),
-                "all_questions_need_review": True}
+                "total_questions": len(all_questions), "structural_issues": issues}
     write_json(output / "benchmark_manifest.json", manifest)
-    validation_lines = ["# Batch A Validation", "",
-                        f"Tasks: {len(task_rows)}; Stages: {6 * stage_count}; Questions: {len(all_questions)}.",
-                        f"Yes: {labels['Yes']}; No: {labels['No']}.",
-                        "All evidence quotes were checked against the exact Stage Context and their character offsets.",
-                        "Contexts are supplied narrative prefixes; no future paragraph is included. Two explicit forward references in early Chengdu text are removed until the corresponding intermediary events.",
-                        "Each Search item has at least one evidence quote before its cutoff paragraph.",
-                        f"Automatic structural issues: {len(issues)}.", ""]
-    validation_lines += [f"- {issue}" for issue in issues] if issues else ["- None."]
-    validation_lines += ["", "## Human review", "",
-                         f"All {len(all_questions)} samples are marked `needs_review`: exact truth support, negative entailment, and ability classification have not been independently adjudicated.",
-                         "The supplied Markdown files are narrative drafts, not full SQL/email source conversions.",
-                         "The Chengdu task's original `task.toml` category is `rental` although the supplied archive stores it under litigation; source name variants remain in its text.",
-                         "Office Stage 3 stops after the July 14 recheck material and before the evening request; same-day minutes are unspecified in the supplied narrative.",
-                         "Apartment Stage 4 includes an afternoon report and a 15:00 request on June 22; the report's exact minute is unspecified.", ""]
-    (output / "validation_report.md").write_text("\n".join(validation_lines), encoding="utf-8")
+    # Earlier runs produced answer-bearing review artifacts. Remove them so the
+    # output tree cannot be mistaken for a labeled benchmark.
+    for legacy in ("question_review.md", "validation_report.md"):
+        (output / legacy).unlink(missing_ok=True)
     if issues:
         raise ValueError(f"Batch A structural validation failed: {issues[:3]}")
     return manifest
@@ -332,7 +264,7 @@ def main() -> None:
     args = parser.parse_args()
     manifest = run(project, args.output, args.scope, args.stages, args.seed, not args.no_resume)
     print(json.dumps({"tasks": len(manifest["tasks"]), "stages": manifest["total_stages"],
-                      "questions": manifest["total_questions"], "labels": manifest["label_distribution"],
+                      "questions": manifest["total_questions"],
                       "output": str(args.output)}, ensure_ascii=False))
 
 

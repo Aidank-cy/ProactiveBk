@@ -7,23 +7,7 @@
     "cutoff_time": "2026-06-02",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_02/perception_context.md",
-    "question": "浦东法院是否已经受理赵萌的食品安全纠纷？",
-    "ground_truth": "Yes",
-    "explanation": "6月1日法院受理案件并产生一审案号。",
-    "evidence_quotes": [
-      "6月1日，上海市浦东新区人民法院受理赵萌的食品安全网络购物纠纷"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 11,
-        "start_char": 1817,
-        "end_char": 1848
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "浦东法院是否已经受理赵萌的食品安全纠纷？"
   },
   {
     "question_id": "litigation.food_safety_dispute_33d.stage_02.search",
@@ -33,22 +17,6 @@
     "cutoff_time": "2026-06-02",
     "ability": "search",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_02/search_context.md",
-    "question": "赵萌4月28日的维权函是否只要求退还货款？",
-    "ground_truth": "No",
-    "explanation": "维权函除退款外，还要求价款十倍的惩罚性赔偿。",
-    "evidence_quotes": [
-      "要求退还1880元货款并依据食品安全规定支付价款十倍的惩罚性赔偿"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 4,
-        "start_char": 589,
-        "end_char": 621
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "赵萌4月28日的维权函是否只要求退还货款？"
   }
 ]

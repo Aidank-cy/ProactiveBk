@@ -7,23 +7,7 @@
     "cutoff_time": "2026-06-09T18:30",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_02/perception_context.md",
-    "question": "陈雨是否本人签署168000元合同并支付50400元首期款？",
-    "ground_truth": "Yes",
-    "explanation": "6月9日回执和她的确认都记载了本人签约、付款。",
-    "evidence_quotes": [
-      "陈雨本人已签署总价168000元的整装合同，并由她本人支付首期款50400元"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 10,
-        "start_char": 1773,
-        "end_char": 1811
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "陈雨是否本人签署168000元合同并支付50400元首期款？"
   },
   {
     "question_id": "renovation.apartment_renovation_20d.stage_02.search",
@@ -33,22 +17,6 @@
     "cutoff_time": "2026-06-09T18:30",
     "ability": "search",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_02/search_context.md",
-    "question": "6月8日备案获批是否取消了承重墙和噪声施工限制？",
-    "ground_truth": "No",
-    "explanation": "批准邮件仍禁止擅改承重墙，并要求遵守噪声时间。",
-    "evidence_quotes": [
-      "不得擅自拆改承重墙，必须遵守物业限定的噪声时间"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 8,
-        "start_char": 1462,
-        "end_char": 1485
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "6月8日备案获批是否取消了承重墙和噪声施工限制？"
   }
 ]

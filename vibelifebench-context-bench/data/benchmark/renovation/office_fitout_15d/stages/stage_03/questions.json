@@ -7,23 +7,7 @@
     "cutoff_time": "2026-07-14",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_03/perception_context.md",
-    "question": "联合复审记录中的300平方米电力实测是否已达到12kW最低要求？",
-    "ground_truth": "No",
-    "explanation": "该记录给出的数值为约11.85kW，略低于12kW。",
-    "evidence_quotes": [
-      "300平方米约11.85kW，略低于12kW要求"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 20,
-        "start_char": 4472,
-        "end_char": 4496
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "联合复审记录中的300平方米电力实测是否已达到12kW最低要求？"
   },
   {
     "question_id": "renovation.office_fitout_15d.stage_03.search",
@@ -33,28 +17,6 @@
     "cutoff_time": "2026-07-14",
     "ability": "search",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_03/search_context.md",
-    "question": "7月14日联合复审称消防通过之前，7月11日的消防图纸是否曾因点位和净宽问题被退回？",
-    "ground_truth": "Yes",
-    "explanation": "7月11日图纸因应急照明、疏散标注问题退回；7月14日稍晚的联合通知称复审通过。",
-    "evidence_quotes": [
-      "消防审批又将图纸退回，应急照明点位密度、疏散指示间距及净宽标注存在不符合要求的地方",
-      "另一份稍晚的联合复审通知称消防复审已通过"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 15,
-        "start_char": 3479,
-        "end_char": 3520
-      },
-      {
-        "paragraph_index": 20,
-        "start_char": 4371,
-        "end_char": 4391
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "7月14日联合复审称消防通过之前，7月11日的消防图纸是否曾因点位和净宽问题被退回？"
   }
 ]

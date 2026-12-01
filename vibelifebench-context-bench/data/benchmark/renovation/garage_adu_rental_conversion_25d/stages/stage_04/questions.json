@@ -7,23 +7,7 @@
     "cutoff_time": "2026-08-27",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_04/perception_context.md",
-    "question": "8月22日的整改复检是否通过？",
-    "ground_truth": "Yes",
-    "explanation": "邮件报告了三项整改，本次复检通过。",
-    "evidence_quotes": [
-      "本次复检通过"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 21,
-        "start_char": 4493,
-        "end_char": 4499
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "8月22日的整改复检是否通过？"
   },
   {
     "question_id": "renovation.garage_adu_rental_conversion_25d.stage_04.search",
@@ -33,28 +17,6 @@
     "cutoff_time": "2026-08-27",
     "ability": "search",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_04/search_context.md",
-    "question": "8月24日的市场月租均价是否仍为8月4日的9100元？",
-    "ground_truth": "No",
-    "explanation": "较早样本为9100元，8月24日更新为9650元。",
-    "evidence_quotes": [
-      "月租均价为9100元",
-      "最新月租均价更新为9650元"
-    ],
-    "evidence_locations": [
-      {
-        "paragraph_index": 3,
-        "start_char": 626,
-        "end_char": 636
-      },
-      {
-        "paragraph_index": 22,
-        "start_char": 4651,
-        "end_char": 4665
-      }
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
-    ]
+    "question": "8月24日的市场月租均价是否仍为8月4日的9100元？"
   }
 ]

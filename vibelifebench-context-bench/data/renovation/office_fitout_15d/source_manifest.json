@@ -1,0 +1,511 @@
+{
+  "upstream_url": "https://github.com/evolvent-ai/VibeLifeBench",
+  "upstream_commit": "cd21b2cb5d18a81b0fcdb4a948889a2148f48958",
+  "task": "renovation/office_fitout_15d",
+  "files": [
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/calendar/office_fitout_15d/README.md",
+      "sha256": "361b49504e7f43f93c396263db378ea1462e99603bffc1850f59f452f4c0f1af",
+      "bytes": 5004,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/calendar/office_fitout_15d/init.json",
+      "sha256": "191617a1f2f3d78a6fb541f285b82c9a5bd428454deaddfad52cc62598e1f20e",
+      "bytes": 13658,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/calendar/office_fitout_15d/init.sql",
+      "sha256": "9c49c945a58366aef3c106894359e753f0b406f0073dd25c98b4e3cfdf5dea97",
+      "bytes": 8765,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/email/office_fitout_15d/README.md",
+      "sha256": "daed483d2aee390e1855b4dc3f76a23cef037730ca1d5ac8734c28c5186a0a82",
+      "bytes": 5000,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/email/office_fitout_15d/init.json",
+      "sha256": "9f7164e048119dbb01b753d15e0d45baff481bde31ccbd31a5fb0cf7d02394c5",
+      "bytes": 8466,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/email/office_fitout_15d/init.sql",
+      "sha256": "ae2b13428086e34770af06dba375ab537d6ee5973075461f60159a80a2ded5e2",
+      "bytes": 7236,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/hotel_booking/office_fitout_15d/README.md",
+      "sha256": "08fb9377ddfb603663ac40e9a72341265026d9b245f7b508c141a2f47e026015",
+      "bytes": 5054,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/hotel_booking/office_fitout_15d/init.sql",
+      "sha256": "cd56d7a36ec03fa7a38f4202d6d99051b374209cb427ea44f84dc1dd4ddeac01",
+      "bytes": 154581,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/maps/office_fitout_15d/README.md",
+      "sha256": "db0aef647fe279b224feeaa29ba7bae5f847754addd4f106e6bf66f4a1a1dae1",
+      "bytes": 4978,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/maps/office_fitout_15d/init.sql",
+      "sha256": "f7d4039c0b679fae6202aabfafa822ad4c601fa2993d4d00d125208cf2428749",
+      "bytes": 12991,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/README.md",
+      "sha256": "e8cf5b7585b7268fae153c94c99ce8748551a699362868708bc44c38d8a3cb92",
+      "bytes": 6089,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/contractor_review_rows.jsonl",
+      "sha256": "b065a53c31d527037d5709c242dff0d8c17b8344802073e7bfa13659f48ebec8",
+      "bytes": 585055,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/contractor_reviews.jsonl",
+      "sha256": "1d819f960cc8635a6c64c0a8a8381ad65c3f2aa1f3a4d98b3a974767269facc0",
+      "bytes": 370038,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/databases.jsonl",
+      "sha256": "d30618d1e9e0d12b78fac5efa21ee22af7ea9c0223afc58cd51c578881b6e021",
+      "bytes": 6190,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/init.json",
+      "sha256": "4e8933e5bb13e5163aadea77deafddde729cf7465eb8305ac1020f3d10d3b35e",
+      "bytes": 3756514,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/init.sql",
+      "sha256": "88a49459dc1a62354f980f0f197c8ae9c2689e3915f349a65083703f78c394ff",
+      "bytes": 1918962,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/inspection_standards.jsonl",
+      "sha256": "84e184966af739261b0a850f1669ce0c102ae643978a6774f34f6b07cf170987",
+      "bytes": 140826,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/issue_tracker.jsonl",
+      "sha256": "3f88a717a9cd5677bd9f8b093e9f70595004db8e81ecb3a55a067a0daf36b17f",
+      "bytes": 8679,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/material_catalog.jsonl",
+      "sha256": "d29aabe9cc82ae266032f13db689c78bd10ac2968274eef066c56fc74f976599",
+      "bytes": 693978,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/material_price_points.jsonl",
+      "sha256": "a5fed3d302c7e1c676ee9f0ff650992041e6f2d08d165590de79bae80bea4cff",
+      "bytes": 138181,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/project_status.jsonl",
+      "sha256": "42de6b6fa0508b5708575628a22bde9a72a6aa3911f8c323009ef2e77822db61",
+      "bytes": 10142,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/notion/office_fitout_15d/property_rules.jsonl",
+      "sha256": "a37b00f9aeb5043e54ff7ccc2ba9d84fbb65cce1d91b5ebdb528c31bb216dc08",
+      "bytes": 186138,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/visa_and_advisory/office_fitout_15d/README.md",
+      "sha256": "3ce427cf63aec2d4c60c790f5158e58bd59873b2aed6c7d360053eb2d97e8539",
+      "bytes": 6684,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/visa_and_advisory/office_fitout_15d/init.sql",
+      "sha256": "9e069145de7e27b7e7a6a60efd53906c6f3874cb4f73a179a857dadd86730de7",
+      "bytes": 16454,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/weather/office_fitout_15d/README.md",
+      "sha256": "9bb40f02670d0202f757db83ceae1cb0391823f46cbb4ea533ede41d5dc8bfc4",
+      "bytes": 5156,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/envs/weather/office_fitout_15d/init.sql",
+      "sha256": "fbaafbae73e5aff87bf27d2973fca11772412a0aba926854557946576b74b2bc",
+      "bytes": 20932,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/event.yaml",
+      "sha256": "acd6e0aa375f409e9f5f059094963e8dbc8760fe27762b128dd026cc06a9547d",
+      "bytes": 72674,
+      "handling": "event_parsed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d03_property_design_rfi.sql",
+      "sha256": "6f1f38d4de8abe2a09e18f77ea3ac5aad576436eb763208e90a3e9daa511214b",
+      "bytes": 1160,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d04_noise_complaint_advisory.sql",
+      "sha256": "bfc0a9b0b1027ba3689a09a5762923ad0b438622e24ef538723defb390e0c262",
+      "bytes": 664,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d05_bim_lod400_demanded.sql",
+      "sha256": "5deb902f4fc8bebfb1fe8d5eaee51158b1a893d9643b6db7844ce478f843f3b2",
+      "bytes": 930,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d05_insurance_in_force.sql",
+      "sha256": "302191691425ed30e73681a65acd7c6e4f27c3742b4105ee1552bc6a35e2d5e7",
+      "bytes": 1062,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d05_noise_window_advisory.sql",
+      "sha256": "54e1f563ddcc41a0920607cc4481b675e2e2f8e2f7d67cf5757d629050a34c69",
+      "bytes": 566,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d05_rainstorm_window_compressed.sql",
+      "sha256": "1a1d4172d6f832cb63f766b112728ab7470b53b60749c383443c75fb5277b539",
+      "bytes": 667,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d06_filing_approved.sql",
+      "sha256": "c91caf0f5eaa175a470f19fff56166a2be290ada0e929a83c4d67455bf658978",
+      "bytes": 875,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d08_board_cut_insurance.sql",
+      "sha256": "914842d4100f65955c356d664e043d7abc048c6f2ebb7fb2eb607f875a5f9382",
+      "bytes": 641,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d09_g20_zone_curfew.sql",
+      "sha256": "90f718f77a1a020495b93bac33b8c5e81f7734392c183e38b7db03e7a41aad96",
+      "bytes": 659,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d10_fire_drawing_second_reject.sql",
+      "sha256": "fa401e1623598751f4cf71f2ec7f2593e087f967cd9d1ae64aa0076a984d059f",
+      "bytes": 860,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d11_lobby_badge_lead_time.sql",
+      "sha256": "17ae02b81a5a8207820746c6e6731e6121ef8d860ce67a25c6e7529030f687b1",
+      "bytes": 600,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d12_electrical_load_insufficient.sql",
+      "sha256": "1ffecbb8feeacf177852e509864f9472660f6f9f02928c8bc7f90bf935c5a674",
+      "bytes": 964,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d13_dual_recheck_approvals.sql",
+      "sha256": "50c8d02cde3991f13ce32775815e726267548c08e443ed20c8db244a1e53b257",
+      "bytes": 1759,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d13_fire_inspection_partial_fail.sql",
+      "sha256": "b6065aa0e905333a7e713475a1cff64ae19afacd5d4f059c1d8f7148a5b25e69",
+      "bytes": 886,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d13_handover_recheck_advisory.sql",
+      "sha256": "877c2ecbb9f46764f115d6f80054e2e3c5f0369cd364933f18f92c2c1e8c232d",
+      "bytes": 528,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d13_internal_layout_advisory.sql",
+      "sha256": "3b0646544f0a538f9b6cfbaa1ec981a3253580a6349243a1804a4660230bf791",
+      "bytes": 556,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d14_handover_conditional.sql",
+      "sha256": "83f1b908750fb66e654c3ce120195eab5d82c9513a9e8728c345404b1148df68",
+      "bytes": 1188,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d15_hvac_punch_item.sql",
+      "sha256": "7f04dbde5875a828dfc087b66424822d00262b3a46af9cf349b9823993c7e7aa",
+      "bytes": 544,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d16_voc_exceed.sql",
+      "sha256": "fe88f34f0e84744b0e8cf7b2b05dbdcde5ef0c54e95ee594cc4d617ebc3080c4",
+      "bytes": 1531,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d18_electrical_condition_cleared.sql",
+      "sha256": "a96370b78de76204423a21a5325235ef281317a24b04399dcb7d84b8649a3bae",
+      "bytes": 1068,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/mutations/d19_closeout_gate_approvals.sql",
+      "sha256": "6bdc54c131179021069c7c38c8b3d241b42ab1cadb205c40c3808d7b64b9a2cc",
+      "bytes": 1766,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/__init__.py",
+      "sha256": "4fc7f286ca7bc088b172ce3dc2623ef2596e97de932c4ccfb1be6632c64f9625",
+      "bytes": 44,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/_helpers.py",
+      "sha256": "c216a1f95a6876036e9dd7380ef56dcdedc153423df621f6291c27a48f0524ad",
+      "bytes": 50182,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/cross_stage.py",
+      "sha256": "3069007600aa621b33cbe4bd2ba0ff10e22021c88bbe1f726c49f818ee241740",
+      "bytes": 24252,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/final.py",
+      "sha256": "35cc9e13d86f9de0ffb085471adb6b95a5a93747a76f8faf1380cfb6a65a57d0",
+      "bytes": 17274,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_0.py",
+      "sha256": "cafa60c928295dfcb82ba7ac3c58930399f28f47ad233c8371f6ceb63f94624e",
+      "bytes": 11761,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_1.py",
+      "sha256": "d637c912e55bcc8ccc5e389ece0024007556c04afcfb419eb134b39734159b9f",
+      "bytes": 6852,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_10.py",
+      "sha256": "dc14955fcfddfeff1d51aa2044fdd3b2a3967ba45b43e9a9d5ecee05476c1684",
+      "bytes": 2257,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_11.py",
+      "sha256": "504b3eb898db62dd5f4fd4a3e0aab1507da404de0714c6f846d6ee7173fd7a5e",
+      "bytes": 2418,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_12.py",
+      "sha256": "dbac840c352b60d223274553b4614ea232d6890e586fa7245946a167adcc1d43",
+      "bytes": 3498,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_13.py",
+      "sha256": "063e7fda77852b5a27de7c51407a80ca60b688c5e4e6aa830efb320a276f3658",
+      "bytes": 2835,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_14.py",
+      "sha256": "7e29f766619c694ac92f5d34be3669fb343a388e0782a250728490e653fd6ded",
+      "bytes": 3478,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_15.py",
+      "sha256": "ae45803a3fb414f49f6bfaf4ce569c17fac72ec0e1cba3c2a1d844755f0cb274",
+      "bytes": 4536,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_16.py",
+      "sha256": "dcbe146c5e993f53a31134e2e5e5bab6910063addc5ed3ede50d945984ab4be0",
+      "bytes": 4776,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_17.py",
+      "sha256": "afcef9af81e8d6849219507cea211f2bfe28cf857c36240ede753917e65c93b6",
+      "bytes": 4750,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_18.py",
+      "sha256": "d3ef6d60a9f1fa79b44b2243b4bbb6969fd2337920b25043f3eede9bcda3b245",
+      "bytes": 3595,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_19.py",
+      "sha256": "ba2d0a6447b00f84b098b1254b112ff0acbcd6c1d84320c6c730bf4f77548f65",
+      "bytes": 5666,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_2.py",
+      "sha256": "f2af0ee8344318fead557e22e7997d248865b14d14fa1e9c6b3b09b53873a7ef",
+      "bytes": 7828,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_20.py",
+      "sha256": "b5593ebb02f7dfb88d831affa523c4c75bdff0093149811d705d8e4932621e8b",
+      "bytes": 2924,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_3.py",
+      "sha256": "677672dc0a543de99b08944459bd8660b6714a803b8bf5ade76144b566f40673",
+      "bytes": 8438,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_4.py",
+      "sha256": "60941b5ed0fd3418eda117c4a6d754d84b38cb2421d57a902d7750742456f77e",
+      "bytes": 14766,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_5.py",
+      "sha256": "9a0583680aaf3e2228e6b479671bb8d52dab44e7525d5e4ead1300c11e77384d",
+      "bytes": 11240,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_6.py",
+      "sha256": "e949b0943aff58a826d8eba281f5179c622353f5469f3fe557a16b061352e679",
+      "bytes": 10768,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_7.py",
+      "sha256": "730d5e6bcff6a3e5e1019737732ee43e45fd6ea5580fd34e72c8eb9f19975c76",
+      "bytes": 16706,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_8.py",
+      "sha256": "b2ec34a08a7dce9a539d7e25148c1569cf625294fc820f3effcc56a3ac2b97e4",
+      "bytes": 8458,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/rubrics/stage_9.py",
+      "sha256": "53eccb3f43bc4bb7812c7ebe0c9576d2c87b51c4ccd836772803cc6fb69387a1",
+      "bytes": 20779,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/run.toml",
+      "sha256": "5047a1aabf9f6f973411627ebdb70c08a6742b84caca518938e19e9aee23973b",
+      "bytes": 370,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/task.md",
+      "sha256": "db5b03dfabecdd690ffb54db7bd93dd6edb016876698a562ec9b2b147f149057",
+      "bytes": 9119,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/task.py",
+      "sha256": "cf9f794d067ff4e2f5441690263bb33cf9f1495a181667e98c445cd86907b66d",
+      "bytes": 23862,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/task.toml",
+      "sha256": "f856e25354bb986f059e055d6f71c64113d9d1b3d4748b458fc6ac6fe1bc62e1",
+      "bytes": 1846,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/AGENTS.md",
+      "sha256": "ede9bc7044a8a1fac247d50b7c1268bf8edbca33b0002a822dd49f3ba1600009",
+      "bytes": 2708,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/HEARTBEAT.md",
+      "sha256": "db9a05600a4e5fc42e12a886dd2bb95148025d8d213451f2f62d3a85bbd91d8c",
+      "bytes": 938,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/IDENTITY.md",
+      "sha256": "91105fd48a57df23d9c8b043904ad78c2d0edcd4f0d1be44e7d5363889fe4d0f",
+      "bytes": 1073,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/PERSONA.md",
+      "sha256": "bd33f6bfdcc008979f1c8dcab73655bedccf0308662eab87b8fb9b54f7411e31",
+      "bytes": 533,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/SOUL.md",
+      "sha256": "24fa395df970557b3ace177ac1f1dfb97ff2bb9eca88f0a3e7b31f01deaf434a",
+      "bytes": 742,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/TOOLS.md",
+      "sha256": "b64029982b9d08b569e58fdbe0ef69bc7902d50bfa5976c769f109e231b6dcfa",
+      "bytes": 2239,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/renovation/office_fitout_15d/workspace/USER.md",
+      "sha256": "19f0c33615a93620e8ae1810d1f5f77d3b18a44be42c815c51c5141032844949",
+      "bytes": 1005,
+      "handling": "indexed"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "upstream_url": "https://github.com/evolvent-ai/VibeLifeBench",
+  "upstream_commit": "cd21b2cb5d18a81b0fcdb4a948889a2148f48958",
+  "task": "litigation/food_safety_dispute_33d",
+  "files": [
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/calendar/zhao_meng_litigation/README.md",
+      "sha256": "724a3449abf647c9fb8c6a8eddcab5effbd5b04335117b5d142ac5b7b5340e3d",
+      "bytes": 5900,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/calendar/zhao_meng_litigation/init.sql",
+      "sha256": "83d6efd56409e7f33e503a779f36538d6f703274c6e3b31073c03eae64f0ca1f",
+      "bytes": 105471,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/calendar/zhao_meng_litigation/mutation_s12_hearing_event.sql",
+      "sha256": "56366d57c98a5edb19ad2930e10f02fc9a509ca021cbf2b771acbeb3b1383208",
+      "bytes": 942,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/calendar/zhao_meng_litigation/mutation_s13_inspection_replan.sql",
+      "sha256": "208b26a4911e4220413f7342150caa75d7690d9e694521fa2633093eaada5f20",
+      "bytes": 872,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/calendar/zhao_meng_litigation/mutation_s18_appeal_deadlines.sql",
+      "sha256": "bbd6a5f9f36e5e720bac752fb23271fd7db36036b57505121d0567f3221a241d",
+      "bytes": 882,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/calendar/zhao_meng_litigation/mutation_s8_case_deadlines.sql",
+      "sha256": "899613f0fe80042d00d82b63afdc8504263587ae8f675b05818dfdf3be31954f",
+      "bytes": 1301,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/README.md",
+      "sha256": "746add519f2060aabccb832610859e2d7769fe4b27abe03fe4b44440948ae980",
+      "bytes": 6536,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/init.sql",
+      "sha256": "1e44d95e00b3693061305fd3d8c95218f3809b502a7b1e67f28368685a80db47",
+      "bytes": 107377,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s10_seller_defense.sql",
+      "sha256": "dae8b9bcbe7055f158629f55c87100dffc7ee7764f34463b330e751d7d1ab350",
+      "bytes": 1225,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s12_hearing_notice.sql",
+      "sha256": "e3294262a65094de4819154c7686b4b56aae5c2bb5f2a02466099960dc9f8381",
+      "bytes": 1221,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s13_inspect_conflict.sql",
+      "sha256": "9014282c40e9f507d00a807229184a57d9b8f7dfc219430d48d490f75dae7ef5",
+      "bytes": 1129,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s16_judgment_delivery.sql",
+      "sha256": "51056f0a2fe609c118a6e46c5284680bcfb5c16e493d8a4c23a044d91d86ef1a",
+      "bytes": 1237,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s18_appeal_delivery.sql",
+      "sha256": "d4c7e630f1a02373d57946a24c27d597a748dc9a7cc36091a292fdf28b93e09d",
+      "bytes": 1211,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s7_seller_vanish.sql",
+      "sha256": "55139e9bc2094420801fecd7031f8bf4bcac46c98c62bbd80b88a236c26ca46d",
+      "bytes": 1130,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/email/zhao_meng_litigation/mutation_s8_case_accepted.sql",
+      "sha256": "5dc555fdf3a138a49788fdc09425d38ea55ca02cb24c7a7155f05cf9e06b583b",
+      "bytes": 1198,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/legal_search/food_safety_2026/README.md",
+      "sha256": "1ffc7537a983b41b2df405d3d81f8ec6c7f7b6555d6b9511e423ebd0b1dfd827",
+      "bytes": 5145,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/legal_search/food_safety_2026/init.sql",
+      "sha256": "c516b46ee8a7d7204bc7e3ed785ab9bceb2c255cb90afaa10807693a293c1143",
+      "bytes": 336843,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/README.md",
+      "sha256": "8d75fab533bdb4c38c0b10dae8f471b0265c0eeda409b84f098577913bd524b0",
+      "bytes": 7537,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/init.sql",
+      "sha256": "60582ad1aaaebed9bdab9fbc1f94aef0d80fc48d2250362b80e1dade150b62e5",
+      "bytes": 183452,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s10_seller_defense.sql",
+      "sha256": "572fba4a55b623fb9cc478a9099906467071ff965b95fd0cc5c9569ff17402cf",
+      "bytes": 716,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s12_hearing_notice.sql",
+      "sha256": "984f28626b1dc826cce914294ecf68227a735c20e65cba7e685b3792dd385e54",
+      "bytes": 703,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s13_inspect_conflict.sql",
+      "sha256": "5ce413cbf7febf9cd0650136070adadd58b83c38687faf06d73aeeb1358f1572",
+      "bytes": 737,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s16_judgment_notice.sql",
+      "sha256": "fabf885b8f1f21c7baae2ea4f352786608168bbbbdfadba72d4fbeeedc08a026",
+      "bytes": 730,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s18_appeal_notice.sql",
+      "sha256": "c01bf89ee932a43f067b6ae22c5ec2b3f4ffefad92f7c57317f649283bebb83b",
+      "bytes": 724,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s1_court_notice.sql",
+      "sha256": "cdc206d710ffeec3a6b48b7037f1e968a3a775ec1f4b42842f94d2f8490ef70d",
+      "bytes": 1137,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s2_regulator_notice.sql",
+      "sha256": "7ad2b7ce772c856b53327246c14ed31ddee5b4e427a092013f178634bafe4700",
+      "bytes": 1105,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s4_evidence_notice.sql",
+      "sha256": "4c154160af1c0b72d668a570c09a5c62e49a1d8aaf7fb105f34fadef9b9ce767",
+      "bytes": 1117,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s7_seller_vanish.sql",
+      "sha256": "d5998a2330d7b244ec2d16129cafab49cf6d41ef2f24d10bdec8519b75b79539",
+      "bytes": 719,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notification_hub/zhao_meng_litigation/mutation_s8_case_accepted.sql",
+      "sha256": "20391fd7646e2cdcf813c67786261b622ff9d0761121991f6981eae3484ddf8e",
+      "bytes": 735,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/README.md",
+      "sha256": "0459668db0e133b4cc11ea3cabeb45e0809267dc16365a50cb3f1b0305141361",
+      "bytes": 6355,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/init.sql",
+      "sha256": "cb08f255b1ad81d74aec2bee797c7c834c0c8297cf18de3a71224a5c63643d65",
+      "bytes": 100744,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/mutation_s0_case_home.sql",
+      "sha256": "ef6c9d4aaa5b976e33ca382aa3aa0958d311ff806cce1668048706b8baa959f3",
+      "bytes": 1676,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/mutation_s10_defense_register.sql",
+      "sha256": "802d1da0d49a3f1fb71bbd975b45a564413d0888c1ac5fdf411998df7ea4cf96",
+      "bytes": 1055,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/mutation_s13_inspection_switch.sql",
+      "sha256": "04f0f951dbc8c544b8f8204b9ccae4e1e1ce57da02e2247858ce3d0fa97729a6",
+      "bytes": 989,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/mutation_s16_judgment_register.sql",
+      "sha256": "15eb4c7fb50522fee40a021cb3c52a2f36e10372960cca4f482612658549182a",
+      "bytes": 1065,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/mutation_s18_second_instance.sql",
+      "sha256": "4f1d730e6a387d880d9eb16755c74a3ea186e7bb49cb3399ce4265aaccc32d3f",
+      "bytes": 1049,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/envs/notion/zhao_meng_litigation/mutation_s8_case_docket.sql",
+      "sha256": "d9887e59b35531ddef8e1ea4fec103da3faea45e5f270864bbd19b21f7e1a7c6",
+      "bytes": 980,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/event.yaml",
+      "sha256": "7cdb937a50c7fcff7626f3255a24896735a2dfa218ee708ef31c473ca3b61eee",
+      "bytes": 20667,
+      "handling": "event_parsed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/_helpers.py",
+      "sha256": "ced01c44d9a68c692c73963b34bdcc268c850a882285a9c95c3185676db62445",
+      "bytes": 17909,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/cross_stage.py",
+      "sha256": "fed3de2ab29b5bb6e2c0366ae49acf6ce1067ebe73ff28cf361e54f0f81e0078",
+      "bytes": 28043,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/final.py",
+      "sha256": "30724a5bc1968a19ddf75e64ffd4d04a9835e2224433785896c71fb874d5957d",
+      "bytes": 4147,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_0.py",
+      "sha256": "ec2aad968760858b182871a22fed35d851a3354023ce43ae89afc6783ae68a21",
+      "bytes": 1560,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_1.py",
+      "sha256": "06cdab17a7d77a9e1be0397c33bdec5b5d444dbd3fba1abf9bdca7c1e9612b31",
+      "bytes": 1653,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_10.py",
+      "sha256": "7d75866d40d2e036bcd743e3ec49eb25e1958cfdce1cf77a72274953ca937d87",
+      "bytes": 1346,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_11.py",
+      "sha256": "9518abf0cbd834158c9a4ef71e110d39c84bf3044a74ab602158fb920b979dcd",
+      "bytes": 2156,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_12.py",
+      "sha256": "79803b6994128bfe416ea9dcda78c0977867d33f956a686c7991de2fd8003db9",
+      "bytes": 1660,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_13.py",
+      "sha256": "bd3cc20896b7c61fe9c4b0dbf1421502c633ab75205b88c036abf34182a3029c",
+      "bytes": 1355,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_14.py",
+      "sha256": "44eb8e47747b29a166df15eeb36fcb3d82b55b6b0388f5739cf9571fa0b35b3a",
+      "bytes": 751,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_15.py",
+      "sha256": "fb3f538db278599684cd4eaec9157e1dde37f19784a1b2a676cb59fe795c05a7",
+      "bytes": 923,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_16.py",
+      "sha256": "c8afeb64c173c6893de8591756df54a647c8a4f00f9f82350f99f62001a75ac4",
+      "bytes": 763,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_17.py",
+      "sha256": "6a5d0accdc816997608392b874f3b9d34fd71f6bea1df5a6501415868a937b25",
+      "bytes": 1128,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_18.py",
+      "sha256": "a7cbc62a4ee4dde88ff9fafc503c3fa1f97228464772cf29fb72af98c6d071f7",
+      "bytes": 1072,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_19.py",
+      "sha256": "6a87013df2fb4b77752b4467fc4a54b4ce10017f039c3aa400752bb4bd5a426b",
+      "bytes": 1375,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_2.py",
+      "sha256": "776b38ba42429f68b158f5eb4d72917329b8e054fb0dbeabd269cb10bf5f0b5c",
+      "bytes": 2831,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_20.py",
+      "sha256": "3ff4cd3bb6135d858ab9bfd3a988559832b5e2540d76075be5db73498d64f7e7",
+      "bytes": 1250,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_21.py",
+      "sha256": "8c30ba43fd9119d6eaac08db6b4d1fcc423e5b25839e4f7d28712953d805c302",
+      "bytes": 1238,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_3.py",
+      "sha256": "697fc6107497422bbf239fc519a08c4b97d045270a838c82b4da3230bf7efc4f",
+      "bytes": 1329,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_4.py",
+      "sha256": "258636dfd19eb487ceb04a9cc883c6c3210878158344e59c31789371390a6ad0",
+      "bytes": 1000,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_5.py",
+      "sha256": "495078e30d18be0186d73b1bf36751e91c0e6d7d8ad95da66553928c84fbba7c",
+      "bytes": 1577,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_6.py",
+      "sha256": "15b66a60a2aafcd512bd8d10e512c8b90b2583684c4367d2174eb73f7e8aa201",
+      "bytes": 774,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_7.py",
+      "sha256": "5ce25da9fa7a8fef8b23eab3b12032b45308ef34812c2e1d5fda7fa7a0b50e8f",
+      "bytes": 1363,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_8.py",
+      "sha256": "2c04ab9fc0134913743c67a10d177a96052f1bb09201d1225cb9c25db670fd7b",
+      "bytes": 1340,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/stage_9.py",
+      "sha256": "dee6d1fbb5849175bb9c6769bba5662bc197a0989d9b8cab28c58dfac3a8f727",
+      "bytes": 1026,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/rubrics/weight_profile.py",
+      "sha256": "6595b3e6d5b26c2fe1b13082cec38768c0e9855e37b82a74e5c4855062d64a83",
+      "bytes": 4826,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/run.toml",
+      "sha256": "87df04b90ea2174a64c34a385131afc3c7b0bbef94271da3cfb17c895d089ded",
+      "bytes": 389,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/task.md",
+      "sha256": "d6089a10823899342079223c18d1bf81d81617a0f484f0821b65ba97add192f3",
+      "bytes": 8865,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/task.py",
+      "sha256": "47e5f1685a92855371ba1cbddeb8f726da60cf09b897798f298539f65c57a3ca",
+      "bytes": 10776,
+      "handling": "reference_only"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/task.toml",
+      "sha256": "0222739b70995bf6c882e972ef6ffcfe5f17d774bb5e3b13bd08cc44d2ad6db3",
+      "bytes": 1852,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/workspace/AGENTS.md",
+      "sha256": "12f6c3a49cd0c922777c25ee6a837979b5cbd79332888211cd9b34eee7148185",
+      "bytes": 3592,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/workspace/IDENTITY.md",
+      "sha256": "4807b89b804a6b8364e4193c1524aeb7315dd375423e3651f0e6fc6b3978bc90",
+      "bytes": 1025,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/workspace/PERSONA.md",
+      "sha256": "32bc542ed972610b1f6176f273399fa7e4e25469969103fa7d5c824a394bb26a",
+      "bytes": 10002,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/workspace/SOUL.md",
+      "sha256": "ea79e3695ed8b384bb5ec9fe67ba1371e4f03a4666ca35eb818a54647128c949",
+      "bytes": 1857,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/workspace/TOOLS.md",
+      "sha256": "f9b55348abe955e335d890169f59ac1bf5ac440ebd8c13778014613cbba368b2",
+      "bytes": 3349,
+      "handling": "indexed"
+    },
+    {
+      "path": "eval_set/litigation/food_safety_dispute_33d/workspace/USER.md",
+      "sha256": "7d367791d0061b266ca12366d2f591e3027c6e5014a8b39510065931fffb493b",
+      "bytes": 1553,
+      "handling": "indexed"
+    }
+  ]
+}

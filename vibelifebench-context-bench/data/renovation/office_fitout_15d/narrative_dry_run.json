@@ -1,0 +1,107 @@
+{
+  "task": "office_fitout_15d",
+  "dry_run": true,
+  "stage_count": 21,
+  "planned_calls": 720,
+  "estimated_input_chars": 7819734,
+  "estimated_input_tokens_rough": 3909867,
+  "planned_record_count": 2342,
+  "planned_event_count": 85,
+  "unplanned_event_record_ids": [],
+  "uncertain_input_record_count": 2233,
+  "excluded_reference_records": 14,
+  "stages": {
+    "0": {
+      "record_count": 2234,
+      "batch_count": 699
+    },
+    "1": {
+      "record_count": 2,
+      "batch_count": 1
+    },
+    "2": {
+      "record_count": 3,
+      "batch_count": 1
+    },
+    "3": {
+      "record_count": 3,
+      "batch_count": 1
+    },
+    "4": {
+      "record_count": 5,
+      "batch_count": 1
+    },
+    "5": {
+      "record_count": 9,
+      "batch_count": 1
+    },
+    "6": {
+      "record_count": 5,
+      "batch_count": 1
+    },
+    "7": {
+      "record_count": 6,
+      "batch_count": 1
+    },
+    "8": {
+      "record_count": 7,
+      "batch_count": 1
+    },
+    "9": {
+      "record_count": 6,
+      "batch_count": 1
+    },
+    "10": {
+      "record_count": 4,
+      "batch_count": 1
+    },
+    "11": {
+      "record_count": 7,
+      "batch_count": 1
+    },
+    "12": {
+      "record_count": 7,
+      "batch_count": 1
+    },
+    "13": {
+      "record_count": 14,
+      "batch_count": 2
+    },
+    "14": {
+      "record_count": 5,
+      "batch_count": 1
+    },
+    "15": {
+      "record_count": 4,
+      "batch_count": 1
+    },
+    "16": {
+      "record_count": 5,
+      "batch_count": 1
+    },
+    "17": {
+      "record_count": 3,
+      "batch_count": 1
+    },
+    "18": {
+      "record_count": 5,
+      "batch_count": 1
+    },
+    "19": {
+      "record_count": 7,
+      "batch_count": 1
+    },
+    "20": {
+      "record_count": 1,
+      "batch_count": 1
+    }
+  },
+  "manual_review_required": [
+    "initial environment first-visible timestamps are unspecified",
+    "SQL statements are preserved but database effects are not semantically resolved",
+    "SQL, JSON, and JSONL seed representations may overlap",
+    "model narrative and conflicts cannot be validated without an actual API response"
+  ],
+  "model": null,
+  "max_input_chars": 12000
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "renovation.office_fitout_15d.stage_01.perception",
+    "task_id": "office_fitout_15d",
+    "domain": "renovation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-07-05",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_01/perception_context.md",
+    "question": "申品的760000元主工程报价是否另列设计费、物业押金和保险费？",
+    "ground_truth": "Yes",
+    "explanation": "主工程报价之外另列约40000元设计费、30000元押金及保险费。",
+    "evidence_quotes": [
+      "约760000元主工程费用；约40000元设计费、30000元物业押金及保险费不在主工程报价内"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 5,
+        "start_char": 1099,
+        "end_char": 1146
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.office_fitout_15d.stage_01.search",
+    "task_id": "office_fitout_15d",
+    "domain": "renovation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-07-05",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_01/search_context.md",
+    "question": "项目最初要求的300平方米总供电下限是否只有9kW？",
+    "ground_truth": "No",
+    "explanation": "起初的标准是每100平方米至少4kW，300平方米合计至少12kW。",
+    "evidence_quotes": [
+      "每100平方米可用供电容量至少4kW，即300平方米总计至少12kW"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 1,
+        "start_char": 214,
+        "end_char": 248
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

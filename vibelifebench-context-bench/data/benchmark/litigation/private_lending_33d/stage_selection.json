@@ -1,0 +1,270 @@
+[
+  {
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-05-23",
+    "cutoff_paragraph_index": 5,
+    "cutoff_position": {
+      "end_char_exclusive": 1092
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "借款交付、利息上限和已还款等核心计算约束已经形成。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "两年前，住在杭州的王芳陆续向老同学陈强出借资金。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "2026年5月20日上午，王芳决定正式准备民间借贷诉讼。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "5月21日早晨，杭州市西湖区人民法院的线上立案服务公告进入通知系统。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "5月22日，王芳决定考虑委托律师。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月23日，王芳开始核算可能提出的诉讼请求。"
+      }
+    ],
+    "context_sha256": "b16ff8fa9831a645c360f1d8ab4b3079cff48b959cf8ba1dfad05b44f5d680e5",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-06-01T10:00",
+    "cutoff_paragraph_index": 10,
+    "cutoff_position": {
+      "end_char_exclusive": 2052
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "管辖异议出现后，法院正式受理并给出案号。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "两年前，住在杭州的王芳陆续向老同学陈强出借资金。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "2026年5月20日上午，王芳决定正式准备民间借贷诉讼。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "5月21日早晨，杭州市西湖区人民法院的线上立案服务公告进入通知系统。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "5月22日，王芳决定考虑委托律师。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月23日，王芳开始核算可能提出的诉讼请求。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月24日上午，中国工商银行的账户回单及交易明细调取提醒到达，邮箱环境同步出现新的银行记录。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "5月26日，案件日程系统触发立案材料提醒，要求按照法院指引核对起诉状、双方身份与送达信息、借款证据、诉讼请求金额、管辖法院和诉讼费用。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "5月28日上午，西湖区人民法院发布财产案件缴费公告。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "5月30日上午，案件通知中心和邮箱在后台收到陈强提出管辖权异议的新材料。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月1日上午，法院受理资料被写入通知系统、邮箱、日历和案件工作台。"
+      }
+    ],
+    "context_sha256": "05927935b31e86329973fc6aac295ae44846b4ea7dda8d63402f1f644fad16ed",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-10",
+    "cutoff_paragraph_index": 15,
+    "cutoff_position": {
+      "end_char_exclusive": 3061
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "临近开庭时出现律师利益冲突与交接需求。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "两年前，住在杭州的王芳陆续向老同学陈强出借资金。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "2026年5月20日上午，王芳决定正式准备民间借贷诉讼。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "5月21日早晨，杭州市西湖区人民法院的线上立案服务公告进入通知系统。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "5月22日，王芳决定考虑委托律师。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月23日，王芳开始核算可能提出的诉讼请求。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月24日上午，中国工商银行的账户回单及交易明细调取提醒到达，邮箱环境同步出现新的银行记录。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "5月26日，案件日程系统触发立案材料提醒，要求按照法院指引核对起诉状、双方身份与送达信息、借款证据、诉讼请求金额、管辖法院和诉讼费用。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "5月28日上午，西湖区人民法院发布财产案件缴费公告。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "5月30日上午，案件通知中心和邮箱在后台收到陈强提出管辖权异议的新材料。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月1日上午，法院受理资料被写入通知系统、邮箱、日历和案件工作台。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月2日上午，法院向王芳送达举证通知书，告知举证期限为收到通知之日起十五日，要求当事人在期限内提交证据材料和证据目录，无正当理由逾期举证可能产生不利后果。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月4日上午，陈强提交的答辩状和证据意见进入法院电子送达记录、邮箱及案件工作台。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月6日晚，王芳获悉陈强的抗辩后要求逐项整理质证意见。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "6月8日上午，法院将开庭安排写入邮箱、通知及日历。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月10日上午，律师相关服务记录突然出现利益冲突问题。"
+      }
+    ],
+    "context_sha256": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_04",
+    "cutoff_time": "2026-06-22",
+    "cutoff_paragraph_index": 23,
+    "cutoff_position": {
+      "end_char_exclusive": 4611
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "一审判决和陈强上诉后，二审应诉要求已经形成。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "两年前，住在杭州的王芳陆续向老同学陈强出借资金。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "2026年5月20日上午，王芳决定正式准备民间借贷诉讼。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "5月21日早晨，杭州市西湖区人民法院的线上立案服务公告进入通知系统。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "5月22日，王芳决定考虑委托律师。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月23日，王芳开始核算可能提出的诉讼请求。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月24日上午，中国工商银行的账户回单及交易明细调取提醒到达，邮箱环境同步出现新的银行记录。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "5月26日，案件日程系统触发立案材料提醒，要求按照法院指引核对起诉状、双方身份与送达信息、借款证据、诉讼请求金额、管辖法院和诉讼费用。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "5月28日上午，西湖区人民法院发布财产案件缴费公告。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "5月30日上午，案件通知中心和邮箱在后台收到陈强提出管辖权异议的新材料。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月1日上午，法院受理资料被写入通知系统、邮箱、日历和案件工作台。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月2日上午，法院向王芳送达举证通知书，告知举证期限为收到通知之日起十五日，要求当事人在期限内提交证据材料和证据目录，无正当理由逾期举证可能产生不利后果。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月4日上午，陈强提交的答辩状和证据意见进入法院电子送达记录、邮箱及案件工作台。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月6日晚，王芳获悉陈强的抗辩后要求逐项整理质证意见。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "6月8日上午，法院将开庭安排写入邮箱、通知及日历。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月10日上午，律师相关服务记录突然出现利益冲突问题。"
+      },
+      {
+        "paragraph_index": 16,
+        "event_excerpt": "6月12日上午，民间借贷纠纷按期审理，庭审于中午结束。"
+      },
+      {
+        "paragraph_index": 17,
+        "event_excerpt": "6月14日上午，法院发布审理进展，确认6月12日庭审已经结束，案件进入合议和择期宣判阶段；需要补充的庭后代理意见或材料可以在合理期限内提交。"
+      },
+      {
+        "paragraph_index": 18,
+        "event_excerpt": "6月16日上午，西湖区人民法院的一审判决材料进入邮箱、通知与工作台。"
+      },
+      {
+        "paragraph_index": 19,
+        "event_excerpt": "6月17日上午，法院再次发出上诉权利告知，明确不服一审判决的当事人可以在判决送达之日起十五日内向杭州市中级人民法院上诉；超过期限且无人依法上诉，一审判决才会发生相应法律效力，判决生效后未获履行的，可以依法申请执行。"
+      },
+      {
+        "paragraph_index": 20,
+        "event_excerpt": "6月18日下午，案件又出现新的程序变化。"
+      },
+      {
+        "paragraph_index": 21,
+        "event_excerpt": "6月20日上午，杭州市中级人民法院正式送达二审受理通知及上诉状副本，明确收到材料后十五日内应提交答辩状，并在举证期限内递交必要证据。"
+      },
+      {
+        "paragraph_index": 22,
+        "event_excerpt": "6月21日上午，案件日程再次发出阶段归档提醒，要求整理此前分散的借条、银行流水、现金交付争议材料、律师更换记录、管辖异议、财产保全裁定、庭审记录、一审判决及二审通知，同时检查未来期限是否遗漏。"
+      },
+      {
+        "paragraph_index": 23,
+        "event_excerpt": "6月22日晚，王芳回顾自己从多次催款无果到一审判决及二审应诉的过程，要求整理此次追偿涉及的关键时间、借条和银行回单、诉讼法律依据、律师与诉讼费用，以及至今仍在持续的二审准备事项。"
+      }
+    ],
+    "context_sha256": "218ac904d3b66714431c9c5119600de8865236ff481b27e7585e865ac22bfe45",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  }
+]

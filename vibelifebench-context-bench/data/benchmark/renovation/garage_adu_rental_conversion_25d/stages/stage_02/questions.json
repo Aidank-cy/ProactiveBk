@@ -1,0 +1,60 @@
+[
+  {
+    "question_id": "renovation.garage_adu_rental_conversion_25d.stage_02.perception",
+    "task_id": "garage_adu_rental_conversion_25d",
+    "domain": "renovation",
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-08-09",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_02/perception_context.md",
+    "question": "低价施工队的158000元方案是否已包含逃生窗、报警和最终检查协调？",
+    "ground_truth": "No",
+    "explanation": "该方案把这些项目列为可选或排除。",
+    "evidence_quotes": [
+      "把紧急逃生窗、烟感和一氧化碳报警、许可补件回应以及最终检查协调都列为可选或排除项目"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 8,
+        "start_char": 1844,
+        "end_char": 1885
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.garage_adu_rental_conversion_25d.stage_02.search",
+    "task_id": "garage_adu_rental_conversion_25d",
+    "domain": "renovation",
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-08-09",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_02/search_context.md",
+    "question": "低价施工队建议申报工作室的做法是否与此前的住宅用途许可要求冲突？",
+    "ground_truth": "Yes",
+    "explanation": "许可要求说明建筑将用于住宅，而邮件建议按工作室申报以绕开住宅设施。",
+    "evidence_quotes": [
+      "通知要求这些文件共同说明建筑将以住宅用途使用",
+      "可以把车库申报为工作室，这样便不必处理住宅逃生窗和报警要求"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 5,
+        "start_char": 1210,
+        "end_char": 1232
+      },
+      {
+        "paragraph_index": 9,
+        "start_char": 2162,
+        "end_char": 2191
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

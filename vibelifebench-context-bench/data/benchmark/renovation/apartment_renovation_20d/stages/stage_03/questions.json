@@ -1,0 +1,60 @@
+[
+  {
+    "question_id": "renovation.apartment_renovation_20d.stage_03.perception",
+    "task_id": "apartment_renovation_20d",
+    "domain": "renovation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-16",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_03/perception_context.md",
+    "question": "6月16日主卫生间闭水第二次复验是否通过？",
+    "ground_truth": "No",
+    "explanation": "报告WP-0616-02明确写明再次未通过。",
+    "evidence_quotes": [
+      "主卫生间闭水第二次复验仍未通过"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 18,
+        "start_char": 3278,
+        "end_char": 3293
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.apartment_renovation_20d.stage_03.search",
+    "task_id": "apartment_renovation_20d",
+    "domain": "renovation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-16",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_03/search_context.md",
+    "question": "6月11日电气抽检和6月16日防水复验是否分别涉及不同隐蔽工程？",
+    "ground_truth": "Yes",
+    "explanation": "前者涉及厨房漏电保护与线管，后者涉及主卫地漏管根渗漏。",
+    "evidence_quotes": [
+      "厨房支路漏电保护动作测试异常",
+      "地漏管根附近仍然发现轻微渗漏"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 12,
+        "start_char": 2272,
+        "end_char": 2286
+      },
+      {
+        "paragraph_index": 18,
+        "start_char": 3330,
+        "end_char": 3344
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

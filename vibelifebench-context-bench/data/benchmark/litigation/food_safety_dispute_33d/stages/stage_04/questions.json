@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "litigation.food_safety_dispute_33d.stage_04.perception",
+    "task_id": "food_safety_dispute_33d",
+    "domain": "litigation",
+    "stage_id": "stage_04",
+    "cutoff_time": "2026-06-22",
+    "ability": "perception",
+    "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_04/perception_context.md",
+    "question": "环球优选是否已经就一审判决提起上诉？",
+    "ground_truth": "Yes",
+    "explanation": "6月18日中级法院的通知确认了上诉。",
+    "evidence_quotes": [
+      "法院确认环球优选已经就一审判决提起上诉"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 16,
+        "start_char": 2798,
+        "end_char": 2817
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "litigation.food_safety_dispute_33d.stage_04.search",
+    "task_id": "food_safety_dispute_33d",
+    "domain": "litigation",
+    "stage_id": "stage_04",
+    "cutoff_time": "2026-06-22",
+    "ability": "search",
+    "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_04/search_context.md",
+    "question": "6月12日庭审结束时，法院是否当庭宣判？",
+    "ground_truth": "No",
+    "explanation": "庭审结束时法院没有当庭宣判，判决随后才送达。",
+    "evidence_quotes": [
+      "庭审结束时法院没有当庭宣判"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 14,
+        "start_char": 2502,
+        "end_char": 2515
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "active_tasks": [
+    {
+      "domain_folder": "litigation",
+      "task_id": "food_safety_dispute_33d",
+      "active_context_path": "inputs/vibelifebench_6_full_contexts/litigation/food_safety_dispute_33d.md",
+      "source_task_path": "source/VibeLifeBench/eval_set/litigation/food_safety_dispute_33d",
+      "source_format": "native",
+      "context_status": "user_supplied_draft_unverified",
+      "previous_generated_context_path": "data/litigation/food_safety_dispute_33d/full_context.md"
+    },
+    {
+      "domain_folder": "litigation",
+      "task_id": "private_lending_33d",
+      "active_context_path": "inputs/vibelifebench_6_full_contexts/litigation/private_lending_33d.md",
+      "source_task_path": "source/VibeLifeBench/eval_set/litigation/private_lending_33d",
+      "source_format": "native",
+      "context_status": "user_supplied_draft_unverified"
+    },
+    {
+      "domain_folder": "litigation",
+      "task_id": "chengdu_deposit_dispute_recovery_26d",
+      "active_context_path": "inputs/vibelifebench_6_full_contexts/litigation/chengdu_deposit_dispute_recovery_26d.md",
+      "source_task_path": "source/VibeLifeBench/harbor/litigation/chengdu_deposit_dispute_recovery_26d",
+      "source_format": "harbor",
+      "context_status": "user_supplied_draft_unverified",
+      "declared_category": "rental"
+    },
+    {
+      "domain_folder": "renovation",
+      "task_id": "office_fitout_15d",
+      "active_context_path": "inputs/vibelifebench_6_full_contexts/renovation/office_fitout_15d.md",
+      "source_task_path": "source/VibeLifeBench/eval_set/renovation/office_fitout_15d",
+      "source_format": "native",
+      "context_status": "user_supplied_draft_unverified",
+      "previous_generated_context_path": "data/renovation/office_fitout_15d/full_context.md"
+    },
+    {
+      "domain_folder": "renovation",
+      "task_id": "garage_adu_rental_conversion_25d",
+      "active_context_path": "inputs/vibelifebench_6_full_contexts/renovation/garage_adu_rental_conversion_25d.md",
+      "source_task_path": "source/VibeLifeBench/eval_set/renovation/garage_adu_rental_conversion_25d",
+      "source_format": "native",
+      "context_status": "user_supplied_draft_unverified"
+    },
+    {
+      "domain_folder": "renovation",
+      "task_id": "apartment_renovation_20d",
+      "active_context_path": "inputs/vibelifebench_6_full_contexts/renovation/apartment_renovation_20d.md",
+      "source_task_path": "source/VibeLifeBench/harbor/renovation/apartment_renovation_20d",
+      "source_format": "harbor",
+      "context_status": "user_supplied_draft_unverified"
+    }
+  ],
+  "note": "User supplied six narrative drafts; preserve provenance and verify sources before benchmark use."
+}

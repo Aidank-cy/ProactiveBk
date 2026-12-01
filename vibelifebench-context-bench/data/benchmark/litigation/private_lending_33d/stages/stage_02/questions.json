@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "litigation.private_lending_33d.stage_02.perception",
+    "task_id": "private_lending_33d",
+    "domain": "litigation",
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-06-01T10:00",
+    "ability": "perception",
+    "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_02/perception_context.md",
+    "question": "西湖区法院是否已经公布王芳案件的受理结果？",
+    "ground_truth": "Yes",
+    "explanation": "6月1日10时法院正式公布受理结果及案号。",
+    "evidence_quotes": [
+      "10时，杭州市西湖区人民法院正式公布受理结果"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 10,
+        "start_char": 1915,
+        "end_char": 1937
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "litigation.private_lending_33d.stage_02.search",
+    "task_id": "private_lending_33d",
+    "domain": "litigation",
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-06-01T10:00",
+    "ability": "search",
+    "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_02/search_context.md",
+    "question": "陈强提出宁波管辖异议后，王芳此前的工作记录是否已改为只按宁波立案？",
+    "ground_truth": "No",
+    "explanation": "异议出现时，既有工作记录仍以杭州立案方案为主。",
+    "evidence_quotes": [
+      "这项变化发生时，王芳此前保存的工作记录仍以杭州立案方案为主"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 9,
+        "start_char": 1783,
+        "end_char": 1812
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

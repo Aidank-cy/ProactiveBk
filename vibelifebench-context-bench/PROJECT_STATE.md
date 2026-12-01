@@ -22,3 +22,21 @@ Batch 2: two Full Context narratives generated for `litigation/food_safety_dispu
 - GitHub: project code, reports, dry-run outputs, and lossless compressed ledgers were committed to `Aidank-cy/ProactiveBk` on `main` at `90d7010185214625e49ab6688ffda5fed4946a90`.
 - Manual review remains: all uncited initial seed records, exact first-visible time of initial data, conditional SQL effects, source conflicts, and sentence-level fidelity. Do not mark either story factually verified without that review.
 - Next batch readiness: both Full Context drafts and their audits exist. Do not begin question generation or evaluation in this batch.
+
+## User-supplied six-task scope
+
+- On 2026-12-01, the user selected `/home/hzd/vibelifebench_6_full_contexts.zip` as the source of the active task set. Six Markdown contexts and the archive README were copied without modification to `inputs/vibelifebench_6_full_contexts/`; SHA-256 values are in `input_manifest.json`.
+- Active scope is machine-readable in `inputs/active_task_scope.json`: litigation folder — `food_safety_dispute_33d`, `private_lending_33d`, `chengdu_deposit_dispute_recovery_26d`; renovation folder — `office_fitout_15d`, `garage_adu_rental_conversion_25d`, `apartment_renovation_20d`.
+- Four tasks have native `eval_set/` sources. Chengdu deposit and apartment renovation have Harbor task sources in the pinned upstream checkout. The Chengdu task's `task.toml` category is `rental` despite its Harbor litigation folder. The archive README notes variant personal names for this task.
+- These user-supplied texts are active input drafts, not verified Source Fact Ledgers. Their own README says SQL, email, and other environment records were not converted row by row. The two previously generated contexts and audits under `data/` remain intact as comparison artifacts.
+- No question generation, Stage truncation, or model evaluation was started in this scope update.
+
+## Batch A: Stage-based benchmark built
+
+- Source baseline: the six unchanged user-supplied Markdown files listed in `inputs/active_task_scope.json`. The output `full_context.md` files are byte-for-byte copies.
+- Command executed: `PYTHONPATH=src python3 -m vibelifebench_context_bench.batch_a --stages 4 --seed 20261201`. It generated all six tasks independently in `data/benchmark/`.
+- Result: 24 selected Stage cutoffs and 48 questions (24 Perception, 24 Search; Yes 24, No 24). Stage choices, cutoff positions, prior event excerpts, and rationales are in each task's `stage_selection.json`.
+- Context policy: each Stage contains all prior narrative paragraphs through its cutoff. Perception and Search Contexts are separate files with the same historical prefix. Two early Chengdu forward references to the later intermediary proposal were removed until that event appears; source Markdown was unchanged.
+- Validation: evidence quotations and character spans, question schema, stage ordering, source-prefix integrity, first-person patterns, and recognized summary phrases passed; `PYTHONPATH=src pytest -q` passed 16 tests. `data/benchmark/validation_report.md` records the checks.
+- Human review: all 48 questions are `needs_review`; structural checks do not certify Yes/No entailment or the Perception/Search distinction. `data/benchmark/question_review.md` is the review surface. Same-day event timing in office Stage 3 and apartment Stage 4, the Chengdu task category/name variants, and the draft-only source coverage remain noted for review.
+- No formal evaluated-model API call was made. Stop after Batch A and await the user's review of `question_review.md`.

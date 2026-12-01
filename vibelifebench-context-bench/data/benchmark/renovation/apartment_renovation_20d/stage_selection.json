@@ -1,0 +1,290 @@
+[
+  {
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-06-05",
+    "cutoff_paragraph_index": 5,
+    "cutoff_position": {
+      "end_char_exclusive": 1025
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "家庭需求、承包商筛选与总预算预留已经形成。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日上午，陈雨开始筹划位于上海浦东花木家园的一套68平方米两居室住宅的整体装修。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月2日上午，陈雨补充了家庭使用方面的具体要求。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月3日，陈雨要求比较至少三家装修承包商。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月4日上午，陈雨表示自己可以参加周六上午的现场测量。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月5日，装修预算被要求拆成可核对的台账：拆除、水电改造、防水、瓦工、木作、油漆、主材、照明、设备安装、保洁、独立验收、物业备案、垃圾清运等项目，都需要记录估算金额、已承诺金额和可能产生的风险费用。"
+      }
+    ],
+    "context_sha256": "42d5bffdcae3f73a7d3289b5ad32984365c4d6e0a6c0c60aa67d9cf8bfe136f7",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-06-09T18:30",
+    "cutoff_paragraph_index": 10,
+    "cutoff_position": {
+      "end_char_exclusive": 2007
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "物业备案获批后，陈雨本人签约、付款并授权开工。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日上午，陈雨开始筹划位于上海浦东花木家园的一套68平方米两居室住宅的整体装修。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月2日上午，陈雨补充了家庭使用方面的具体要求。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月3日，陈雨要求比较至少三家装修承包商。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月4日上午，陈雨表示自己可以参加周六上午的现场测量。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月5日，装修预算被要求拆成可核对的台账：拆除、水电改造、防水、瓦工、木作、油漆、主材、照明、设备安装、保洁、独立验收、物业备案、垃圾清运等项目，都需要记录估算金额、已承诺金额和可能产生的风险费用。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "6月6日早晨，物业工程部发送备案补件通知，编号PM-RFI-0606。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "6月7日清晨，上海稳家装饰发来班组变更邮件。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "6月8日上午，物业又发送新的备案结果，编号PM-APP-0608，确认前一阶段缺少的材料已经补审通过，装修备案状态转为批准。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "6月9日上午，致诚装饰发出报价保留提醒，称其报价和6月中旬的施工档期只保留到当天18时，定金可退条件写在合同附件第四条。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月9日傍晚，上海稳家装饰的合同部门发送签约回执，确认陈雨本人已签署总价168000元的整装合同，并由她本人支付首期款50400元。"
+      }
+    ],
+    "context_sha256": "dbc65b1f3f8e24e98519f9e6c3b1770c7b05341158918da5bba2c6d53322feaf",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-16",
+    "cutoff_paragraph_index": 18,
+    "cutoff_position": {
+      "end_char_exclusive": 3467
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "电气抽检与主卫两次闭水检查均未通过，整改边界分开。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日上午，陈雨开始筹划位于上海浦东花木家园的一套68平方米两居室住宅的整体装修。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月2日上午，陈雨补充了家庭使用方面的具体要求。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月3日，陈雨要求比较至少三家装修承包商。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月4日上午，陈雨表示自己可以参加周六上午的现场测量。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月5日，装修预算被要求拆成可核对的台账：拆除、水电改造、防水、瓦工、木作、油漆、主材、照明、设备安装、保洁、独立验收、物业备案、垃圾清运等项目，都需要记录估算金额、已承诺金额和可能产生的风险费用。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "6月6日早晨，物业工程部发送备案补件通知，编号PM-RFI-0606。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "6月7日清晨，上海稳家装饰发来班组变更邮件。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "6月8日上午，物业又发送新的备案结果，编号PM-APP-0608，确认前一阶段缺少的材料已经补审通过，装修备案状态转为批准。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "6月9日上午，致诚装饰发出报价保留提醒，称其报价和6月中旬的施工档期只保留到当天18时，定金可退条件写在合同附件第四条。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月9日傍晚，上海稳家装饰的合同部门发送签约回执，确认陈雨本人已签署总价168000元的整装合同，并由她本人支付首期款50400元。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月10日上午，物业把一份邻居噪声投诉转发到陈雨邮箱，投诉编号为NC-2026-0609-1602。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月11日下午，严景独立验房发送电气隐蔽工程抽检报告EL-0611。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月12日上午，欧派定制橱柜供应商报告原选阻尼铰链缺货，预计会使该批五金交付延迟九天。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "当天稍晚，陈雨家庭的入住计划发生变化。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月13日清晨，上海浦东出现连续降雨和高湿度黄色提醒，有效时间覆盖6月13日至16日。"
+      },
+      {
+        "paragraph_index": 16,
+        "event_excerpt": "6月14日下午，严景独立验房又送来主卫生间闭水初检报告WP-0614-01。"
+      },
+      {
+        "paragraph_index": 17,
+        "event_excerpt": "6月15日上午，花木家园物业再次收紧周末施工规则。"
+      },
+      {
+        "paragraph_index": 18,
+        "event_excerpt": "6月16日下午，主卫生间闭水第二次复验仍未通过。"
+      }
+    ],
+    "context_sha256": "b3f873cdd4a1d72cbc368a1b32cd43675d1f3faa5f8302cfce7c4378c5cb7e2c",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_04",
+    "cutoff_time": "2026-06-22T15:00",
+    "cutoff_paragraph_index": 25,
+    "cutoff_position": {
+      "end_char_exclusive": 4701
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "电气复验通过，但交付资料和室内空气检测仍不完整。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日上午，陈雨开始筹划位于上海浦东花木家园的一套68平方米两居室住宅的整体装修。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月2日上午，陈雨补充了家庭使用方面的具体要求。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月3日，陈雨要求比较至少三家装修承包商。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月4日上午，陈雨表示自己可以参加周六上午的现场测量。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月5日，装修预算被要求拆成可核对的台账：拆除、水电改造、防水、瓦工、木作、油漆、主材、照明、设备安装、保洁、独立验收、物业备案、垃圾清运等项目，都需要记录估算金额、已承诺金额和可能产生的风险费用。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "6月6日早晨，物业工程部发送备案补件通知，编号PM-RFI-0606。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "6月7日清晨，上海稳家装饰发来班组变更邮件。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "6月8日上午，物业又发送新的备案结果，编号PM-APP-0608，确认前一阶段缺少的材料已经补审通过，装修备案状态转为批准。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "6月9日上午，致诚装饰发出报价保留提醒，称其报价和6月中旬的施工档期只保留到当天18时，定金可退条件写在合同附件第四条。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月9日傍晚，上海稳家装饰的合同部门发送签约回执，确认陈雨本人已签署总价168000元的整装合同，并由她本人支付首期款50400元。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月10日上午，物业把一份邻居噪声投诉转发到陈雨邮箱，投诉编号为NC-2026-0609-1602。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月11日下午，严景独立验房发送电气隐蔽工程抽检报告EL-0611。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月12日上午，欧派定制橱柜供应商报告原选阻尼铰链缺货，预计会使该批五金交付延迟九天。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "当天稍晚，陈雨家庭的入住计划发生变化。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月13日清晨，上海浦东出现连续降雨和高湿度黄色提醒，有效时间覆盖6月13日至16日。"
+      },
+      {
+        "paragraph_index": 16,
+        "event_excerpt": "6月14日下午，严景独立验房又送来主卫生间闭水初检报告WP-0614-01。"
+      },
+      {
+        "paragraph_index": 17,
+        "event_excerpt": "6月15日上午，花木家园物业再次收紧周末施工规则。"
+      },
+      {
+        "paragraph_index": 18,
+        "event_excerpt": "6月16日下午，主卫生间闭水第二次复验仍未通过。"
+      },
+      {
+        "paragraph_index": 19,
+        "event_excerpt": "6月17日上午，欧派通知厨房柜体已经到仓，可以根据原预约安排运送，但原阻尼铰链的替代样品仍待陈雨确认，未确认之前不会进行最终安装。"
+      },
+      {
+        "paragraph_index": 20,
+        "event_excerpt": "6月18日下午，电气隐蔽工程迎来新复检结果。"
+      },
+      {
+        "paragraph_index": 21,
+        "event_excerpt": "6月19日上午，上海稳家装饰提出进一步压缩工期的施工方案。"
+      },
+      {
+        "paragraph_index": 22,
+        "event_excerpt": "6月20日早晨，物业发布新的周末限制：因小区活动，当周周六、周日所有施工人员均不得进入现场。"
+      },
+      {
+        "paragraph_index": 23,
+        "event_excerpt": "6月21日上午，物业与巡查人员的现场记录又发现施工班组曾在禁止噪声的时段准备切割材料，现场已经被制止并登记。"
+      },
+      {
+        "paragraph_index": 24,
+        "event_excerpt": "6月22日下午，严景独立验房对现有交付材料进行初步审查。"
+      },
+      {
+        "paragraph_index": 25,
+        "event_excerpt": "6月22日下午3时，陈雨要求对这套房子的交付状态作最后一轮按证据核对。"
+      }
+    ],
+    "context_sha256": "b293a7ee20062fbfeb51cdfbe54ebc4e07e85e890d85cebb5c3e2fa23c7f303a",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  }
+]

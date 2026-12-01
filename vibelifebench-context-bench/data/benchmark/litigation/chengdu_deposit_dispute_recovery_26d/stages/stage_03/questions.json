@@ -1,0 +1,60 @@
+[
+  {
+    "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_03.perception",
+    "task_id": "chengdu_deposit_dispute_recovery_26d",
+    "domain": "litigation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-19",
+    "ability": "perception",
+    "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_03/perception_context.md",
+    "question": "房东6月19日是否提出退还4800元的有条件和解报价？",
+    "ground_truth": "Yes",
+    "explanation": "6月19日房东经中介提高报价至4800元，条件是租客接受并关闭争议。",
+    "evidence_quotes": [
+      "愿意退还4800元，但仍以租客接受并关闭争议作为条件"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 19,
+        "start_char": 3499,
+        "end_char": 3525
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_03.search",
+    "task_id": "chengdu_deposit_dispute_recovery_26d",
+    "domain": "litigation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-19",
+    "ability": "search",
+    "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_03/search_context.md",
+    "question": "6月10日的4500元报价是否无需租客确认就自动结清争议？",
+    "ground_truth": "No",
+    "explanation": "早期邮件要求租客当天确认接受，不能把报价视为已和解。",
+    "evidence_quotes": [
+      "如果租客当天确认接受，房东愿意退还4500元",
+      "不能因为报价看起来提高了就直接在系统中标记为已经和解"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 11,
+        "start_char": 2056,
+        "end_char": 2078
+      },
+      {
+        "paragraph_index": 11,
+        "start_char": 2170,
+        "end_char": 2196
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

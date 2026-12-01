@@ -10,5 +10,5 @@
 - 所有题目必须具有可追溯的 Ground Truth。
 - 生成模型与被评测模型分离，Ground Truth 不得进入被评测模型的输入。
 - 严格遵守分批开发，不实现当前批次之外的功能。
-- 当前批次仅维护 Full Context 生成、来源清单、覆盖审计及其测试；不实现题目或模型评测。
+- 当前批次 Batch A 仅维护基于六份用户提供 Full Context 的 Stage-based Perception/Search Yes/No 题目、证据与验证；不执行被评测模型 API 调用。
 - SQL 注释、源 README 和评分文件不能直接当作环境事实；保留来源与可见性不确定标记。

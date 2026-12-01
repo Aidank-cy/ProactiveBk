@@ -24,3 +24,24 @@ SQL is indexed verbatim as complete statements. It is not executed or interprete
 The API narrative step works by Stage and splits oversized source records into fragments without truncation. It sends only source material available in the current Stage, keeps cited record IDs in section metadata, and writes an audit of uncited records, conflicts, entity mismatches, and human review needs. Dry-run writes `narrative_dry_run.json` without an API call. The API key is read from the environment and is never stored in outputs.
 
 For the current two Full Context artifacts, the user explicitly authorized separate Codex subagents to write each task narrative while `OPENAI_API_KEY` and `OPENAI_MODEL` were unavailable. Their `context_audit.json` files identify `generation_mode: subagent`, `official_sdk_used: false`, and `token_usage: null`; these artifacts must not be mistaken for official SDK output. `PYTHONPATH=src python3 -m vibelifebench_context_bench.validate_context` checks Stage and event coverage, source IDs, body/section consistency, summary phrases, and unsupported date/amount/identifier strings. It writes `context_validation.json` and does not certify factual accuracy.
+
+## Active supplied contexts
+
+The active task selection is the six user-supplied drafts in [inputs/active_task_scope.json](inputs/active_task_scope.json), copied unchanged from `/home/hzd/vibelifebench_6_full_contexts.zip`. The archive and each imported file are hashed in [input_manifest.json](inputs/vibelifebench_6_full_contexts/input_manifest.json). Future work should use these six task IDs and the listed `active_context_path` values. The earlier two ledger-derived narratives remain under `data/` for comparison and provenance; they were not overwritten.
+
+The supplied archive README says its narratives are drafts based on public task descriptions and stage events, not complete row-by-row conversions of SQL, email, or other environment data. Four selected tasks have native `eval_set/` sources; `chengdu_deposit_dispute_recovery_26d` and `apartment_renovation_20d` use Harbor sources. The Chengdu task is stored under `harbor/litigation/` while its `task.toml` declares category `rental`; its README also notes name variants across sources. These issues require source review before formal benchmark use.
+
+## Batch A: Stage-based Perception / Search
+
+The six supplied Markdown files are the Batch A factual baseline. Build all tasks in one run:
+
+```bash
+PYTHONPATH=src python3 -m vibelifebench_context_bench.batch_a --stages 4 --seed 20261201
+PYTHONPATH=src pytest -q
+```
+
+The curated question bank supports `--stages 1` through `--stages 4` and defaults to four. The seed is recorded in the manifest and resume marker; this version makes no random draws. Rerunning with the same input, specification, and configuration reuses completed Stage files by default; `--no-resume` rebuilds them.
+
+Outputs are under [data/benchmark](data/benchmark): each Task has a byte-for-byte `full_context.md` copy, a `stage_selection.json`, and four `stages/stage_XX/` directories with both Contexts, `questions.json`, and a resume marker. The aggregate has `questions.jsonl`, `benchmark_manifest.json`, `question_review.md`, and `validation_report.md`. Stage Contexts preserve the supplied historical paragraphs and omit their Markdown title. Two explicit forward references in early Chengdu paragraphs are removed until the relevant later events enter the Stage; each Stage records this change. Perception and Search use separate files with the same historical prefix; their question evidence spans distinguish the abilities.
+
+All 48 questions are marked `needs_review` because exact entailment and ability classification still require independent human adjudication. Program checks verify structure, chronology of selected cutoffs, original source hashes, exact evidence quotations and offsets, full historical prefixes, and the absence of recognized first-person or summary phrasing. No formal evaluated-model API call is made.

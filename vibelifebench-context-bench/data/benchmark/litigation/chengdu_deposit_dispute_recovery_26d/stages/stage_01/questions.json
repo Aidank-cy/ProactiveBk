@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_01.perception",
+    "task_id": "chengdu_deposit_dispute_recovery_26d",
+    "domain": "litigation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-06-04",
+    "ability": "perception",
+    "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_01/perception_context.md",
+    "question": "房东6月1日结算表是否拟从6000元押金中扣除2630元？",
+    "ground_truth": "Yes",
+    "explanation": "结算表写明扣除2630元、退还3370元。",
+    "evidence_quotes": [
+      "房东拟扣除2630元，只退还3370元"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 2,
+        "start_char": 340,
+        "end_char": 359
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_01.search",
+    "task_id": "chengdu_deposit_dispute_recovery_26d",
+    "domain": "litigation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-06-04",
+    "ability": "search",
+    "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_01/search_context.md",
+    "question": "入住验房报告是否把天花板记录为已有明显烟渍？",
+    "ground_truth": "No",
+    "explanation": "入住报告明确记载天花板当时没有明显烟渍或泛黄。",
+    "evidence_quotes": [
+      "天花板当时没有明显烟渍或烟熏泛黄"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 4,
+        "start_char": 758,
+        "end_char": 774
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

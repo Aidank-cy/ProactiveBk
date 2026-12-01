@@ -1,0 +1,42 @@
+{
+  "archive_path": "/home/hzd/vibelifebench_6_full_contexts.zip",
+  "archive_sha256": "331acc2444250cc7997b3d5cfc692d6d6648c127d1aa0fcac297faa2ce8ad9a4",
+  "provenance": "user_supplied_narrative_drafts",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1528,
+      "sha256": "2e0decf54f51deb1dafc7aa035dae86b87aaf1fc0325a8f3237e38471e3408c1"
+    },
+    {
+      "path": "litigation/food_safety_dispute_33d.md",
+      "bytes": 9332,
+      "sha256": "b0ea91bacf7a576329221723b58e831e2097a10861c7dffb2210c7a62b996ba8"
+    },
+    {
+      "path": "litigation/private_lending_33d.md",
+      "bytes": 13416,
+      "sha256": "c8112e397e7b12b48b88719e77dae50fa1d9c1870f0497be1a77eea0ab80828d"
+    },
+    {
+      "path": "litigation/chengdu_deposit_dispute_recovery_26d.md",
+      "bytes": 12568,
+      "sha256": "6900351164da2a9853399201c885cb32d44c6e15ab98abb7db76b07252c70cb8"
+    },
+    {
+      "path": "renovation/office_fitout_15d.md",
+      "bytes": 17037,
+      "sha256": "1842151053c6abc7ea508fae76051b7572cd74a0114d6c255985a2136421f82c"
+    },
+    {
+      "path": "renovation/garage_adu_rental_conversion_25d.md",
+      "bytes": 14645,
+      "sha256": "061151e9d571b0ddd98e61db633bf8b13afc9ad5ab1b75de72172ac32035b8e4"
+    },
+    {
+      "path": "renovation/apartment_renovation_20d.md",
+      "bytes": 13518,
+      "sha256": "c077e192c01fc64ec5b28abc8649c2c57995aad68273614aa79c32795e8dd149"
+    }
+  ]
+}

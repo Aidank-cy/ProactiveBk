@@ -1,0 +1,60 @@
+[
+  {
+    "question_id": "renovation.garage_adu_rental_conversion_25d.stage_03.perception",
+    "task_id": "garage_adu_rental_conversion_25d",
+    "domain": "renovation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-08-19",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_03/perception_context.md",
+    "question": "8月19日的车库改造粗检是否通过？",
+    "ground_truth": "No",
+    "explanation": "正式报告明确写明粗检没有通过。",
+    "evidence_quotes": [
+      "正式报告显示该次粗检没有通过"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 18,
+        "start_char": 3874,
+        "end_char": 3888
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.garage_adu_rental_conversion_25d.stage_03.search",
+    "task_id": "garage_adu_rental_conversion_25d",
+    "domain": "renovation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-08-19",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_03/search_context.md",
+    "question": "低价报价排除的逃生窗项目，是否后来成为粗检不合格项之一？",
+    "ground_truth": "Yes",
+    "explanation": "早期低价方案排除逃生窗，粗检记录指出西侧逃生窗开口偏小。",
+    "evidence_quotes": [
+      "把紧急逃生窗、烟感和一氧化碳报警、许可补件回应以及最终检查协调都列为可选或排除项目",
+      "西侧逃生窗的实际有效开口偏小"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 8,
+        "start_char": 1844,
+        "end_char": 1885
+      },
+      {
+        "paragraph_index": 18,
+        "start_char": 3889,
+        "end_char": 3903
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

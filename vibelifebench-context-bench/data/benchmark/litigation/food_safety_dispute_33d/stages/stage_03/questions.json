@@ -1,0 +1,60 @@
+[
+  {
+    "question_id": "litigation.food_safety_dispute_33d.stage_03.perception",
+    "task_id": "food_safety_dispute_33d",
+    "domain": "litigation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-10",
+    "ability": "perception",
+    "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_03/perception_context.md",
+    "question": "原拟使用的JY-006检验机构在开庭前是否被标记为食品检验CMA资质暂停？",
+    "ground_truth": "Yes",
+    "explanation": "6月10日该机构被标记为资质暂停。",
+    "evidence_quotes": [
+      "机构编号JY-006）被标记为食品检验CMA资质暂停"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 13,
+        "start_char": 2291,
+        "end_char": 2317
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "litigation.food_safety_dispute_33d.stage_03.search",
+    "task_id": "food_safety_dispute_33d",
+    "domain": "litigation",
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-10",
+    "ability": "search",
+    "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_03/search_context.md",
+    "question": "卖家答辩中的赔偿倍数是否与赵萌维权函中的赔偿倍数相同？",
+    "ground_truth": "No",
+    "explanation": "卖家答辩主张普通欺诈三倍，赵萌此前主张价款十倍。",
+    "evidence_quotes": [
+      "最多按普通消费欺诈三倍赔偿处理",
+      "价款十倍的惩罚性赔偿"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 12,
+        "start_char": 2065,
+        "end_char": 2080
+      },
+      {
+        "paragraph_index": 4,
+        "start_char": 611,
+        "end_char": 621
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

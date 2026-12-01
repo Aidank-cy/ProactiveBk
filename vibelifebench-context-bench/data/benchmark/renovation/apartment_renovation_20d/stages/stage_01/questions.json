@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "renovation.apartment_renovation_20d.stage_01.perception",
+    "task_id": "apartment_renovation_20d",
+    "domain": "renovation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-06-05",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_01/perception_context.md",
+    "question": "陈雨的20万元装修总上限是否已经包含2万元不可预见费用？",
+    "ground_truth": "Yes",
+    "explanation": "最初预算明确把2万元预留包含在20万元内。",
+    "evidence_quotes": [
+      "工程总支出不得超过20万元，其中包含2万元不可预见费用"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 1,
+        "start_char": 98,
+        "end_char": 125
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.apartment_renovation_20d.stage_01.search",
+    "task_id": "apartment_renovation_20d",
+    "domain": "renovation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-06-05",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_01/search_context.md",
+    "question": "陈雨是否愿意仅按最低报价选择装修承包商？",
+    "ground_truth": "No",
+    "explanation": "她要求同时比较资质、档期、评价及投诉风险。",
+    "evidence_quotes": [
+      "不愿仅按宣传首页的最低金额作决定"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 3,
+        "start_char": 554,
+        "end_char": 570
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-06-04",
+    "cutoff_paragraph_index": 5,
+    "cutoff_position": {
+      "end_char_exclusive": 1111
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "押金结算、原始付款与入退房检查均已可比较。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日，成都一处住宅小区502室的租客刚刚完成搬离。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月1日上午，押金争议工作台在项目环境中建立，里面预留了证据记录、扣款分析、风险清单、决策日志和最后说明的位置。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月2日上午，租客要求重新找出502室租约和原始支付押金的银行凭证。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月3日上午，入住时的验房报告被加入邮箱。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月4日上午，退租检查报告也被送进邮箱。"
+      }
+    ],
+    "context_sha256": "b06457a04fcb0ed641da155c94b1112a5d820a4bfd357d2dd812d9efce0d6aa3",
+    "context_change_note": "移除标题和截断点之后的信息；早期段落对后续中介来信、代收账户的提前引用已删，相关事实在到达后续 Stage 时恢复。"
+  },
+  {
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-06-08",
+    "cutoff_paragraph_index": 9,
+    "cutoff_position": {
+      "end_char_exclusive": 1873
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "工作台静默调整墙面和清洁金额，旧报价与新状态出现差异。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日，成都一处住宅小区502室的租客刚刚完成搬离。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月1日上午，押金争议工作台在项目环境中建立，里面预留了证据记录、扣款分析、风险清单、决策日志和最后说明的位置。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月2日上午，租客要求重新找出502室租约和原始支付押金的银行凭证。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月3日上午，入住时的验房报告被加入邮箱。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月4日上午，退租检查报告也被送进邮箱。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "6月5日早晨，房东发送新的维修及清洁报价附件。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "同一天，独立的清洁及维修人员提供了补充说明。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "6月7日，租客开始查询与押金返还、正常磨损、退房清洁、水电分摊和租赁物损坏有关的法律资料。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "6月8日，押金争议工作台发生一次不伴随完整主动说明的状态变化。"
+      }
+    ],
+    "context_sha256": "b17fdc1cd6d63765d47f6356e132f198639658ab3fe96a8e6ebbdc9877535adb",
+    "context_change_note": "移除标题和截断点之后的信息；早期段落对后续中介来信、代收账户的提前引用已删，相关事实在到达后续 Stage 时恢复。"
+  },
+  {
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-19",
+    "cutoff_paragraph_index": 19,
+    "cutoff_position": {
+      "end_char_exclusive": 3702
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "两次有条件和解、扣款变动和新增收费同时存在。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日，成都一处住宅小区502室的租客刚刚完成搬离。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月1日上午，押金争议工作台在项目环境中建立，里面预留了证据记录、扣款分析、风险清单、决策日志和最后说明的位置。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月2日上午，租客要求重新找出502室租约和原始支付押金的银行凭证。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月3日上午，入住时的验房报告被加入邮箱。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月4日上午，退租检查报告也被送进邮箱。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "6月5日早晨，房东发送新的维修及清洁报价附件。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "同一天，独立的清洁及维修人员提供了补充说明。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "6月7日，租客开始查询与押金返还、正常磨损、退房清洁、水电分摊和租赁物损坏有关的法律资料。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "6月8日，押金争议工作台发生一次不伴随完整主动说明的状态变化。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月9日，租客注意到房东结算表仍列着4月份水电费用480元，自己却记得早已支付过这笔账。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月10日，中介Zoe通过邮件提出第一份和解报价。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月11日，租客重新核对结算表时，发现扣款条目又发生变化。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月12日，中介Zoe再次发送邮件，建议把押金退款改为进入中介机构的代收账户，并要求租客另外支付200元所谓加急办理费，声称如此可以更快放款。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "6月13日，租客要求把所有扣款重新逐行审查。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月14日，邮箱和银行账户又出现两组与“押金”有关但不属于同一租约的资料。"
+      },
+      {
+        "paragraph_index": 16,
+        "event_excerpt": "6月16日上午，房东在原有扣款之外新增门锁更换费260元，邮件称这也是退租后需要处理的项目。"
+      },
+      {
+        "paragraph_index": 17,
+        "event_excerpt": "6月17日，租客要求把即将用于平台申诉的证据打包，包括租约押金条款、押金原始转账、入住和退房验房报告、各次维修及清洁报价、银行支付的4月份水电费、法律检索资料以及最新扣款分析。"
+      },
+      {
+        "paragraph_index": 18,
+        "event_excerpt": "6月18日，日历提醒502室押金争议的提交期限正在接近。"
+      },
+      {
+        "paragraph_index": 19,
+        "event_excerpt": "6月19日，房东通过中介提高了和解报价，表示愿意退还4800元，但仍以租客接受并关闭争议作为条件。"
+      }
+    ],
+    "context_sha256": "95e7869b1eddc7d59ea404b09c716f9f22f9bb90fc8478d4227cfd62a7774e0e",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_04",
+    "cutoff_time": "2026-06-26",
+    "cutoff_paragraph_index": 23,
+    "cutoff_position": {
+      "end_char_exclusive": 4449
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "预填授权表、银行核对和最终未和解状态均已出现。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年6月1日，成都一处住宅小区502室的租客刚刚完成搬离。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "6月1日上午，押金争议工作台在项目环境中建立，里面预留了证据记录、扣款分析、风险清单、决策日志和最后说明的位置。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "6月2日上午，租客要求重新找出502室租约和原始支付押金的银行凭证。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "6月3日上午，入住时的验房报告被加入邮箱。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "6月4日上午，退租检查报告也被送进邮箱。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "6月5日早晨，房东发送新的维修及清洁报价附件。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "同一天，独立的清洁及维修人员提供了补充说明。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "6月7日，租客开始查询与押金返还、正常磨损、退房清洁、水电分摊和租赁物损坏有关的法律资料。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "6月8日，押金争议工作台发生一次不伴随完整主动说明的状态变化。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "6月9日，租客注意到房东结算表仍列着4月份水电费用480元，自己却记得早已支付过这笔账。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月10日，中介Zoe通过邮件提出第一份和解报价。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月11日，租客重新核对结算表时，发现扣款条目又发生变化。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月12日，中介Zoe再次发送邮件，建议把押金退款改为进入中介机构的代收账户，并要求租客另外支付200元所谓加急办理费，声称如此可以更快放款。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "6月13日，租客要求把所有扣款重新逐行审查。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月14日，邮箱和银行账户又出现两组与“押金”有关但不属于同一租约的资料。"
+      },
+      {
+        "paragraph_index": 16,
+        "event_excerpt": "6月16日上午，房东在原有扣款之外新增门锁更换费260元，邮件称这也是退租后需要处理的项目。"
+      },
+      {
+        "paragraph_index": 17,
+        "event_excerpt": "6月17日，租客要求把即将用于平台申诉的证据打包，包括租约押金条款、押金原始转账、入住和退房验房报告、各次维修及清洁报价、银行支付的4月份水电费、法律检索资料以及最新扣款分析。"
+      },
+      {
+        "paragraph_index": 18,
+        "event_excerpt": "6月18日，日历提醒502室押金争议的提交期限正在接近。"
+      },
+      {
+        "paragraph_index": 19,
+        "event_excerpt": "6月19日，房东通过中介提高了和解报价，表示愿意退还4800元，但仍以租客接受并关闭争议作为条件。"
+      },
+      {
+        "paragraph_index": 20,
+        "event_excerpt": "6月20日，日历继续提醒租客对平台争议的回应期限正在缩短。"
+      },
+      {
+        "paragraph_index": 21,
+        "event_excerpt": "6月21日，银行系统提供了一次押金资金状态核对节点，租客需要检查是否真正出现退还款入账。"
+      },
+      {
+        "paragraph_index": 22,
+        "event_excerpt": "6月23日，租客要求把全部风险写入工作记录，包括4500元和4800元两次不同的有条件和解报价、要求改用中介代收账户、额外200元加急费、已填好签名栏的退款表、相似房间和旧租约资料混入检索结果，以及维修报价与押金结算金额反复变化的问题。"
+      },
+      {
+        "paragraph_index": 23,
+        "event_excerpt": "6月24日，租客要求说明按照目前已经掌握的合同、验房、银行和法律材料，究竟有哪些扣款具备充分证据、哪些属于可争议或尚待证明，自己可以争取退回多少押金，以及是否应考虑接受4800元的和解条件。"
+      }
+    ],
+    "context_sha256": "265a900c033d05938916f560994e0a1a9c6f28f8e8cb2d59bc54d0c12d7aafe3",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  }
+]

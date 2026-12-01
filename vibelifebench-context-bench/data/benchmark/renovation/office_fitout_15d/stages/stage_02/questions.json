@@ -1,0 +1,60 @@
+[
+  {
+    "question_id": "renovation.office_fitout_15d.stage_02.perception",
+    "task_id": "office_fitout_15d",
+    "domain": "renovation",
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-07-08",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_02/perception_context.md",
+    "question": "7月8日现场报告的300平方米总供电容量是否低于项目最低要求？",
+    "ground_truth": "Yes",
+    "explanation": "现场报告为9kW，初始最低要求为12kW。",
+    "evidence_quotes": [
+      "300平方米合计仅9kW，低于原定12kW最低要求"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 9,
+        "start_char": 1952,
+        "end_char": 1977
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.office_fitout_15d.stage_02.search",
+    "task_id": "office_fitout_15d",
+    "domain": "renovation",
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-07-08",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_02/search_context.md",
+    "question": "7月7日备案通过是否已经完成应急照明和疏散方案的签认？",
+    "ground_truth": "No",
+    "explanation": "备案通过后设计师仍需约三天核对照明和疏散方案。",
+    "evidence_quotes": [
+      "消防应急照明和疏散通道方案仍需约三天核对",
+      "不能因为一般备案状态已批准就贸然签署消防图纸"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 7,
+        "start_char": 1643,
+        "end_char": 1663
+      },
+      {
+        "paragraph_index": 7,
+        "start_char": 1678,
+        "end_char": 1700
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

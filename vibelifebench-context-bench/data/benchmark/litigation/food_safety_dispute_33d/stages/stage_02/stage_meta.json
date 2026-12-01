@@ -1,0 +1,10 @@
+{
+  "stage_key": "c923ef89fb731712e09ce762401b4fd6878585d6301f4b4942cb706e35e1c5bf",
+  "stage_id": "stage_02",
+  "source_sha256": "b0ea91bacf7a576329221723b58e831e2097a10861c7dffb2210c7a62b996ba8",
+  "cutoff_time": "2026-06-02",
+  "cutoff_paragraph": 11,
+  "prompt_version": "batch-a-curated-context-questions-v1",
+  "seed": 20261201,
+  "stage_count": 4
+}

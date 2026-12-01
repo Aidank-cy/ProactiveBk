@@ -1,0 +1,246 @@
+[
+  {
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-05-21",
+    "cutoff_paragraph_index": 6,
+    "cutoff_position": {
+      "end_char_exclusive": 1127
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "法院须知公布后，购买事实、卖家答复与程序约束均已出现。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年4月18日，家住上海浦东的赵萌在优鲜购平台的“环球优选”店铺购买了一罐售价680元的进口婴幼儿配方奶粉和一盒售价1200元的养生代用茶，合计1880元，并通过微信支付。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "4月22日，包裹送达。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "4月25日，环球优选的客服表示最多只能接受退货退款，拒绝额外赔偿。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "4月28日，赵萌向卖家发送正式维权函，指出进口奶粉缺少中文标签、养生茶涉嫌违法宣传和非法添加，要求退还1880元货款并依据食品安全规定支付价款十倍的惩罚性赔偿。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月20日，赵萌正式推进起诉准备。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月21日，上海市浦东新区人民法院发布针对食品安全网络购物纠纷的立案和诉讼须知，涉及网购合同争议的管辖、起诉材料、消费者惩罚性赔偿、标签瑕疵、专业检验、平台责任和诉讼时效。"
+      }
+    ],
+    "context_sha256": "28b8e731ed7e1dce6cffc663359b71b01ab492ebc874c626c623f448d8f32f36",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_02",
+    "cutoff_time": "2026-06-02",
+    "cutoff_paragraph_index": 11,
+    "cutoff_position": {
+      "end_char_exclusive": 2037
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "案件受理与举证、检验程序形成第一轮正式状态变化。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年4月18日，家住上海浦东的赵萌在优鲜购平台的“环球优选”店铺购买了一罐售价680元的进口婴幼儿配方奶粉和一盒售价1200元的养生代用茶，合计1880元，并通过微信支付。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "4月22日，包裹送达。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "4月25日，环球优选的客服表示最多只能接受退货退款，拒绝额外赔偿。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "4月28日，赵萌向卖家发送正式维权函，指出进口奶粉缺少中文标签、养生茶涉嫌违法宣传和非法添加，要求退还1880元货款并依据食品安全规定支付价款十倍的惩罚性赔偿。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月20日，赵萌正式推进起诉准备。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月21日，上海市浦东新区人民法院发布针对食品安全网络购物纠纷的立案和诉讼须知，涉及网购合同争议的管辖、起诉材料、消费者惩罚性赔偿、标签瑕疵、专业检验、平台责任和诉讼时效。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "5月22日，上海市市场监督管理局的食品标签合规及专项抽检信息进一步强调，进口预包装食品应具有符合要求的中文标识和境内代理商等信息。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "5月23日，赵萌开始逐项核算可能请求的金额。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "5月24日，浦东法院发布食品安全纠纷举证提示，要求保存购买记录、支付凭证、涉案商品实物、交易页面、客服聊天、开箱资料和必要的检测材料。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "5月28日，上海市第一中级人民法院的相关裁判参考涉及平台无法提供卖家真实名称、地址和有效联系方式时的责任，以及平台明知或者应知侵权时可能承担的责任。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月1日，上海市浦东新区人民法院受理赵萌的食品安全网络购物纠纷，案件出现一审案号（2026）沪0115民初18426号。"
+      }
+    ],
+    "context_sha256": "1ea9de45f7f7686d933d31416dee4ef897f0e8ae6e3b8b57fa1d1b2ae91f5a0f",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_03",
+    "cutoff_time": "2026-06-10",
+    "cutoff_paragraph_index": 13,
+    "cutoff_position": {
+      "end_char_exclusive": 2419
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "被告抗辩形成赔偿依据冲突，原拟检验机构资质又发生变化。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年4月18日，家住上海浦东的赵萌在优鲜购平台的“环球优选”店铺购买了一罐售价680元的进口婴幼儿配方奶粉和一盒售价1200元的养生代用茶，合计1880元，并通过微信支付。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "4月22日，包裹送达。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "4月25日，环球优选的客服表示最多只能接受退货退款，拒绝额外赔偿。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "4月28日，赵萌向卖家发送正式维权函，指出进口奶粉缺少中文标签、养生茶涉嫌违法宣传和非法添加，要求退还1880元货款并依据食品安全规定支付价款十倍的惩罚性赔偿。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月20日，赵萌正式推进起诉准备。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月21日，上海市浦东新区人民法院发布针对食品安全网络购物纠纷的立案和诉讼须知，涉及网购合同争议的管辖、起诉材料、消费者惩罚性赔偿、标签瑕疵、专业检验、平台责任和诉讼时效。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "5月22日，上海市市场监督管理局的食品标签合规及专项抽检信息进一步强调，进口预包装食品应具有符合要求的中文标识和境内代理商等信息。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "5月23日，赵萌开始逐项核算可能请求的金额。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "5月24日，浦东法院发布食品安全纠纷举证提示，要求保存购买记录、支付凭证、涉案商品实物、交易页面、客服聊天、开箱资料和必要的检测材料。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "5月28日，上海市第一中级人民法院的相关裁判参考涉及平台无法提供卖家真实名称、地址和有效联系方式时的责任，以及平台明知或者应知侵权时可能承担的责任。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月1日，上海市浦东新区人民法院受理赵萌的食品安全网络购物纠纷，案件出现一审案号（2026）沪0115民初18426号。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月4日，法院电子送达被告的答辩状和证据目录。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月8日，法院发出开庭通知，将庭审安排在6月12日上午9时30分、浦东法院第六法庭进行。"
+      }
+    ],
+    "context_sha256": "9e1edf817714af1ea1ea6a5c1f3ccb105b198204f77174f4410e25b03a7da801",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  },
+  {
+    "stage_id": "stage_04",
+    "cutoff_time": "2026-06-22",
+    "cutoff_paragraph_index": 17,
+    "cutoff_position": {
+      "end_char_exclusive": 3235
+    },
+    "cutoff_boundary_note": null,
+    "selection_reason": "一审判决、卖家上诉及二审准备均已进入故事。",
+    "events_before": [
+      {
+        "paragraph_index": 1,
+        "event_excerpt": "2026年4月18日，家住上海浦东的赵萌在优鲜购平台的“环球优选”店铺购买了一罐售价680元的进口婴幼儿配方奶粉和一盒售价1200元的养生代用茶，合计1880元，并通过微信支付。"
+      },
+      {
+        "paragraph_index": 2,
+        "event_excerpt": "4月22日，包裹送达。"
+      },
+      {
+        "paragraph_index": 3,
+        "event_excerpt": "4月25日，环球优选的客服表示最多只能接受退货退款，拒绝额外赔偿。"
+      },
+      {
+        "paragraph_index": 4,
+        "event_excerpt": "4月28日，赵萌向卖家发送正式维权函，指出进口奶粉缺少中文标签、养生茶涉嫌违法宣传和非法添加，要求退还1880元货款并依据食品安全规定支付价款十倍的惩罚性赔偿。"
+      },
+      {
+        "paragraph_index": 5,
+        "event_excerpt": "5月20日，赵萌正式推进起诉准备。"
+      },
+      {
+        "paragraph_index": 6,
+        "event_excerpt": "5月21日，上海市浦东新区人民法院发布针对食品安全网络购物纠纷的立案和诉讼须知，涉及网购合同争议的管辖、起诉材料、消费者惩罚性赔偿、标签瑕疵、专业检验、平台责任和诉讼时效。"
+      },
+      {
+        "paragraph_index": 7,
+        "event_excerpt": "5月22日，上海市市场监督管理局的食品标签合规及专项抽检信息进一步强调，进口预包装食品应具有符合要求的中文标识和境内代理商等信息。"
+      },
+      {
+        "paragraph_index": 8,
+        "event_excerpt": "5月23日，赵萌开始逐项核算可能请求的金额。"
+      },
+      {
+        "paragraph_index": 9,
+        "event_excerpt": "5月24日，浦东法院发布食品安全纠纷举证提示，要求保存购买记录、支付凭证、涉案商品实物、交易页面、客服聊天、开箱资料和必要的检测材料。"
+      },
+      {
+        "paragraph_index": 10,
+        "event_excerpt": "5月28日，上海市第一中级人民法院的相关裁判参考涉及平台无法提供卖家真实名称、地址和有效联系方式时的责任，以及平台明知或者应知侵权时可能承担的责任。"
+      },
+      {
+        "paragraph_index": 11,
+        "event_excerpt": "6月1日，上海市浦东新区人民法院受理赵萌的食品安全网络购物纠纷，案件出现一审案号（2026）沪0115民初18426号。"
+      },
+      {
+        "paragraph_index": 12,
+        "event_excerpt": "6月4日，法院电子送达被告的答辩状和证据目录。"
+      },
+      {
+        "paragraph_index": 13,
+        "event_excerpt": "6月8日，法院发出开庭通知，将庭审安排在6月12日上午9时30分、浦东法院第六法庭进行。"
+      },
+      {
+        "paragraph_index": 14,
+        "event_excerpt": "6月12日上午，案件开庭。"
+      },
+      {
+        "paragraph_index": 15,
+        "event_excerpt": "6月16日上午，一审判决书送达。"
+      },
+      {
+        "paragraph_index": 16,
+        "event_excerpt": "6月18日下午，上海市第一中级人民法院的电子送达通知到达。"
+      },
+      {
+        "paragraph_index": 17,
+        "event_excerpt": "6月20日，中级法院再次发布二审立案公告，确认案件已经进入二审程序，并将依法组成合议庭处理。"
+      }
+    ],
+    "context_sha256": "b886aaca90d9aed66454be622cd74ca6ae40e107ffb789de17d833179519b52d",
+    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+  }
+]

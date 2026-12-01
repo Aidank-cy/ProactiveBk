@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "litigation.food_safety_dispute_33d.stage_01.perception",
+    "task_id": "food_safety_dispute_33d",
+    "domain": "litigation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-05-21",
+    "ability": "perception",
+    "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_01/perception_context.md",
+    "question": "5月21日发布的法院须知是否涉及平台责任和诉讼时效？",
+    "ground_truth": "Yes",
+    "explanation": "须知列明了平台责任和诉讼时效。",
+    "evidence_quotes": [
+      "涉及网购合同争议的管辖、起诉材料、消费者惩罚性赔偿、标签瑕疵、专业检验、平台责任和诉讼时效"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 6,
+        "start_char": 934,
+        "end_char": 979
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "litigation.food_safety_dispute_33d.stage_01.search",
+    "task_id": "food_safety_dispute_33d",
+    "domain": "litigation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-05-21",
+    "ability": "search",
+    "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_01/search_context.md",
+    "question": "环球优选此前是否同意支付退货退款以外的赔偿？",
+    "ground_truth": "No",
+    "explanation": "4月25日客服只接受退货退款，并明确拒绝额外赔偿。",
+    "evidence_quotes": [
+      "最多只能接受退货退款，拒绝额外赔偿"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 3,
+        "start_char": 402,
+        "end_char": 419
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

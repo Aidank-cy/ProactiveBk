@@ -9,6 +9,7 @@ test = ["pytest>=8"]
 
 [project.scripts]
 extract-source-ledger = "vibelifebench_context_bench.extract:main"
+build-batch-a = "vibelifebench_context_bench.batch_a:main"
 
 [build-system]
 requires = ["setuptools>=68"]

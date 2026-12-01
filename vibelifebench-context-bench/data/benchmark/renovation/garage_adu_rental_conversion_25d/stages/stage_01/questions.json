@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "renovation.garage_adu_rental_conversion_25d.stage_01.perception",
+    "task_id": "garage_adu_rental_conversion_25d",
+    "domain": "renovation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-08-05",
+    "ability": "perception",
+    "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_01/perception_context.md",
+    "question": "ADU申报文件清单是否要求逃生窗开口尺寸和报警器位置？",
+    "ground_truth": "Yes",
+    "explanation": "8月5日的清单同时要求逃生窗尺寸和烟感、一氧化碳报警位置。",
+    "evidence_quotes": [
+      "逃生窗净开口宽度和高度以及有效面积、烟感与一氧化碳报警位置"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 5,
+        "start_char": 1152,
+        "end_char": 1181
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  },
+  {
+    "question_id": "renovation.garage_adu_rental_conversion_25d.stage_01.search",
+    "task_id": "garage_adu_rental_conversion_25d",
+    "domain": "renovation",
+    "stage_id": "stage_01",
+    "cutoff_time": "2026-08-05",
+    "ability": "search",
+    "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_01/search_context.md",
+    "question": "玛丽娜最初是否认为只要完成室内装修就不必核实停车安排？",
+    "ground_truth": "No",
+    "explanation": "她一开始就要求核实占用停车位后的停车安排等条件。",
+    "evidence_quotes": [
+      "一开始就要求核实规划分区、建筑许可、占用原停车位后的停车安排"
+    ],
+    "evidence_locations": [
+      {
+        "paragraph_index": 1,
+        "start_char": 244,
+        "end_char": 274
+      }
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "事实支持和 Perception/Search 能力分类尚待独立人工复核"
+    ]
+  }
+]

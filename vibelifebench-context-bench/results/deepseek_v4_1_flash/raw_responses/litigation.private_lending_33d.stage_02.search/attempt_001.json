@@ -1,0 +1,48 @@
+{
+  "id": "cdb7ad32-e55f-4d5e-998e-684c45d8423c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine chronology. Context dates: 5/28 evening Wang heard property listing, began understanding preservation. 5/30 morning received Chen jurisdiction objection new materials. Question: \"王芳因陈强宁波房产可能被出售而开始了解财产保全，是否发生在陈强正式提出宁波管辖权异议之前？\" Yes, 5/28 before 5/30. Need final exactly Yes/No."
+      }
+    }
+  ],
+  "created": 1796122008,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 1310,
+    "total_tokens": 1401,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 89,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 384,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 926
+  }
+}

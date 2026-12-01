@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 source/VibeLifeBench/
 data/*/*/records.jsonl
+results/

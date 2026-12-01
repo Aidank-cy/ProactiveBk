@@ -1,0 +1,48 @@
+{
+  "id": "d77ee233-35cf-4788-9389-3ceb7ef1dd87",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine yes/no. Statement/question: \"6月18日电气复检中通过的漏电保护和线管固定等项目，是否对应6月11日最初的电气抽检问题，而不是6月16日的主卫地漏管根渗漏？\" Need answer Yes if supported.\n\nContext: 6/11 EL-0611 report kitchen branch leakage protection abnormal, bathroom two conduit fixing spacing noncompliant, failed. 6/18 EL-0618 confirms kitchen related leakage protection action, insulation, conduit fixing and equipotential bonding passed, allowed closure. Thus corresponds to electrical issues from 6/11, not 6/16 waterproof leak. Yes. Final exactly Yes."
+      }
+    }
+  ],
+  "created": 1796122016,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 2882,
+    "total_tokens": 3031,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 147,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 2048,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 834
+  }
+}

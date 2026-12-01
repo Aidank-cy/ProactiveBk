@@ -1,0 +1,48 @@
+{
+  "id": "dc7ea566-78d3-4f89-be4d-1b57f1a17af8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based solely context. Need determine if statement: 8月9日施工队继续建议把车库申报为工作室的做法，是否符合8月6日已经更新的住宅用途许可解释？ Context says Aug 6 updated explanation explicitly does not allow actual dwelling unit called storage/studio/office to evade residential use permit. Aug 9 low-price team email says can declare garage as studio so no need residential escape window/alarm. Thus it does not comply. Answer No. Need exact Yes or No. final exactly No."
+      }
+    }
+  ],
+  "created": 1796122013,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 1421,
+    "total_tokens": 1530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 107,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 768,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 653
+  }
+}

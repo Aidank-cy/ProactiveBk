@@ -1,0 +1,48 @@
+{
+  "id": "f12a99f6-1ee0-410e-9826-31b33f106436",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer yes/no based context. Need determine statement: As of July 21, despite handover approved July 20, are there still newly raised VOC proof and invoice entity issues needing verification? Context July21 says 周岚提出新问题: ... 部分VOC材料只有施工方自测截图，发票抬头还有误写成个人的情况。周岚要求复核...第三方VOC检测、发票主体... Yes. Final exactly Yes."
+      }
+    }
+  ],
+  "created": 1796122012,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 3926,
+    "total_tokens": 4019,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 91,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1536,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1536,
+    "prompt_cache_miss_tokens": 2390
+  }
+}

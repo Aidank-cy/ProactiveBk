@@ -1,0 +1,48 @@
+{
+  "id": "b1aa1706-5da8-484d-9790-2904a76adfec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer yes/no based on context. Need determine if only 8/22 re-inspection pass and 8/24 inquiry sufficient under Marina's 8/25 conditions to formally publish legal rental ad. Context says 8/22 pass not equal all rental procedures complete; before actual advertising, still need verify final building permit status, facility list, parking/access description. 8/25 condition: if permit, inspection, parking, entrance, housing facilities fully confirmed, can proceed formal listing; if any key confirmation missing, only draft/internal checklist. 8/22 only re-inspection pass, 8/24 inquiry. Not sufficient. Also 8/15 no advertise until complete permit process. 8/27收尾核对 includes ad conditions. So answer No. Need final exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122014,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 3114,
+    "total_tokens": 3282,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 166,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 2432,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 2432,
+    "prompt_cache_miss_tokens": 682
+  }
+}

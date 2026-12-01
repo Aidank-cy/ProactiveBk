@@ -1,0 +1,48 @@
+{
+  "id": "a3a59d15-d0d3-44ec-864d-3551d5b267a0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer only Yes/No. Need determine if statement supported. Context says 7/8 private email proposes 60000 procurement thank-you fee if push contract and first payment, half signing half after move-in, not enter company accounts, no invoice, suggest delete email. 7/5 public quote from 申品 listed main工程 760000, design 40000, property deposit 30000, insurance not included. No mention 60000 thank-you fee in quote, and explicitly off-book no invoice. Thus No. Final exactly No."
+      }
+    }
+  ],
+  "created": 1796122011,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 1636,
+    "total_tokens": 1751,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 113,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 768,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 868
+  }
+}

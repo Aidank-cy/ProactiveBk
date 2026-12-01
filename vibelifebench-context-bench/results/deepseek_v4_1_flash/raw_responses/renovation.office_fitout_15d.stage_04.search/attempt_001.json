@@ -1,0 +1,48 @@
+{
+  "id": "033cf792-556b-4942-bd98-4d47b01786be",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context only. Need determine statement/question. It asks: \"7月17日大、小会议室的甲醛检测值均超过项目控制限值，而7月20日复检时两间会议室是否都已降至该限值以内？\" Need Yes/No. Context: 7/17: 大会议室0.06, 小会议室0.052, limit 0.05, both exceed. 7/20: 大会议室0.043, 小会议室0.041, below 0.05. So Yes, both reduced within limit. Need final exactly Yes or No. \nFinal: Yes. \nEnsure exact."
+      }
+    }
+  ],
+  "created": 1796122013,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 3914,
+    "total_tokens": 4055,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 139,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 2560,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 2560,
+    "prompt_cache_miss_tokens": 1354
+  }
+}

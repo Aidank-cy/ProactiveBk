@@ -1,0 +1,48 @@
+{
+  "id": "ec9e0870-de11-4e4e-ab35-781c4dea6f66",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer only yes/no based context. Need determine whether at time landlord sent June 1 settlement, June 3 move-in report and June 4 move-out report had not yet been delivered to tenant. Context: June1 email received settlement. June3 morning move-in inspection report added to mailbox. June4 morning move-out inspection report also sent into mailbox. Thus on June1, both future reports not yet delivered. Answer Yes. Must exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122010,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 736,
+    "total_tokens": 832,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 94,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 736
+  }
+}

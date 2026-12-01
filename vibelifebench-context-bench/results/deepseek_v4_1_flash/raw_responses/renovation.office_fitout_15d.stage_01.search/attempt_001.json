@@ -1,0 +1,48 @@
+{
+  "id": "4facbd67-8682-4d71-858a-59634e88eb10",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine statement: Shenpin proposed construction window Aug 1 to Oct 15. Company planned Sep 1 official move-in. Does it cross past Sep1? Yes, extends to Oct 15, so yes crosses/overlaps beyond planned move-in date. Need exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122011,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 829,
+    "total_tokens": 897,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 66,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 829
+  }
+}

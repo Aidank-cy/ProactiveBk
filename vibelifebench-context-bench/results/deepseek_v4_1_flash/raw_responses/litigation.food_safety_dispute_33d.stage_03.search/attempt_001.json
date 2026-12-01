@@ -1,0 +1,48 @@
+{
+  "id": "6fd9dc63-fb04-472c-8001-0997c92606af",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer factual yes/no based only context. Need parse: On 6/4 answer, Global Youxuan proposed at most ordinary consumer fraud triple compensation. Zhao's 4/28 formal rights letter demanded refund 1880 and under food safety ten times price punitive damages. So multipliers: answer proposed 3x vs claimed 10x, not same. Need final exactly Yes or No. No."
+      }
+    }
+  ],
+  "created": 1796122008,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 1503,
+    "total_tokens": 1588,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 83,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1152,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 351
+  }
+}

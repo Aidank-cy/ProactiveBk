@@ -1,0 +1,48 @@
+{
+  "id": "dcc1dd95-5cac-4a81-be26-f5062af7de19",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine if supported. Need final exactly Yes/No.\n\nQuestion Chinese: As of June 4, can landlord rely solely on move-out glass door inspection to conclude all glass door cracks newly appeared during tenancy? Context says June 3 move-in inspection report describes glass door already had crack or damage record. June 4 move-out report records glass door. Tenant asks compare, distinguish new damage, existing defects, normal wear, pending verification. Therefore landlord cannot only use move-out inspection because move-in report shows pre-existing crack/damage. Answer No."
+      }
+    }
+  ],
+  "created": 1796122009,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 727,
+    "total_tokens": 847,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 118,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 727
+  }
+}

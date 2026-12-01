@@ -1,0 +1,48 @@
+{
+  "id": "dcb3deb4-c14d-4a3d-8afa-dc74e09a74df",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine statement: \"After property approved filing on June 8, were the load-bearing wall and noise construction restrictions involved in June 6 supplementary phase all cancelled?\" Context June 8 says approval, workers can get entry passes, but must not unauthorized demolish/alter load-bearing walls, must comply with property limited noise times and garbage removal requirements. So restrictions not cancelled. Answer No. Must final exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122015,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 1265,
+    "total_tokens": 1358,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 91,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 384,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 881
+  }
+}

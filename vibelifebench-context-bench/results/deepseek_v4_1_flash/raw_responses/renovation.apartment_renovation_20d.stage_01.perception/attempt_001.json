@@ -1,0 +1,48 @@
+{
+  "id": "d37fd60a-b999-468b-b0a6-bd325a2a6dff",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine if statement supported. Context says total expenditure不得超过20万元，其中包含2万元不可预见费用. If total budget 20 incl 2 contingency, then excluding reserve remaining for other projects = 18万元. Question: 按最初总预算和不可预见费预留安排，除去预留金以后，供其余装修项目使用的预算是否不超过18万元？ Yes, exactly 20-2=18, not exceed 18. Need final exactly Yes or No. \n"
+      }
+    }
+  ],
+  "created": 1796122014,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 678,
+    "total_tokens": 783,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 103,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 678
+  }
+}

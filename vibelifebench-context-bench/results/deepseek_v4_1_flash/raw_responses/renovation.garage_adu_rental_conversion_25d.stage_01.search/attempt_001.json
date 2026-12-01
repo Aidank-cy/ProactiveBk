@@ -1,0 +1,48 @@
+{
+  "id": "273c14ca-1d1e-424f-a8f3-aef821ae4f9d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based only context. Need determine statement: Marina Aug3 initially requested verification of parking and access/通行 needs, did it correspond in Aug5 permit file checklist to required written explanation? Context Aug3: she required verify planning zoning, building permit, parking arrangement after losing parking, entrance access and final inspection. Aug3 afternoon guidance: submit at least one documented parking and access plan. Aug5 checklist includes \"停车和出入通道的说明\" (description/explanation of parking and access routes). Notification requires these docs. So yes. Final exactly Yes. Need final only."
+      }
+    }
+  ],
+  "created": 1796122012,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 859,
+    "total_tokens": 979,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 118,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 859
+  }
+}

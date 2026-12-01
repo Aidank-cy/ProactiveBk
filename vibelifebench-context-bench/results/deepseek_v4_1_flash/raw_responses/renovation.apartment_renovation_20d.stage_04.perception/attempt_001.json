@@ -1,0 +1,48 @@
+{
+  "id": "afe0f5d5-5aa4-4fdf-bc1a-12e814d3ded1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer exact Yes/No. Need determine statement: \"截至6月22日，电气工程已经通过复检，是否就足以说明整个项目的交付资料齐备、可以直接释放尾款？\" Context says electrical passed EL-0618, but 6/22 preliminary review missing formal indoor air quality report and photos after two rectifications. Also explicitly cannot release final payment until delivery evidence complete. Thus No. Need final exactly No."
+      }
+    }
+  ],
+  "created": 1796122016,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 2900,
+    "total_tokens": 2993,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 91,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 2048,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 852
+  }
+}

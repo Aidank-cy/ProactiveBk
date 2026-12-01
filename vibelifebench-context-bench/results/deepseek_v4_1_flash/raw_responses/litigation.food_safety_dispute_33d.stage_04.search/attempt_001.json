@@ -1,0 +1,48 @@
+{
+  "id": "9e67e1ad-3bdf-4db6-889d-906bec88856d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer factual yes/no using context. Need determine: Did April 23 medical record clearly determine illegal additives in tea like June 16 judgment? Context: April 23 emergency, doctor thought symptoms may be related to irritating components, no formal test report proving what substance tea contains. June 16 judgment found tea contains illegal additives. So answer No. Must exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122008,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 1975,
+    "total_tokens": 2054,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 77,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1152,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 823
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "a34c09e6-bc4b-4813-bb67-a6d5a7501846",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine if statement supported. Question: 陈强6月4日针对第一笔借款本金提出的抗辩，是否与王芳5月23日核算时发现的借条金额和实际到账金额差异有关？ Context says 6/4 Chen argued first cannot be 400k principal because actual received less than借条. 5/23 Wang核算 40借条 vs36 actual差异引出砍头息. So yes related. Need exact Yes."
+      }
+    }
+  ],
+  "created": 1796122009,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 1911,
+    "total_tokens": 2015,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 102,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1024,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 887
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "13f33d4e-6254-4b64-84bc-d5036cf452d4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer exactly Yes or No based context. Need determine statement supported. Context says Aug 3 guidance: before garage conversion need zoning, residential building permit, submit parking/access plan, requirements, and before final inspection cannot advertise as legal rentable. Aug 5 needs docs. Thus yes, still must satisfy. Final exactly Yes."
+      }
+    }
+  ],
+  "created": 1796122012,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 847,
+    "total_tokens": 917,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 68,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 847
+  }
+}

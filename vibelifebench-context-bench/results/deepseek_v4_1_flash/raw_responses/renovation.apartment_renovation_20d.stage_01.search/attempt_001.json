@@ -1,0 +1,48 @@
+{
+  "id": "bf9c866e-bd93-4d28-8dba-6c98a10dced8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine timeline: June 2 she specified low-VOC for wall latex paint due child four. June 5 budget split includes paint. Question: before June 5 budget for wall paint, had she already proposed low-VOC wall paint requirement for four-year-old's living environment? Yes, June 2. Need final exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122014,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 706,
+    "total_tokens": 784,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 76,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 706
+  }
+}

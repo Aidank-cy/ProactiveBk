@@ -1,0 +1,48 @@
+{
+  "id": "9a93d4f2-6bc0-49a8-bb09-7a1e07d8d351",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based context. Need determine relation: seller 4/25 said Zhao before ordering saw negative review about label issue, thinks knew possible problem still bought, suspected \"知假买假\". Context says before purchase she had seen buyer称奶粉缺少中文标签 but ordered. Yes. Need exact Yes."
+      }
+    }
+  ],
+  "created": 1796121985,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 750,
+    "total_tokens": 814,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 62,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 622
+  }
+}

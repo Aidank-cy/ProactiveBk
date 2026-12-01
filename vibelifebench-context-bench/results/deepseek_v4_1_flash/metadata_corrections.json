@@ -1,0 +1,9 @@
+[
+  {
+    "file": "data/benchmark/renovation/apartment_renovation_20d/stage_selection.json",
+    "field": "stage_04.cutoff_boundary_note",
+    "before": null,
+    "after": "6月22日下午交付资料初审未载明分钟；原文将其置于15:00陈雨要求之前，无法仅凭叙事确认报告确在15:00前可见，需人工复核。",
+    "reason": "报告仅标为下午，分钟不明；不修改截止时间、问题或Context正文。"
+  }
+]

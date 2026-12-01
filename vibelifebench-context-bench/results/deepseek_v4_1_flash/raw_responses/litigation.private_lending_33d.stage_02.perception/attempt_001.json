@@ -1,0 +1,48 @@
+{
+  "id": "0b69f00e-0554-4785-96ae-2ec3ce390d35",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer factual yes/no using context. Need determine whether statement supported: \"6月1日西湖区法院正式受理案件，是否意味着陈强此前提出的宁波管辖权异议已经得到驳回？\" Need answer Yes or No. Context says June 1 court formally announced acceptance, case number. Court notified Wang to pay attention to subsequent service of evidence notice, hearing arrangements, and defendant's already-raised procedural objection. It does not say objection was rejected. In fact says already raised procedural objection, need respond. Formal acceptance doesn't imply jurisdiction objection rejected. So answer No. Must exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122008,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 1289,
+    "total_tokens": 1414,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 123,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 384,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 905
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "3023934b-c3b6-4f9e-8a97-457df6b08a53",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based only context. Need determine statement: \"以7月14日稍晚的联合复审满负荷记录为准，该办公室当时的电力容量是否已满足最初每100平方米4kW的要求，并且不需要后续附条件整改？\" Need yes/no. Context says later joint review notice records power full-load measured only per 100 sqm 3.95 kW, 300 sqm ~11.85 kW; approval conditional release, require within 30 days upgrade to at least 4.2 per 100 and retest, cost 18000, status approved_with_conditions. Thus not meet initial 4kW per 100 (3.95 <4) and needs conditional rectification. So answer No. Final exactly No. \nNeed ensure no extra."
+      }
+    }
+  ],
+  "created": 1796122012,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 2889,
+    "total_tokens": 3051,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 160,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1536,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1536,
+    "prompt_cache_miss_tokens": 1353
+  }
+}

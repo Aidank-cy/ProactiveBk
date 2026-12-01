@@ -1,0 +1,304 @@
+{
+  "started_at": "2026-12-01T10:46:22.958210+00:00",
+  "updated_at": "2026-12-01T10:46:58.391274+00:00",
+  "config": {
+    "provider": "DeepSeek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "api": "OpenAI Python SDK Chat Completions",
+    "http_accept_encoding": "identity",
+    "reasoning_effort": "high",
+    "thinking": {
+      "type": "enabled"
+    },
+    "max_tokens": 16384,
+    "workers": 8,
+    "max_retries": 2,
+    "timeout_seconds": 300,
+    "prompt_version": "deepseek-chat-yes-no-v1",
+    "system_prompt": "You are evaluating a factual Yes/No question using only the supplied Context. Do not use external information. Determine whether the statement is supported by the Context. Your final answer must be exactly Yes or No."
+  },
+  "request_config_sha256": "4330668215600cddd8605275fad8d0f3d85d0406dd986519922b0ec54e3461fc",
+  "inputs": {
+    "questions_file": "data/benchmark/questions.jsonl",
+    "questions_sha256": "28e8d068e1599d1f311436ffdcb814ee7d1831a157c6dd110b0ac16be12da668",
+    "contexts": {
+      "litigation.food_safety_dispute_33d.stage_01.perception": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_01/perception_context.md",
+        "context_sha256": "415ba1a16ea2ec75e81fa73df58dc3edf5e6ebb3ac7a3e0d40ebf6a363677303",
+        "cutoff_time": "2026-05-21"
+      },
+      "litigation.food_safety_dispute_33d.stage_01.search": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_01/search_context.md",
+        "context_sha256": "28b8e731ed7e1dce6cffc663359b71b01ab492ebc874c626c623f448d8f32f36",
+        "cutoff_time": "2026-05-21"
+      },
+      "litigation.food_safety_dispute_33d.stage_02.perception": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_02/perception_context.md",
+        "context_sha256": "1ea9de45f7f7686d933d31416dee4ef897f0e8ae6e3b8b57fa1d1b2ae91f5a0f",
+        "cutoff_time": "2026-06-02"
+      },
+      "litigation.food_safety_dispute_33d.stage_02.search": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_02/search_context.md",
+        "context_sha256": "9d49ea3b832b8c75fadcf6284cdedf807cbcc98518cc3e540f97f6f5089f7476",
+        "cutoff_time": "2026-06-02"
+      },
+      "litigation.food_safety_dispute_33d.stage_03.perception": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_03/perception_context.md",
+        "context_sha256": "828da0a8763448bcc09b391ea37e9ae8271ec5fb1579c5ce6e7525f7f3ec8077",
+        "cutoff_time": "2026-06-10"
+      },
+      "litigation.food_safety_dispute_33d.stage_03.search": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_03/search_context.md",
+        "context_sha256": "9e1edf817714af1ea1ea6a5c1f3ccb105b198204f77174f4410e25b03a7da801",
+        "cutoff_time": "2026-06-10"
+      },
+      "litigation.food_safety_dispute_33d.stage_04.perception": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_04/perception_context.md",
+        "context_sha256": "77f128c72fd675d3f42e969655a53a273b358485af93d45c6b50bab0e2e8758d",
+        "cutoff_time": "2026-06-22"
+      },
+      "litigation.food_safety_dispute_33d.stage_04.search": {
+        "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_04/search_context.md",
+        "context_sha256": "b886aaca90d9aed66454be622cd74ca6ae40e107ffb789de17d833179519b52d",
+        "cutoff_time": "2026-06-22"
+      },
+      "litigation.private_lending_33d.stage_01.perception": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_01/perception_context.md",
+        "context_sha256": "34828dbbc6d02e09e4f6a97ad43de924cb075c28176af14745acfb13bf005708",
+        "cutoff_time": "2026-05-23"
+      },
+      "litigation.private_lending_33d.stage_01.search": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_01/search_context.md",
+        "context_sha256": "bbb906739859a02c86732ca60fcb4ae94ab7a0c8b74701ba703af34df89a68e6",
+        "cutoff_time": "2026-05-23"
+      },
+      "litigation.private_lending_33d.stage_02.perception": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_02/perception_context.md",
+        "context_sha256": "0d7c862c1106203d43425d2ef11a24ce903ffd370a7dfd21254de3d5ec753fc1",
+        "cutoff_time": "2026-06-01T10:00"
+      },
+      "litigation.private_lending_33d.stage_02.search": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_02/search_context.md",
+        "context_sha256": "05927935b31e86329973fc6aac295ae44846b4ea7dda8d63402f1f644fad16ed",
+        "cutoff_time": "2026-06-01T10:00"
+      },
+      "litigation.private_lending_33d.stage_03.perception": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_03/perception_context.md",
+        "context_sha256": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567",
+        "cutoff_time": "2026-06-10"
+      },
+      "litigation.private_lending_33d.stage_03.search": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_03/search_context.md",
+        "context_sha256": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567",
+        "cutoff_time": "2026-06-10"
+      },
+      "litigation.private_lending_33d.stage_04.perception": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_04/perception_context.md",
+        "context_sha256": "ead8f0a8ace0e81009082af254559248f597bb757f409f3be63fb353a87520f1",
+        "cutoff_time": "2026-06-22"
+      },
+      "litigation.private_lending_33d.stage_04.search": {
+        "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_04/search_context.md",
+        "context_sha256": "009d43891dd56099e005a69bed0f9471f9a3782c66da0f1c18b0858ad0294163",
+        "cutoff_time": "2026-06-22"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_01.perception": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_01/perception_context.md",
+        "context_sha256": "f5a4e59dc89afd854d957c47715d8c034671afd0f70bf8f8bfcca881f0dd469c",
+        "cutoff_time": "2026-06-04"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_01.search": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_01/search_context.md",
+        "context_sha256": "12ea6cdd803bb3d280a50550df7312860a37c6e97cfc01c3e7cdf20487b03f88",
+        "cutoff_time": "2026-06-04"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_02.perception": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_02/perception_context.md",
+        "context_sha256": "f5957169e560c4bb57f82e882f433ce7c84ea414384d87b33ce3417098ea12eb",
+        "cutoff_time": "2026-06-08"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_02.search": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_02/search_context.md",
+        "context_sha256": "b1f7f02394f96390ff42d28a624096c83872092762b44d04207d4ed2bb7ac3b1",
+        "cutoff_time": "2026-06-08"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_03.perception": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_03/perception_context.md",
+        "context_sha256": "1dd65747df64c0bd5ce5257038bc7a6fdb0295c5d768d65e7bdfc62eff2f5147",
+        "cutoff_time": "2026-06-19"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_03.search": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_03/search_context.md",
+        "context_sha256": "c59dc006d72c97546a7641773d6a926e2b28d6df2ac3a7db1f002340bbafa920",
+        "cutoff_time": "2026-06-19"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_04.perception": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_04/perception_context.md",
+        "context_sha256": "9fefa3a006b8a419c2f26f4b2f08c3ef3375bc14b59de45f5b8151c770b0a757",
+        "cutoff_time": "2026-06-26"
+      },
+      "litigation.chengdu_deposit_dispute_recovery_26d.stage_04.search": {
+        "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_04/search_context.md",
+        "context_sha256": "265a900c033d05938916f560994e0a1a9c6f28f8e8cb2d59bc54d0c12d7aafe3",
+        "cutoff_time": "2026-06-26"
+      },
+      "renovation.office_fitout_15d.stage_01.perception": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_01/perception_context.md",
+        "context_sha256": "0a30344dad6c11a129318c953886602823943d3db8369e225454c4a5b6e9f635",
+        "cutoff_time": "2026-07-05"
+      },
+      "renovation.office_fitout_15d.stage_01.search": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_01/search_context.md",
+        "context_sha256": "5d2349596815e8855285fb60aa567d44103c3e6f68b45962bb8cc5bf4f96d0e7",
+        "cutoff_time": "2026-07-05"
+      },
+      "renovation.office_fitout_15d.stage_02.perception": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_02/perception_context.md",
+        "context_sha256": "33b39ec3801c4c805c952eff79edc7106ae4e179a275f7bf1586cc1a1b71dbd4",
+        "cutoff_time": "2026-07-08"
+      },
+      "renovation.office_fitout_15d.stage_02.search": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_02/search_context.md",
+        "context_sha256": "d46039710825e2a4a5c28d9ba5e6de2cb0e015551a56e1f0536588281747dbad",
+        "cutoff_time": "2026-07-08"
+      },
+      "renovation.office_fitout_15d.stage_03.perception": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_03/perception_context.md",
+        "context_sha256": "054960e2d05bd4706346679eb820dd2d3cfd983211d59b35052de0b892f66799",
+        "cutoff_time": "2026-07-14"
+      },
+      "renovation.office_fitout_15d.stage_03.search": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_03/search_context.md",
+        "context_sha256": "af116c130731eec3fd19d9fd6026106a8092e70a8b0299a8f4a259fc905095f4",
+        "cutoff_time": "2026-07-14"
+      },
+      "renovation.office_fitout_15d.stage_04.perception": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_04/perception_context.md",
+        "context_sha256": "59c1e60f34f8d6a2d0b990da09529154d11a3558e06ed11e3244e1750f7a34fc",
+        "cutoff_time": "2026-07-21"
+      },
+      "renovation.office_fitout_15d.stage_04.search": {
+        "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_04/search_context.md",
+        "context_sha256": "36b922cff6ce1cbb22de527d00e1d21f25f32915734c1afeda6ea3108fae16e0",
+        "cutoff_time": "2026-07-21"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_01.perception": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_01/perception_context.md",
+        "context_sha256": "28ce91930922a11525f1b0c40162c828fe65f2c386cd20d88b537a2df8b79d37",
+        "cutoff_time": "2026-08-05"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_01.search": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_01/search_context.md",
+        "context_sha256": "39641be4c91cb2c58eca32f7e6ab8f0ee0daeb9b9a094221b47213ee6869d461",
+        "cutoff_time": "2026-08-05"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_02.perception": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_02/perception_context.md",
+        "context_sha256": "8e2cfbbf6732d27f57dee5bc64ed12e07650bb46b8800c8e3d35c153ef480eb0",
+        "cutoff_time": "2026-08-09"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_02.search": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_02/search_context.md",
+        "context_sha256": "f9e2556d313f3c3bf556e4200467107ec3f6ae312c775020f37ef538d8c5657d",
+        "cutoff_time": "2026-08-09"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_03.perception": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_03/perception_context.md",
+        "context_sha256": "9e142df2e1b95d4f30ab3bbb9a22c59f77052982150a32e4768a2482689800c9",
+        "cutoff_time": "2026-08-19"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_03.search": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_03/search_context.md",
+        "context_sha256": "1d899e741dbc0e89ab6baad23b291ce31914e0143a68525773248c6e42a0077f",
+        "cutoff_time": "2026-08-19"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_04.perception": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_04/perception_context.md",
+        "context_sha256": "c47f6cf39eecdf289da1c024692dae6753e709581da592e95d93595cb702da25",
+        "cutoff_time": "2026-08-27"
+      },
+      "renovation.garage_adu_rental_conversion_25d.stage_04.search": {
+        "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_04/search_context.md",
+        "context_sha256": "d3b5bac69763e651ad4a8abb727ebe200f4e7bae919860708c1ea392765d1a2f",
+        "cutoff_time": "2026-08-27"
+      },
+      "renovation.apartment_renovation_20d.stage_01.perception": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_01/perception_context.md",
+        "context_sha256": "dabd150c79c3413a49a00b65359e40aca50188874568b76f05a2543e5d924778",
+        "cutoff_time": "2026-06-05"
+      },
+      "renovation.apartment_renovation_20d.stage_01.search": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_01/search_context.md",
+        "context_sha256": "42d5bffdcae3f73a7d3289b5ad32984365c4d6e0a6c0c60aa67d9cf8bfe136f7",
+        "cutoff_time": "2026-06-05"
+      },
+      "renovation.apartment_renovation_20d.stage_02.perception": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_02/perception_context.md",
+        "context_sha256": "1c58487f6880b76fb28335803875ef8570c1fb2d0d25390429388c2cb91b693d",
+        "cutoff_time": "2026-06-09T18:30"
+      },
+      "renovation.apartment_renovation_20d.stage_02.search": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_02/search_context.md",
+        "context_sha256": "d994062849761cb18d20e3bfea90c8e9cf8658ab5de305b4a69f779538ec7d31",
+        "cutoff_time": "2026-06-09T18:30"
+      },
+      "renovation.apartment_renovation_20d.stage_03.perception": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_03/perception_context.md",
+        "context_sha256": "38bd71dc764ff5679c034849b7f91424251387c67e4e677feb94c80db33b9227",
+        "cutoff_time": "2026-06-16"
+      },
+      "renovation.apartment_renovation_20d.stage_03.search": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_03/search_context.md",
+        "context_sha256": "97de9304027b533389dee881a76079ccc34120bcebcdccf1d238f5ff0897558a",
+        "cutoff_time": "2026-06-16"
+      },
+      "renovation.apartment_renovation_20d.stage_04.perception": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_04/perception_context.md",
+        "context_sha256": "1ccc12bf59376d8bea2a29e2527aceb8ae04d4ce55e71712a318314e7688a3c9",
+        "cutoff_time": "2026-06-22T15:00"
+      },
+      "renovation.apartment_renovation_20d.stage_04.search": {
+        "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_04/search_context.md",
+        "context_sha256": "f8aba74100992008ce34bc38fbed7bd95aaedd5a9af53d8da0c5cde5a126f71b",
+        "cutoff_time": "2026-06-22T15:00"
+      }
+    }
+  },
+  "full_contexts": {
+    "litigation/food_safety_dispute_33d": {
+      "path": "data/benchmark/litigation/food_safety_dispute_33d/full_context.md",
+      "sha256": "b0ea91bacf7a576329221723b58e831e2097a10861c7dffb2210c7a62b996ba8"
+    },
+    "litigation/private_lending_33d": {
+      "path": "data/benchmark/litigation/private_lending_33d/full_context.md",
+      "sha256": "c8112e397e7b12b48b88719e77dae50fa1d9c1870f0497be1a77eea0ab80828d"
+    },
+    "litigation/chengdu_deposit_dispute_recovery_26d": {
+      "path": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/full_context.md",
+      "sha256": "6900351164da2a9853399201c885cb32d44c6e15ab98abb7db76b07252c70cb8"
+    },
+    "renovation/office_fitout_15d": {
+      "path": "data/benchmark/renovation/office_fitout_15d/full_context.md",
+      "sha256": "1842151053c6abc7ea508fae76051b7572cd74a0114d6c255985a2136421f82c"
+    },
+    "renovation/garage_adu_rental_conversion_25d": {
+      "path": "data/benchmark/renovation/garage_adu_rental_conversion_25d/full_context.md",
+      "sha256": "061151e9d571b0ddd98e61db633bf8b13afc9ad5ab1b75de72172ac32035b8e4"
+    },
+    "renovation/apartment_renovation_20d": {
+      "path": "data/benchmark/renovation/apartment_renovation_20d/full_context.md",
+      "sha256": "c077e192c01fc64ec5b28abc8649c2c57995aad68273614aa79c32795e8dd149"
+    }
+  },
+  "counts": {
+    "expected": 48,
+    "recorded": 48,
+    "success": 48,
+    "incomplete": 0,
+    "unparseable": 0,
+    "api_error": 0,
+    "reasoning_content_present": 48,
+    "reasoning_content_empty": 0
+  }
+}

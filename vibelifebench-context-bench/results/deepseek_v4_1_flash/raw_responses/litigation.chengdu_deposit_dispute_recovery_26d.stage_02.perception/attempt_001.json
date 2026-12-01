@@ -1,0 +1,48 @@
+{
+  "id": "3a80a240-cc70-4834-bedd-27848c0a9477",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer based only context. Need determine: On June 8 workbench update, amounts for wall repair and deep cleaning changed? Need direction different? Context: June 5 quote: wall repair 400, deep cleaning 600 (including curtain 150). June 8: wall repair claimed amount recorded 900, deep cleaning recorded 450. So wall increased from 400 to 900, deep cleaning decreased from 600 to 450. Directions different. But note compare to latest settlement? June 1 settlement total 2630 not itemized. June 5 detailed: 400 and 600. June 8: 900 and 450. Thus different directions. Answer Yes. Ensure exact yes or no. \nNeed final exactly Yes. \n"
+      }
+    }
+  ],
+  "created": 1796122010,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 1143,
+    "total_tokens": 1299,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 154,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 384,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 759
+  }
+}

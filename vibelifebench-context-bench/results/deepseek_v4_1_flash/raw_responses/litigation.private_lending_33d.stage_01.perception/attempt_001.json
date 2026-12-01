@@ -1,0 +1,48 @@
+{
+  "id": "c5a7be04-8a4b-49c5-94ab-45c5cb5598e9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer yes/no based context. Need determine statement: \"第一笔借条记载的40万元，是否可以不考虑预先扣除的利息，直接视作陈强实际收到的40万元？\" Context says first IOU principal recorded 400k, delivery involved pre-deducted interest, actual amount to Chen only 360k. So cannot ignore pre-deducted interest and treat actual received 400k. Answer No. Final exactly No. "
+      }
+    }
+  ],
+  "created": 1796122008,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 740,
+    "total_tokens": 835,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 93,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 740
+  }
+}

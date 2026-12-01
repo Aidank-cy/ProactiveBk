@@ -1,0 +1,48 @@
+{
+  "id": "79769b74-2f49-4c7f-a683-ea428c393317",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer from context. Need determine: 6月16日一审判决确定 first loan principal, is it consistent with initially actually delivered amount? Context: first借条本金40万, actual到达陈强只有36万. Judgment: first笔借款应以实际出借金额为基础，判令返还本金360000元. So yes, consistent with actual delivered 360k. Final exactly Yes."
+      }
+    }
+  ],
+  "created": 1796122009,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 2787,
+    "total_tokens": 2871,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 82,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1792,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 995
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "f1b1cb3b-5de6-4031-9f95-14aac70dad30",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer only Yes/No. Need compute. Need parse Chinese.\n\nContext: June 1 settlement: deposit total 6000, landlord proposed deduct 2630, refund 3370.\n\nJune 5 email detailed fees:\n墙面修补400\n深度清洁600, 其中还提到窗帘清洁150元; (probably deep cleaning 600 includes curtain cleaning 150? The question says \"不把窗帘清洁费另外重复加总\" = not separately add curtain cleaning. So use depth cleaning 600 only, not +150)\n4月份水电费480\n沙发折旧800\n玻璃门相关修补350\n天花板部分油漆：11*45=495\n门禁卡更换120\n\nSum seven items: wall 400 + deep clean 600 + utilities 480 + sofa 800 + glass 350 + ceiling 495 + access card 120.\n400+600=1000\n+480=1480\n+800=2280\n+350=2630\n+495=3125\n+120=3245.\nNot equal 2630. Wait if order maybe wall 400 + clean 600 + water 480 + sofa 800 + glass 350 = 2630 already before ceiling and card. Since sum 3245. So answer No.\n\nNeed final exactly Yes or No."
+      }
+    }
+  ],
+  "created": 1796122010,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 1183,
+    "total_tokens": 1453,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 268,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 384,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 799
+  }
+}

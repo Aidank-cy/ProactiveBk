@@ -1,0 +1,48 @@
+{
+  "id": "5fde81ea-f2ff-459a-b11c-745d1a050066",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer yes/no based context. Need determine if as of May 21 Zhao still lacks formal inspection report proving what illegal additive in tea. Context says on 4/23 doctor thinks symptoms maybe stimulant, but no formal test report proving what substance tea contains. Later 5/21 she studies professional inspection; no mention obtained report. Question: \"截至5月21日，赵萌是否仍缺少能够明确证明代用茶中存在何种非法添加物的正式检验报告？\" Yes, still lacking. Need final exactly Yes/No."
+      }
+    }
+  ],
+  "created": 1796121984,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 728,
+    "total_tokens": 841,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 111,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 728
+  }
+}

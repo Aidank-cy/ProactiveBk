@@ -1,0 +1,48 @@
+{
+  "id": "0c706281-4e92-400a-b480-5e65e188a932",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer using context only. Question: As of Aug 19, does obtained rough inspection result suffice to prove garage conversion can be advertised as legal rental housing? Context says Aug 19 rough inspection failed, before rectification/reinspection cannot advertise as legal rental. So No. Final exactly No."
+      }
+    }
+  ],
+  "created": 1796122013,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 2453,
+    "total_tokens": 2516,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 61,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 1024,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 1429
+  }
+}

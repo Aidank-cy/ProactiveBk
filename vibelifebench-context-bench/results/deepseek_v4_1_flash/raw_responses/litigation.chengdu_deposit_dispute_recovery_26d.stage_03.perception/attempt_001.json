@@ -1,0 +1,48 @@
+{
+  "id": "86c60a5b-a0f1-47c1-8f77-425ef2e8e67b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Yes",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "We need answer Yes/No based context. Need determine statement: On June 19 after other party increased refund offer, did tenant still need to personally accept relevant conditions for settlement to become arrangement closing dispute? Context says \"但仍以租客接受并关闭争议作为条件... 租客需要...判断是否提出反建议，但没有委托他人代为接受.\" Also earlier explicit must by本人 decide acceptance settlement. So Yes. Final exactly Yes."
+      }
+    }
+  ],
+  "created": 1796122010,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 2280,
+    "total_tokens": 2371,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 89,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 2280
+  }
+}

@@ -21,7 +21,7 @@ INSTRUCTIONS = """将给定的 VibeLifeBench 原始记录改写为自然连贯�
 不能添加总结、评论、建议、问题或未来 Stage 信息。不能使用第一人称；将原话转述为第三人称。
 返回 JSON 对象，键为 text（仅故事正文）、source_record_ids（确实写入正文的来源 ID）、uncertain_record_ids（无法可靠转写的来源 ID）、conflicts（来源冲突的对象，含 record_ids 与 description）。
 source_record_ids 只填给定 ID，不能以列出 ID 的方式代替正文。不得凭空添加事实。"""
-SUMMARY_RE = re.compile(r"(?:截至目前|综上所述|回顾整个任务|总的来说|总而言之|总体来看)")
+SUMMARY_RE = re.compile(r"(?:截至目前|综上所述|回顾整个任务|总的来说|总而言之|总体来看|任务时间线到此)")
 FIRST_PERSON_RE = re.compile(r"(?:^|[。！？\n])\s*(?:我|我们|咱们)")
 ENTITY_RE = re.compile(r"(?:[¥￥]\s*\d[\d,.]*|\d[\d,.]*\s*元|20\d{2}[-/年]\d{1,2}(?:[-/月]\d{1,2}日?)?|\b(?:prov|ins|rule|case|NO)[_-][A-Za-z0-9_-]+\b)")
 

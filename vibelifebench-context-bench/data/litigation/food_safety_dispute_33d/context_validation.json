@@ -1,0 +1,16 @@
+{
+  "stage_count": 22,
+  "event_count": 41,
+  "cited_event_count": 41,
+  "cited_record_count": 93,
+  "character_count": 6253,
+  "uncited_event_record_ids": [],
+  "unsupported_entity_strings": [],
+  "automatic_issues": [],
+  "manual_review_required": [
+    "Narrative factual fidelity, person names, source conflicts, and chronological prose order cannot be certified automatically.",
+    "SQL effects and initial environment first-visible times remain uncertain."
+  ],
+  "automatically_verified_as_factual": false,
+  "generation_mode": "subagent"
+}

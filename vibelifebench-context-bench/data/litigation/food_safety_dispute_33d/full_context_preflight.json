@@ -1,0 +1,52 @@
+{
+  "task": "food_safety_dispute_33d",
+  "source_ledger_records": 1628,
+  "planned_records": 1617,
+  "stage_count": 22,
+  "timed_event_count": 41,
+  "timed_event_planned_count": 41,
+  "missing_timed_event_ids": [],
+  "event_order_monotonic": true,
+  "all_event_related_files_exist": true,
+  "manual_review": [
+    {
+      "stage_id": 10,
+      "source_record_ids": [
+        "616bc4c90115adf396de",
+        "fc659ca6e972444ca106"
+      ],
+      "reason": "被告答辩材料与原告及法律资料中的主张应分别归属；SQL 的 SELECT/条件效果未执行验证"
+    },
+    {
+      "stage_id": 13,
+      "source_record_ids": [
+        "eb35947d14e36afb1e8d",
+        "acb866faec9876b0bd4b",
+        "b55da03760cca6e1c34e"
+      ],
+      "reason": "JY-006 资质暂停与先前拟委托状态须按时间保持，不应抹去先前记录"
+    },
+    {
+      "stage_id": 16,
+      "source_record_ids": [
+        "4fdfb226def508d3c5bb",
+        "676a1c833568c64bbf0d"
+      ],
+      "reason": "一审判决以法院送达为来源，不能提前放入初始资料"
+    },
+    {
+      "stage_id": 18,
+      "source_record_ids": [
+        "59430ab9a1bc5d14d677",
+        "254d5f46c492a4daee2c"
+      ],
+      "reason": "被告上诉与一审判决同时保留，不能写成终局结果"
+    },
+    {
+      "reason": "初始 SQL 的首次可见时间未指定；不能把 SQL 注释或评分解释当作环境事实。"
+    },
+    {
+      "reason": "SQL 数据库变更尚未执行或语义解析；条件 INSERT/UPDATE 及可能冲突需人工确认。"
+    }
+  ]
+}

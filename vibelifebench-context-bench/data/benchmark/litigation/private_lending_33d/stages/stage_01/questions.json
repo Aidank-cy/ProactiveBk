@@ -7,7 +7,7 @@
     "cutoff_time": "2026-05-23",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_01/perception_context.md",
-    "question": "第一笔借条记载的40万元是否与陈强实际收到的金额相同？"
+    "question": "第一笔借条记载的40万元，是否可以不考虑预先扣除的利息，直接视作陈强实际收到的40万元？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_01.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-05-23",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_01/search_context.md",
-    "question": "王芳准备诉讼前是否已经留下借条和催收聊天记录？"
+    "question": "王芳5月23日核算未偿债务时，陈强是否已经有过一笔需要纳入计算的2万元还款？"
   }
 ]

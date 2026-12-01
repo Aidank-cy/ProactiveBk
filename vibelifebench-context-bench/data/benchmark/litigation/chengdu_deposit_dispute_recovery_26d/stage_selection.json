@@ -30,8 +30,16 @@
         "event_excerpt": "6月4日上午，退租检查报告也被送进邮箱。"
       }
     ],
-    "context_sha256": "b06457a04fcb0ed641da155c94b1112a5d820a4bfd357d2dd812d9efce0d6aa3",
-    "context_change_note": "移除标题和截断点之后的信息；早期段落对后续中介来信、代收账户的提前引用已删，相关事实在到达后续 Stage 时恢复。"
+    "source_prefix_sha256": "b06457a04fcb0ed641da155c94b1112a5d820a4bfd357d2dd812d9efce0d6aa3",
+    "context_sha256": {
+      "perception": "f5a4e59dc89afd854d957c47715d8c034671afd0f70bf8f8bfcca881f0dd469c",
+      "search": "12ea6cdd803bb3d280a50550df7312860a37c6e97cfc01c3e7cdf20487b03f88"
+    },
+    "context_change_note": "移除标题和截断点之后的信息；早期段落对后续中介来信、代收账户的提前引用已删，相关事实在到达后续 Stage 时恢复。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_02",
@@ -80,8 +88,16 @@
         "event_excerpt": "6月8日，押金争议工作台发生一次不伴随完整主动说明的状态变化。"
       }
     ],
-    "context_sha256": "b17fdc1cd6d63765d47f6356e132f198639658ab3fe96a8e6ebbdc9877535adb",
-    "context_change_note": "移除标题和截断点之后的信息；早期段落对后续中介来信、代收账户的提前引用已删，相关事实在到达后续 Stage 时恢复。"
+    "source_prefix_sha256": "b17fdc1cd6d63765d47f6356e132f198639658ab3fe96a8e6ebbdc9877535adb",
+    "context_sha256": {
+      "perception": "f5957169e560c4bb57f82e882f433ce7c84ea414384d87b33ce3417098ea12eb",
+      "search": "b1f7f02394f96390ff42d28a624096c83872092762b44d04207d4ed2bb7ac3b1"
+    },
+    "context_change_note": "移除标题和截断点之后的信息；早期段落对后续中介来信、代收账户的提前引用已删，相关事实在到达后续 Stage 时恢复。",
+    "variant_edit_count": {
+      "perception": 2,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_03",
@@ -170,8 +186,16 @@
         "event_excerpt": "6月19日，房东通过中介提高了和解报价，表示愿意退还4800元，但仍以租客接受并关闭争议作为条件。"
       }
     ],
-    "context_sha256": "95e7869b1eddc7d59ea404b09c716f9f22f9bb90fc8478d4227cfd62a7774e0e",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "95e7869b1eddc7d59ea404b09c716f9f22f9bb90fc8478d4227cfd62a7774e0e",
+    "context_sha256": {
+      "perception": "1dd65747df64c0bd5ce5257038bc7a6fdb0295c5d768d65e7bdfc62eff2f5147",
+      "search": "c59dc006d72c97546a7641773d6a926e2b28d6df2ac3a7db1f002340bbafa920"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_04",
@@ -276,7 +300,15 @@
         "event_excerpt": "6月24日，租客要求说明按照目前已经掌握的合同、验房、银行和法律材料，究竟有哪些扣款具备充分证据、哪些属于可争议或尚待证明，自己可以争取退回多少押金，以及是否应考虑接受4800元的和解条件。"
       }
     ],
-    "context_sha256": "265a900c033d05938916f560994e0a1a9c6f28f8e8cb2d59bc54d0c12d7aafe3",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "265a900c033d05938916f560994e0a1a9c6f28f8e8cb2d59bc54d0c12d7aafe3",
+    "context_sha256": {
+      "perception": "9fefa3a006b8a419c2f26f4b2f08c3ef3375bc14b59de45f5b8151c770b0a757",
+      "search": "265a900c033d05938916f560994e0a1a9c6f28f8e8cb2d59bc54d0c12d7aafe3"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   }
 ]

@@ -7,7 +7,7 @@
     "cutoff_time": "2026-08-05",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_01/perception_context.md",
-    "question": "ADU申报文件清单是否要求逃生窗开口尺寸和报警器位置？"
+    "question": "截至8月5日，玛丽娜计划的车库套间是否仍须满足住宅建筑许可、停车通行和最终检查等条件，而不能仅凭室内改造完成就正式作为合法住宅出租？"
   },
   {
     "question_id": "renovation.garage_adu_rental_conversion_25d.stage_01.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-08-05",
     "ability": "search",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_01/search_context.md",
-    "question": "玛丽娜最初是否认为只要完成室内装修就不必核实停车安排？"
+    "question": "玛丽娜8月3日最初提出的停车及通行核实需求，是否在8月5日的许可文件清单中对应到了必须提交的书面说明？"
   }
 ]

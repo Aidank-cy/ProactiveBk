@@ -1,10 +1,10 @@
 {
-  "stage_key": "85a867099649c0ffeada681e16eee6906050c2f4a724e9680f1e9fe4b74962d3",
+  "stage_key": "8f478adb33d346a79add174a3222728d0ca50c7cc60bdb1b324e9955fd2aaf51",
   "stage_id": "stage_02",
   "source_sha256": "b0ea91bacf7a576329221723b58e831e2097a10861c7dffb2210c7a62b996ba8",
   "cutoff_time": "2026-06-02",
   "cutoff_paragraph": 11,
-  "prompt_version": "batch-a-question-only-v1",
+  "prompt_version": "batch-a-ability-variants-v2",
   "seed": 20261201,
   "stage_count": 4
 }

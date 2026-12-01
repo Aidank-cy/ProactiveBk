@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-08",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_02/perception_context.md",
-    "question": "工作台是否把墙面修补主张金额从400元更新为900元？"
+    "question": "6月8日工作台更新后，墙面修补和深度清洁两项扣款的金额变化方向是否不同？"
   },
   {
     "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_02.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-08",
     "ability": "search",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_02/search_context.md",
-    "question": "6月8日后深度清洁的主张金额是否比6月5日邮件中的600元更高？"
+    "question": "不把窗帘清洁费另外重复加总，6月5日邮件中墙面修补、深度清洁、水电、沙发折旧、玻璃门、天花板和门禁卡这七项费用之和，是否恰好等于6月1日结算表的拟扣总额？"
   }
 ]

@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-10",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_03/perception_context.md",
-    "question": "原拟使用的JY-006检验机构在开庭前是否被标记为食品检验CMA资质暂停？"
+    "question": "截至6月10日，原定食品检验所依赖的JY-006机构是否发生了影响原计划检验安排的资质变化？"
   },
   {
     "question_id": "litigation.food_safety_dispute_33d.stage_03.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-10",
     "ability": "search",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_03/search_context.md",
-    "question": "卖家答辩中的赔偿倍数是否与赵萌维权函中的赔偿倍数相同？"
+    "question": "环球优选6月4日答辩中提出的赔偿倍数，是否与赵萌4月28日正式维权函主张的惩罚性赔偿倍数相同？"
   }
 ]

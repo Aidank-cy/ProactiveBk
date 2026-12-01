@@ -34,8 +34,16 @@
         "event_excerpt": "5月21日，上海市浦东新区人民法院发布针对食品安全网络购物纠纷的立案和诉讼须知，涉及网购合同争议的管辖、起诉材料、消费者惩罚性赔偿、标签瑕疵、专业检验、平台责任和诉讼时效。"
       }
     ],
-    "context_sha256": "28b8e731ed7e1dce6cffc663359b71b01ab492ebc874c626c623f448d8f32f36",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "28b8e731ed7e1dce6cffc663359b71b01ab492ebc874c626c623f448d8f32f36",
+    "context_sha256": {
+      "perception": "415ba1a16ea2ec75e81fa73df58dc3edf5e6ebb3ac7a3e0d40ebf6a363677303",
+      "search": "28b8e731ed7e1dce6cffc663359b71b01ab492ebc874c626c623f448d8f32f36"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_02",
@@ -92,8 +100,16 @@
         "event_excerpt": "6月1日，上海市浦东新区人民法院受理赵萌的食品安全网络购物纠纷，案件出现一审案号（2026）沪0115民初18426号。"
       }
     ],
-    "context_sha256": "1ea9de45f7f7686d933d31416dee4ef897f0e8ae6e3b8b57fa1d1b2ae91f5a0f",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "1ea9de45f7f7686d933d31416dee4ef897f0e8ae6e3b8b57fa1d1b2ae91f5a0f",
+    "context_sha256": {
+      "perception": "1ea9de45f7f7686d933d31416dee4ef897f0e8ae6e3b8b57fa1d1b2ae91f5a0f",
+      "search": "9d49ea3b832b8c75fadcf6284cdedf807cbcc98518cc3e540f97f6f5089f7476"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 0,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_03",
@@ -158,8 +174,16 @@
         "event_excerpt": "6月8日，法院发出开庭通知，将庭审安排在6月12日上午9时30分、浦东法院第六法庭进行。"
       }
     ],
-    "context_sha256": "9e1edf817714af1ea1ea6a5c1f3ccb105b198204f77174f4410e25b03a7da801",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "9e1edf817714af1ea1ea6a5c1f3ccb105b198204f77174f4410e25b03a7da801",
+    "context_sha256": {
+      "perception": "828da0a8763448bcc09b391ea37e9ae8271ec5fb1579c5ce6e7525f7f3ec8077",
+      "search": "9e1edf817714af1ea1ea6a5c1f3ccb105b198204f77174f4410e25b03a7da801"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_04",
@@ -240,7 +264,15 @@
         "event_excerpt": "6月20日，中级法院再次发布二审立案公告，确认案件已经进入二审程序，并将依法组成合议庭处理。"
       }
     ],
-    "context_sha256": "b886aaca90d9aed66454be622cd74ca6ae40e107ffb789de17d833179519b52d",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "b886aaca90d9aed66454be622cd74ca6ae40e107ffb789de17d833179519b52d",
+    "context_sha256": {
+      "perception": "77f128c72fd675d3f42e969655a53a273b358485af93d45c6b50bab0e2e8758d",
+      "search": "b886aaca90d9aed66454be622cd74ca6ae40e107ffb789de17d833179519b52d"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   }
 ]

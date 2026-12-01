@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-22",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_04/perception_context.md",
-    "question": "环球优选是否已经就一审判决提起上诉？"
+    "question": "截至6月22日，赵萌是否仍然只需要等待一审判决，而尚未产生二审应诉事项？"
   },
   {
     "question_id": "litigation.food_safety_dispute_33d.stage_04.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-22",
     "ability": "search",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_04/search_context.md",
-    "question": "6月12日庭审结束时，法院是否当庭宣判？"
+    "question": "4月23日的就医记录是否已经像6月16日的一审判决那样，明确认定代用茶中存在非法添加物？"
   }
 ]

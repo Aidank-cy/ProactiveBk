@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-16",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_03/perception_context.md",
-    "question": "6月16日主卫生间闭水第二次复验是否通过？"
+    "question": "截至6月16日，主卫生间是否已经具备能够解除后续铺贴暂停条件的合格闭水复验结果？"
   },
   {
     "question_id": "renovation.apartment_renovation_20d.stage_03.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-16",
     "ability": "search",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_03/search_context.md",
-    "question": "6月11日电气抽检和6月16日防水复验是否分别涉及不同隐蔽工程？"
+    "question": "6月14日的闭水初检和6月16日的闭水复验，是否都只涉及主卫门槛外侧，而没有涉及地漏管根位置？"
   }
 ]

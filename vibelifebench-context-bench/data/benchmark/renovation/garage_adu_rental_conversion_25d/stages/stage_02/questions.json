@@ -7,7 +7,7 @@
     "cutoff_time": "2026-08-09",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_02/perception_context.md",
-    "question": "低价施工队的158000元方案是否已包含逃生窗、报警和最终检查协调？"
+    "question": "8月8日158000元的低价施工方案，是否已经把逃生窗、烟感及一氧化碳报警和最终检查协调全部纳入明确的固定施工范围？"
   },
   {
     "question_id": "renovation.garage_adu_rental_conversion_25d.stage_02.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-08-09",
     "ability": "search",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_02/search_context.md",
-    "question": "低价施工队建议申报工作室的做法是否与此前的住宅用途许可要求冲突？"
+    "question": "8月9日施工队继续建议把车库申报为工作室的做法，是否符合8月6日已经更新的住宅用途许可解释？"
   }
 ]

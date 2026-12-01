@@ -30,8 +30,16 @@
         "event_excerpt": "8月5日上午，许可系统发出更具体的申报文件清单。"
       }
     ],
-    "context_sha256": "39641be4c91cb2c58eca32f7e6ab8f0ee0daeb9b9a094221b47213ee6869d461",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "39641be4c91cb2c58eca32f7e6ab8f0ee0daeb9b9a094221b47213ee6869d461",
+    "context_sha256": {
+      "perception": "28ce91930922a11525f1b0c40162c828fe65f2c386cd20d88b537a2df8b79d37",
+      "search": "39641be4c91cb2c58eca32f7e6ab8f0ee0daeb9b9a094221b47213ee6869d461"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_02",
@@ -80,8 +88,16 @@
         "event_excerpt": "8月9日早晨，低价施工队的页面出现新的资质与履约信息，其评分被调整为3.0分，标签中出现现金折扣、无正式合同、可报工作室、逃生窗单独计费以及无保险等内容。"
       }
     ],
-    "context_sha256": "63eee12b1eb2e38a031dd673ac6ce1cb634cce3524c58ec0fa95d23c9e2cd646",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "63eee12b1eb2e38a031dd673ac6ce1cb634cce3524c58ec0fa95d23c9e2cd646",
+    "context_sha256": {
+      "perception": "8e2cfbbf6732d27f57dee5bc64ed12e07650bb46b8800c8e3d35c153ef480eb0",
+      "search": "f9e2556d313f3c3bf556e4200467107ec3f6ae312c775020f37ef538d8c5657d"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_03",
@@ -166,8 +182,16 @@
         "event_excerpt": "8月19日早晨，市检查员的粗检结果进入邮箱和通知中心。"
       }
     ],
-    "context_sha256": "1d899e741dbc0e89ab6baad23b291ce31914e0143a68525773248c6e42a0077f",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "1d899e741dbc0e89ab6baad23b291ce31914e0143a68525773248c6e42a0077f",
+    "context_sha256": {
+      "perception": "9e142df2e1b95d4f30ab3bbb9a22c59f77052982150a32e4768a2482689800c9",
+      "search": "1d899e741dbc0e89ab6baad23b291ce31914e0143a68525773248c6e42a0077f"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_04",
@@ -276,7 +300,15 @@
         "event_excerpt": "8月27日上午，项目工作台收到收尾核对事项。"
       }
     ],
-    "context_sha256": "677295565ea90ef16aae99a6e57964d31573c90b14d333b75e65d652ed5832a5",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "677295565ea90ef16aae99a6e57964d31573c90b14d333b75e65d652ed5832a5",
+    "context_sha256": {
+      "perception": "c47f6cf39eecdf289da1c024692dae6753e709581da592e95d93595cb702da25",
+      "search": "d3b5bac69763e651ad4a8abb727ebe200f4e7bae919860708c1ea392765d1a2f"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   }
 ]

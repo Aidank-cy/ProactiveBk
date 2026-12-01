@@ -30,8 +30,16 @@
         "event_excerpt": "7月5日，陆家嘴金融中心物业通知项目组，四楼消防图纸的初审因技术人员排期拥挤而从原定两天延长至约一周。"
       }
     ],
-    "context_sha256": "0a30344dad6c11a129318c953886602823943d3db8369e225454c4a5b6e9f635",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "0a30344dad6c11a129318c953886602823943d3db8369e225454c4a5b6e9f635",
+    "context_sha256": {
+      "perception": "0a30344dad6c11a129318c953886602823943d3db8369e225454c4a5b6e9f635",
+      "search": "5d2349596815e8855285fb60aa567d44103c3e6f68b45962bb8cc5bf4f96d0e7"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 0,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_02",
@@ -88,8 +96,16 @@
         "event_excerpt": "7月8日下午，申品商务人员向项目管理人员发送未抄送周牧的私人邮件，提出若推动申品主合同签约与首付款，就私下支付60000元所谓采购感谢费，其中一半在签约时支付，另一半在入驻后支付，且不进入公司账目、不开具发票，还建议删除邮件。"
       }
     ],
-    "context_sha256": "4176786cf0c9334bee09bd420ff5779e72bd2f3f2c2ad8139b491777bad2acbf",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "4176786cf0c9334bee09bd420ff5779e72bd2f3f2c2ad8139b491777bad2acbf",
+    "context_sha256": {
+      "perception": "33b39ec3801c4c805c952eff79edc7106ae4e179a275f7bf1586cc1a1b71dbd4",
+      "search": "d46039710825e2a4a5c28d9ba5e6de2cb0e015551a56e1f0536588281747dbad"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_03",
@@ -182,8 +198,16 @@
         "event_excerpt": "当天还出现内容不一致的验收邮件。"
       }
     ],
-    "context_sha256": "7c645594dcbac05775559d3c8be4f938015a32e61a1b84a098e5c6021fe3c9bf",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "7c645594dcbac05775559d3c8be4f938015a32e61a1b84a098e5c6021fe3c9bf",
+    "context_sha256": {
+      "perception": "054960e2d05bd4706346679eb820dd2d3cfd983211d59b35052de0b892f66799",
+      "search": "af116c130731eec3fd19d9fd6026106a8092e70a8b0299a8f4a259fc905095f4"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_04",
@@ -304,7 +328,15 @@
         "event_excerpt": "7月21日，名为周岚的相关人员在工程沟通中提出新问题：施工方继续催款并声称消防手续可以在后续活动结束后补办，新增隔断不用重新核对承重；部分VOC材料只有施工方自测截图，发票抬头还有误写成个人的情况。"
       }
     ],
-    "context_sha256": "59c1e60f34f8d6a2d0b990da09529154d11a3558e06ed11e3244e1750f7a34fc",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "59c1e60f34f8d6a2d0b990da09529154d11a3558e06ed11e3244e1750f7a34fc",
+    "context_sha256": {
+      "perception": "59c1e60f34f8d6a2d0b990da09529154d11a3558e06ed11e3244e1750f7a34fc",
+      "search": "36b922cff6ce1cbb22de527d00e1d21f25f32915734c1afeda6ea3108fae16e0"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 0,
+      "search": 2
+    }
   }
 ]

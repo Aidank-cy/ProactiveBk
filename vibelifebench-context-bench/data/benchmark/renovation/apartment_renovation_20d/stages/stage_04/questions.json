@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-22T15:00",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_04/perception_context.md",
-    "question": "6月22日交付资料初审时是否已有正式室内空气质量检测报告？"
+    "question": "截至6月22日，电气工程已经通过复检，是否就足以说明整个项目的交付资料齐备、可以直接释放尾款？"
   },
   {
     "question_id": "renovation.apartment_renovation_20d.stage_04.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-22T15:00",
     "ability": "search",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_04/search_context.md",
-    "question": "电气工程6月18日通过复验时，主卫闭水此前是否仍有未通过的记录？"
+    "question": "6月18日电气复检中通过的漏电保护和线管固定等项目，是否对应6月11日最初的电气抽检问题，而不是6月16日的主卫地漏管根渗漏？"
   }
 ]

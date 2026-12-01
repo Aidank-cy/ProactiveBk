@@ -7,7 +7,7 @@
     "cutoff_time": "2026-08-19",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_03/perception_context.md",
-    "question": "8月19日的车库改造粗检是否通过？"
+    "question": "截至8月19日，已经取得的粗检结果是否足以证明车库改造可以作为合法出租住房对外发布广告？"
   },
   {
     "question_id": "renovation.garage_adu_rental_conversion_25d.stage_03.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-08-19",
     "ability": "search",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_03/search_context.md",
-    "question": "低价报价排除的逃生窗项目，是否后来成为粗检不合格项之一？"
+    "question": "8月8日低价报价中未纳入固定范围的安全项目，是否有至少两类后来出现在8月19日粗检的问题清单中？"
   }
 ]

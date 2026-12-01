@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-05",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_01/perception_context.md",
-    "question": "陈雨的20万元装修总上限是否已经包含2万元不可预见费用？"
+    "question": "按陈雨最初的总预算和不可预见费预留安排，除去预留金以后，供其余装修项目使用的预算是否不超过18万元？"
   },
   {
     "question_id": "renovation.apartment_renovation_20d.stage_01.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-05",
     "ability": "search",
     "context_file": "data/benchmark/renovation/apartment_renovation_20d/stages/stage_01/search_context.md",
-    "question": "陈雨是否愿意仅按最低报价选择装修承包商？"
+    "question": "陈雨6月5日为墙面油漆编列预算之前，是否已经针对四岁孩子的居住环境提出低VOC墙漆要求？"
   }
 ]

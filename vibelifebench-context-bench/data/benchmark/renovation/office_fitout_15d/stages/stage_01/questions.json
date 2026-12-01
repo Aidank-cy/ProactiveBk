@@ -7,7 +7,7 @@
     "cutoff_time": "2026-07-05",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_01/perception_context.md",
-    "question": "申品的760000元主工程报价是否另列设计费、物业押金和保险费？"
+    "question": "把申品的主工程报价、单独列出的设计费及物业押金相加，三项金额是否已经超过最初80万元的工程预算？"
   },
   {
     "question_id": "renovation.office_fitout_15d.stage_01.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-07-05",
     "ability": "search",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_01/search_context.md",
-    "question": "项目最初要求的300平方米总供电下限是否只有9kW？"
+    "question": "申品7月5日提出的施工档期，是否跨过公司原定的9月1日正式入驻日期？"
   }
 ]

@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-26",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_04/perception_context.md",
-    "question": "租客是否已经签署中介预填的退款授权表？"
+    "question": "截至6月26日，租客是否仍把签署和解文件、确认退款方案以及更改退款账户的决定保留在本人手中？"
   },
   {
     "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_04.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-26",
     "ability": "search",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_04/search_context.md",
-    "question": "原始6000元押金是否支付至王磊个人账户，而非中介代收账户？"
+    "question": "6月14日出现的503室押金记录和2024年旧租约的退款记录，是否能够作为这次502室6000元押金已经返还的证明？"
   }
 ]

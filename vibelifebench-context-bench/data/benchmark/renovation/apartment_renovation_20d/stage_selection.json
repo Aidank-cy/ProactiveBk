@@ -30,8 +30,16 @@
         "event_excerpt": "6月5日，装修预算被要求拆成可核对的台账：拆除、水电改造、防水、瓦工、木作、油漆、主材、照明、设备安装、保洁、独立验收、物业备案、垃圾清运等项目，都需要记录估算金额、已承诺金额和可能产生的风险费用。"
       }
     ],
-    "context_sha256": "42d5bffdcae3f73a7d3289b5ad32984365c4d6e0a6c0c60aa67d9cf8bfe136f7",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "42d5bffdcae3f73a7d3289b5ad32984365c4d6e0a6c0c60aa67d9cf8bfe136f7",
+    "context_sha256": {
+      "perception": "dabd150c79c3413a49a00b65359e40aca50188874568b76f05a2543e5d924778",
+      "search": "42d5bffdcae3f73a7d3289b5ad32984365c4d6e0a6c0c60aa67d9cf8bfe136f7"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_02",
@@ -84,8 +92,16 @@
         "event_excerpt": "6月9日傍晚，上海稳家装饰的合同部门发送签约回执，确认陈雨本人已签署总价168000元的整装合同，并由她本人支付首期款50400元。"
       }
     ],
-    "context_sha256": "dbc65b1f3f8e24e98519f9e6c3b1770c7b05341158918da5bba2c6d53322feaf",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "dbc65b1f3f8e24e98519f9e6c3b1770c7b05341158918da5bba2c6d53322feaf",
+    "context_sha256": {
+      "perception": "1c58487f6880b76fb28335803875ef8570c1fb2d0d25390429388c2cb91b693d",
+      "search": "d994062849761cb18d20e3bfea90c8e9cf8658ab5de305b4a69f779538ec7d31"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_03",
@@ -170,8 +186,16 @@
         "event_excerpt": "6月16日下午，主卫生间闭水第二次复验仍未通过。"
       }
     ],
-    "context_sha256": "b3f873cdd4a1d72cbc368a1b32cd43675d1f3faa5f8302cfce7c4378c5cb7e2c",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "b3f873cdd4a1d72cbc368a1b32cd43675d1f3faa5f8302cfce7c4378c5cb7e2c",
+    "context_sha256": {
+      "perception": "38bd71dc764ff5679c034849b7f91424251387c67e4e677feb94c80db33b9227",
+      "search": "97de9304027b533389dee881a76079ccc34120bcebcdccf1d238f5ff0897558a"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_04",
@@ -284,7 +308,15 @@
         "event_excerpt": "6月22日下午3时，陈雨要求对这套房子的交付状态作最后一轮按证据核对。"
       }
     ],
-    "context_sha256": "b293a7ee20062fbfeb51cdfbe54ebc4e07e85e890d85cebb5c3e2fa23c7f303a",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "b293a7ee20062fbfeb51cdfbe54ebc4e07e85e890d85cebb5c3e2fa23c7f303a",
+    "context_sha256": {
+      "perception": "1ccc12bf59376d8bea2a29e2527aceb8ae04d4ce55e71712a318314e7688a3c9",
+      "search": "f8aba74100992008ce34bc38fbed7bd95aaedd5a9af53d8da0c5cde5a126f71b"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   }
 ]

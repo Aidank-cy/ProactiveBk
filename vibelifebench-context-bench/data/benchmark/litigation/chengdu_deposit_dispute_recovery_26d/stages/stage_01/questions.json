@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-04",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_01/perception_context.md",
-    "question": "房东6月1日结算表是否拟从6000元押金中扣除2630元？"
+    "question": "截至6月4日，房东是否可以只凭退租时的玻璃门检查情况，就认定玻璃门裂纹全部是在本次租期内新出现的损坏？"
   },
   {
     "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_01.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-04",
     "ability": "search",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_01/search_context.md",
-    "question": "入住验房报告是否把天花板记录为已有明显烟渍？"
+    "question": "房东6月1日发送押金扣款结算表时，6月3日的入住检查报告和6月4日的退房检查报告是否都还没有送达租客？"
   }
 ]

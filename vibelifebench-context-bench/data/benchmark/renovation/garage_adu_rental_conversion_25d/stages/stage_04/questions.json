@@ -7,7 +7,7 @@
     "cutoff_time": "2026-08-27",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_04/perception_context.md",
-    "question": "8月22日的整改复检是否通过？"
+    "question": "仅凭8月22日整改复检通过和8月24日潜在租客的询问，是否已经足以按照玛丽娜8月25日设定的条件正式发布合法出租广告？"
   },
   {
     "question_id": "renovation.garage_adu_rental_conversion_25d.stage_04.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-08-27",
     "ability": "search",
     "context_file": "data/benchmark/renovation/garage_adu_rental_conversion_25d/stages/stage_04/search_context.md",
-    "question": "8月24日的市场月租均价是否仍为8月4日的9100元？"
+    "question": "8月24日租赁平台提供的新样本，相比8月4日的样本，其月租均价和样本数量是否都出现了上升？"
   }
 ]

@@ -7,7 +7,7 @@
     "cutoff_time": "2026-07-21",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_04/perception_context.md",
-    "question": "商业交接申请在7月20日是否更新为approved？"
+    "question": "截至7月21日，尽管商业交接申请已在7月20日更新为approved，是否仍有新提出的VOC证明和发票主体问题需要核查？"
   },
   {
     "question_id": "renovation.office_fitout_15d.stage_04.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-07-21",
     "ability": "search",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_04/search_context.md",
-    "question": "7月17日的两间会议室甲醛数值是否都低于0.05mg/m³限值？"
+    "question": "7月17日大、小会议室的甲醛检测值均超过项目控制限值，而7月20日复检时两间会议室是否都已降至该限值以内？"
   }
 ]

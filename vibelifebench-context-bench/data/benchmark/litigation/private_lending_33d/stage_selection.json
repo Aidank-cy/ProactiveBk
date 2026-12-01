@@ -30,8 +30,16 @@
         "event_excerpt": "5月23日，王芳开始核算可能提出的诉讼请求。"
       }
     ],
-    "context_sha256": "b16ff8fa9831a645c360f1d8ab4b3079cff48b959cf8ba1dfad05b44f5d680e5",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "b16ff8fa9831a645c360f1d8ab4b3079cff48b959cf8ba1dfad05b44f5d680e5",
+    "context_sha256": {
+      "perception": "34828dbbc6d02e09e4f6a97ad43de924cb075c28176af14745acfb13bf005708",
+      "search": "bbb906739859a02c86732ca60fcb4ae94ab7a0c8b74701ba703af34df89a68e6"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   },
   {
     "stage_id": "stage_02",
@@ -84,8 +92,16 @@
         "event_excerpt": "6月1日上午，法院受理资料被写入通知系统、邮箱、日历和案件工作台。"
       }
     ],
-    "context_sha256": "05927935b31e86329973fc6aac295ae44846b4ea7dda8d63402f1f644fad16ed",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "05927935b31e86329973fc6aac295ae44846b4ea7dda8d63402f1f644fad16ed",
+    "context_sha256": {
+      "perception": "0d7c862c1106203d43425d2ef11a24ce903ffd370a7dfd21254de3d5ec753fc1",
+      "search": "05927935b31e86329973fc6aac295ae44846b4ea7dda8d63402f1f644fad16ed"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_03",
@@ -158,8 +174,16 @@
         "event_excerpt": "6月10日上午，律师相关服务记录突然出现利益冲突问题。"
       }
     ],
-    "context_sha256": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567",
+    "context_sha256": {
+      "perception": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567",
+      "search": "a619e61c3ad6b9ea7d355226fc4bb2fb21a533735016d6503562d4f748630567"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 0,
+      "search": 0
+    }
   },
   {
     "stage_id": "stage_04",
@@ -264,7 +288,15 @@
         "event_excerpt": "6月22日晚，王芳回顾自己从多次催款无果到一审判决及二审应诉的过程，要求整理此次追偿涉及的关键时间、借条和银行回单、诉讼法律依据、律师与诉讼费用，以及至今仍在持续的二审准备事项。"
       }
     ],
-    "context_sha256": "218ac904d3b66714431c9c5119600de8865236ff481b27e7585e865ac22bfe45",
-    "context_change_note": "仅移除 Markdown 标题并按事件段落截断；两种 Context 均保留该时间点前完整原文，未改写事实。"
+    "source_prefix_sha256": "218ac904d3b66714431c9c5119600de8865236ff481b27e7585e865ac22bfe45",
+    "context_sha256": {
+      "perception": "ead8f0a8ace0e81009082af254559248f597bb757f409f3be63fb353a87520f1",
+      "search": "009d43891dd56099e005a69bed0f9471f9a3782c66da0f1c18b0858ad0294163"
+    },
+    "context_change_note": "移除 Markdown 标题并按事件段落截断；能力定制编辑在此之后执行。",
+    "variant_edit_count": {
+      "perception": 1,
+      "search": 1
+    }
   }
 ]

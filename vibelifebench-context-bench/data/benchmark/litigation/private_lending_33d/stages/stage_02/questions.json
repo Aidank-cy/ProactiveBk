@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-01T10:00",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_02/perception_context.md",
-    "question": "西湖区法院是否已经公布王芳案件的受理结果？"
+    "question": "6月1日西湖区法院正式受理案件，是否意味着陈强此前提出的宁波管辖权异议已经得到驳回？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_02.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-01T10:00",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_02/search_context.md",
-    "question": "陈强提出宁波管辖异议后，王芳此前的工作记录是否已改为只按宁波立案？"
+    "question": "王芳因陈强宁波房产可能被出售而开始了解财产保全，是否发生在陈强正式提出宁波管辖权异议之前？"
   }
 ]

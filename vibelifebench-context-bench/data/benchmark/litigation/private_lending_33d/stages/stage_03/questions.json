@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-10",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_03/perception_context.md",
-    "question": "原先考虑或委托的律师是否因利益冲突必须退出？"
+    "question": "截至6月10日，王芳是否仍能完全沿用原先律师的代理安排，在6月12日开庭前不作任何律师交接？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_03.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-10",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_03/search_context.md",
-    "question": "第二笔20万元现金借款是否有与第一笔转账同样清晰的银行凭据？"
+    "question": "陈强6月4日针对第一笔借款本金提出的抗辩，是否与王芳5月23日核算时发现的借条金额和实际到账金额差异有关？"
   }
 ]

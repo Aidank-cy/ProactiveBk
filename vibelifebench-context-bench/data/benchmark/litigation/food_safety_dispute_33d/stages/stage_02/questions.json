@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-02",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_02/perception_context.md",
-    "question": "浦东法院是否已经受理赵萌的食品安全纠纷？"
+    "question": "6月1日法院受理案件，是否意味着6月2日涉及的食品专业检验已经完成、不再需要另行申请或准备检验费用？"
   },
   {
     "question_id": "litigation.food_safety_dispute_33d.stage_02.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-02",
     "ability": "search",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_02/search_context.md",
-    "question": "赵萌4月28日的维权函是否只要求退还货款？"
+    "question": "赵萌在4月28日提出退还货款及十倍惩罚性赔偿的正式要求，是否早于5月30日环球优选店铺暂停营业？"
   }
 ]

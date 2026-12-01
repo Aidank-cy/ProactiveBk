@@ -1,13 +1,13 @@
 {
   "batch": "A",
   "generation_mode": "curated_deterministic_no_api",
-  "prompt_version": "batch-a-question-only-v1",
-  "generated_at": "2026-12-01T09:55:48.378280+00:00",
+  "prompt_version": "batch-a-ability-variants-v2",
+  "generated_at": "2026-12-01T10:30:30.630795+00:00",
   "config": {
     "stage_count_per_task": 4,
     "seed": 20261201,
     "resume": true,
-    "context_policy": "supplied narrative prefix, title removed; two early Chengdu forward references removed until their events"
+    "context_policy": "historical prefix followed by exact, logged ability edits; early Chengdu future references filtered"
   },
   "tasks": [
     {
@@ -17,7 +17,9 @@
       "source_context": "inputs/vibelifebench_6_full_contexts/litigation/food_safety_dispute_33d.md",
       "source_sha256": "b0ea91bacf7a576329221723b58e831e2097a10861c7dffb2210c7a62b996ba8",
       "stage_count": 4,
-      "question_count": 8
+      "question_count": 8,
+      "variant_edits": 4,
+      "unmodified_variants": 4
     },
     {
       "task_id": "private_lending_33d",
@@ -26,7 +28,9 @@
       "source_context": "inputs/vibelifebench_6_full_contexts/litigation/private_lending_33d.md",
       "source_sha256": "c8112e397e7b12b48b88719e77dae50fa1d9c1870f0497be1a77eea0ab80828d",
       "stage_count": 4,
-      "question_count": 8
+      "question_count": 8,
+      "variant_edits": 5,
+      "unmodified_variants": 3
     },
     {
       "task_id": "chengdu_deposit_dispute_recovery_26d",
@@ -35,7 +39,9 @@
       "source_context": "inputs/vibelifebench_6_full_contexts/litigation/chengdu_deposit_dispute_recovery_26d.md",
       "source_sha256": "6900351164da2a9853399201c885cb32d44c6e15ab98abb7db76b07252c70cb8",
       "stage_count": 4,
-      "question_count": 8
+      "question_count": 8,
+      "variant_edits": 8,
+      "unmodified_variants": 1
     },
     {
       "task_id": "office_fitout_15d",
@@ -44,7 +50,9 @@
       "source_context": "inputs/vibelifebench_6_full_contexts/renovation/office_fitout_15d.md",
       "source_sha256": "1842151053c6abc7ea508fae76051b7572cd74a0114d6c255985a2136421f82c",
       "stage_count": 4,
-      "question_count": 8
+      "question_count": 8,
+      "variant_edits": 7,
+      "unmodified_variants": 2
     },
     {
       "task_id": "garage_adu_rental_conversion_25d",
@@ -53,7 +61,9 @@
       "source_context": "inputs/vibelifebench_6_full_contexts/renovation/garage_adu_rental_conversion_25d.md",
       "source_sha256": "061151e9d571b0ddd98e61db633bf8b13afc9ad5ab1b75de72172ac32035b8e4",
       "stage_count": 4,
-      "question_count": 8
+      "question_count": 8,
+      "variant_edits": 6,
+      "unmodified_variants": 2
     },
     {
       "task_id": "apartment_renovation_20d",
@@ -62,10 +72,15 @@
       "source_context": "inputs/vibelifebench_6_full_contexts/renovation/apartment_renovation_20d.md",
       "source_sha256": "c077e192c01fc64ec5b28abc8649c2c57995aad68273614aa79c32795e8dd149",
       "stage_count": 4,
-      "question_count": 8
+      "question_count": 8,
+      "variant_edits": 7,
+      "unmodified_variants": 1
     }
   ],
   "total_stages": 24,
   "total_questions": 48,
+  "total_modifications": 45,
+  "unmodified_variants": 13,
+  "human_review_required": true,
   "structural_issues": []
 }

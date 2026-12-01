@@ -7,7 +7,7 @@
     "cutoff_time": "2026-07-14",
     "ability": "perception",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_03/perception_context.md",
-    "question": "联合复审记录中的300平方米电力实测是否已达到12kW最低要求？"
+    "question": "以7月14日稍晚的联合复审满负荷记录为准，该办公室当时的电力容量是否已满足最初每100平方米4kW的要求，并且不需要后续附条件整改？"
   },
   {
     "question_id": "renovation.office_fitout_15d.stage_03.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-07-14",
     "ability": "search",
     "context_file": "data/benchmark/renovation/office_fitout_15d/stages/stage_03/search_context.md",
-    "question": "7月14日联合复审称消防通过之前，7月11日的消防图纸是否曾因点位和净宽问题被退回？"
+    "question": "7月14日较早验收邮件中“仍缺六盏应急灯”的记录，是否与当天稍晚联合复审把消防系统更新为approved的结论一致？"
   }
 ]

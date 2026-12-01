@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-19",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_03/perception_context.md",
-    "question": "房东6月19日是否提出退还4800元的有条件和解报价？"
+    "question": "6月19日对方提高退款报价后，租客是否仍需要本人接受相关条件，才能使该和解方案成为结清争议的安排？"
   },
   {
     "question_id": "litigation.chengdu_deposit_dispute_recovery_26d.stage_03.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-19",
     "ability": "search",
     "context_file": "data/benchmark/litigation/chengdu_deposit_dispute_recovery_26d/stages/stage_03/search_context.md",
-    "question": "6月10日的4500元报价是否无需租客确认就自动结清争议？"
+    "question": "6月19日房东提高玻璃门相关扣款时，6月3日的入住检查记录是否早已记载玻璃门存在裂纹？"
   }
 ]

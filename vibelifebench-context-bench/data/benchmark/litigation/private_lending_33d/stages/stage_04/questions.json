@@ -7,7 +7,7 @@
     "cutoff_time": "2026-06-22",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_04/perception_context.md",
-    "question": "陈强是否已经对一审判决提起上诉？"
+    "question": "截至6月22日，二审程序是否是由王芳本人主动上诉启动，而不是由陈强提起上诉？"
   },
   {
     "question_id": "litigation.private_lending_33d.stage_04.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-06-22",
     "ability": "search",
     "context_file": "data/benchmark/litigation/private_lending_33d/stages/stage_04/search_context.md",
-    "question": "一审法院是否支持王芳关于第二笔20万元现金借款的返还请求？"
+    "question": "6月16日一审判决所确定的第一笔借款本金，是否与最初实际交付给陈强的金额一致？"
   }
 ]

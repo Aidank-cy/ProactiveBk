@@ -7,7 +7,7 @@
     "cutoff_time": "2026-05-21",
     "ability": "perception",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_01/perception_context.md",
-    "question": "5月21日发布的法院须知是否涉及平台责任和诉讼时效？"
+    "question": "截至5月21日，赵萌是否仍缺少能够明确证明代用茶中存在何种非法添加物的正式检验报告？"
   },
   {
     "question_id": "litigation.food_safety_dispute_33d.stage_01.search",
@@ -17,6 +17,6 @@
     "cutoff_time": "2026-05-21",
     "ability": "search",
     "context_file": "data/benchmark/litigation/food_safety_dispute_33d/stages/stage_01/search_context.md",
-    "question": "环球优选此前是否同意支付退货退款以外的赔偿？"
+    "question": "卖家4月25日提出的“知假买假”质疑，是否与赵萌4月18日下单前曾看到奶粉缺少中文标签的差评有关？"
   }
 ]
